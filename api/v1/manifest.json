@@ -254,7 +254,7 @@
       "description": "Latest US product recalls pulled directly from official public feeds: CPSC recalls (saferproducts.gov Rest Web Services API) and FDA food, drug and medical-device recalls (openFDA enforcement and device recall APIs). Each record carries the recall number, date, company, hazard or reason, remedy/status and the official URL. Data refreshed from the live feeds on 2026-12-22; no personal data.",
       "category_group": "Safety & Public Data",
       "item_count": 80,
-      "updated_at": "2026-12-22T18:47:10+09:00",
+      "updated_at": "2026-12-22T18:51:00+09:00",
       "html_url": "https://big-storage.github.io/global-data-hub/datasets/fda-cpsc-recalls/",
       "json_url": "https://big-storage.github.io/global-data-hub/api/v1/fda-cpsc-recalls.json",
       "csv_url": "https://big-storage.github.io/global-data-hub/data/fda-cpsc-recalls.csv",
