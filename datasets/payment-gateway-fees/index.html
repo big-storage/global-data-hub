@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment Gateway Fees Compared — Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Wise (2026) — Global Data Hub</title>
+<meta name="description" content="US card processing rates, international surcharges, merchant-of-record tax handling, payout schedules and chargeback fees for Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Shopify Payments and Wise Business. Read from each provider&#x27;s own pricing page on 2026-12-22; rates are for US account">
+<link rel="canonical" href="https://big-storage.github.io/global-data-hub/datasets/payment-gateway-fees/">
+<meta property="og:title" content="Payment Gateway Fees Compared — Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Wise (2026) — Global Data Hub">
+<meta property="og:description" content="US card processing rates, international surcharges, merchant-of-record tax handling, payout schedules and chargeback fees for Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Shopify Payments and Wise Business. Read from each provider&#x27;s own pricing page on 2026-12-22; rates are for US account">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://big-storage.github.io/global-data-hub/datasets/payment-gateway-fees/">
+<meta property="og:site_name" content="Global Data Hub">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="alternate" type="application/json" href="../../api/v1/manifest.json" title="API manifest">
+<link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
+<style>
+:root{--bg:#f5f7fa;--panel:#ffffff;--ink:#111827;--sub:#5b6675;--line:#e1e6ed;--accent:#1a56db;--accent-soft:#e8f0fe;--chip:#eef2f7;--ok:#0b7a4b;--warn:#9a6700;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+@media (prefers-color-scheme: dark){:root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--sub:#9aa7b5;--line:#2a323d;--accent:#79b0ff;--accent-soft:#1b2a44;--chip:#222a35;--ok:#58d39b;--warn:#e3b341;}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;font-size:15.5px;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header.top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--ink);font-size:16.5px;letter-spacing:-.01em}
+.brand small{color:var(--sub);font-weight:500;margin-left:6px;font-size:12px}
+nav.top a{color:var(--sub);margin-left:14px;font-size:13px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+main{padding:28px 0 60px}
+h1{font-size:30px;line-height:1.22;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:20px;letter-spacing:-.01em;margin:36px 0 12px}
+h3{font-size:15.5px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--sub);margin:0 0 18px;max-width:860px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chip.ok{color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:17px}
+.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;margin-top:auto;padding-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em}
+.stat span{color:var(--sub);font-size:12px}
+code,pre{font-family:var(--mono);font-size:12.5px}
+pre{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;overflow:auto;line-height:1.5;border:1px solid #222b36}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+pre code{background:none;padding:0}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.btn{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:7px 12px;font-size:13px;font-weight:600}
+.btn.alt{background:var(--panel);color:var(--accent);border:1px solid var(--line)}
+.btn:hover{text-decoration:none;opacity:.92}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
+.toolbar input[type=search]{flex:1 1 260px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar .count{color:var(--sub);font-size:12.5px;white-space:nowrap}
+.table-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);color:var(--sub);font-size:12px;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.title{min-width:240px;max-width:340px}
+td.title a{font-weight:700}
+td .sub{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+.detail{display:block;color:var(--sub);font-size:12px;margin-top:4px}
+.badge{display:inline-block;font-size:11.5px;background:var(--chip);color:var(--sub);padding:1px 7px;border-radius:999px;margin:0 4px 3px 0;white-space:nowrap}
+td.num{font-variant-numeric:tabular-nums}
+.empty{padding:22px;text-align:center;color:var(--sub)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{margin:8px 0 0;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:12.5px;background:var(--panel)}
+ul.sources{padding-left:18px;margin:6px 0}
+ul.sources li{margin:3px 0;font-size:13px}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 8px}
+.hero{background:linear-gradient(135deg,var(--accent-soft),transparent 70%);border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;margin-bottom:8px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:780px){
+  h1{font-size:24px}
+  body{font-size:14.5px}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 2px}
+  td{border:0;padding:6px 14px;display:grid;grid-template-columns:112px 1fr;gap:8px}
+  td.title{min-width:0;max-width:none;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:4px;display:block}
+  td::before{content:attr(data-label);color:var(--sub);font-size:11.5px;font-weight:600;padding-top:2px}
+  td.title::before{content:none}
+  td.empty::before{content:none}
+  td:empty{display:none}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Payment Gateway Fees Compared — Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Wise (2026)", "description": "US card processing rates, international surcharges, merchant-of-record tax handling, payout schedules and chargeback fees for Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Shopify Payments and Wise Business. Read from each provider's own pricing page on 2026-12-22; rates are for US accounts billing in USD.", "url": "https://big-storage.github.io/global-data-hub/datasets/payment-gateway-fees/", "identifier": "payment-gateway-fees", "version": "1.0", "dateModified": "2026-12-22T22:40:00+09:00", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Organization", "name": "Global Data Hub", "url": "https://big-storage.github.io/global-data-hub/"}, "publisher": {"@type": "Organization", "name": "Global Data Hub", "url": "https://big-storage.github.io/global-data-hub/"}, "keywords": ["Stripe fees", "PayPal merchant fees", "Paddle fees", "Lemon Squeezy fees", "Gumroad fees", "merchant of record comparison", "payment processor fees 2026", "Square fees"], "spatialCoverage": ["Global"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://big-storage.github.io/global-data-hub/api/v1/payment-gateway-fees.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://big-storage.github.io/global-data-hub/data/payment-gateway-fees.csv"}], "variableMeasured": ["id", "title", "category", "region", "summary", "key_value", "period", "details", "source_url", "verified_at", "provider", "fee_us", "international", "merchant_of_record", "payout_schedule", "chargeback_fee"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "Payment Gateway Fees Compared — Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Wise (2026) — JSON API", "description": "US card processing rates, international surcharges, merchant-of-record tax handling, payout schedules and chargeback fees for Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Shopify Payments and Wise Business. Read from each provider's own pricing page on 2026-12-22; rates are for US accounts billing in USD.", "url": "https://big-storage.github.io/global-data-hub/api/v1/payment-gateway-fees.json", "documentation": "https://big-storage.github.io/global-data-hub/datasets/payment-gateway-fees/", "termsOfService": "https://big-storage.github.io/global-data-hub/llms.txt", "provider": {"@type": "Organization", "name": "Global Data Hub", "url": "https://big-storage.github.io/global-data-hub/"}, "serviceType": "REST JSON dataset API", "responseFormat": "application/json"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which payment provider is cheapest for a US digital product sold online?", "acceptedAnswer": {"@type": "Answer", "text": "On a US domestic card, Stripe, Square (API), Wise Business and Shopify Payments all quote 2.9% + $0.30. PayPal Checkout is 3.49% + $0.49. Square's online invoice rate is 3.3% + $0.30. Merchant-of-record options cost more: Paddle/Lemon Squeezy 5% + $0.50, Stripe Managed Payments standard + 3.5%, and Gumroad about 12.9% + $0.80 after card processing."}}, {"@type": "Question", "name": "What is a merchant of record and which providers here are one?", "acceptedAnswer": {"@type": "Answer", "text": "A merchant of record (MoR) legally sells to the customer, calculates sales tax/VAT from the buyer's address and files/remits it. Paddle, Lemon Squeezy, Gumroad and Stripe Managed Payments are MoRs; Stripe, PayPal, Square, Shopify Payments and Wise are plain processors, so you register and remit sales tax yourself (Stripe Tax is an extra 0.5%)."}}, {"@type": "Question", "name": "When do I get paid?", "acceptedAnswer": {"@type": "Answer", "text": "Stripe standard payouts are 2-day rolling. Paddle pays monthly (converts on the 1st, paid by the 15th, $100 minimum). Lemon Squeezy (for existing stores) pays twice monthly after a 13-day hold. Gumroad pays weekly with a $100 minimum balance. Wise Business keeps the money in your Wise account in the currency paid, with no payout fee. Square deducts fees before transferring to your bank."}}, {"@type": "Question", "name": "Is Lemon Squeezy still available?", "acceptedAnswer": {"@type": "Answer", "text": "No for new sellers. Lemon Squeezy closed new sign-ups on 2026-11-16 and stops processing payments on 2027-03-31. Existing stores are being funneled to Stripe Managed Payments, which runs a 1.5% migration promo through 2027-12-01."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://big-storage.github.io/global-data-hub/"}, {"@type": "ListItem", "position": 2, "name": "Payment Gateway Fees", "item": "https://big-storage.github.io/global-data-hub/datasets/payment-gateway-fees/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html">Global Data Hub <small>verified data · JSON API</small></a>
+  <nav class="top">
+    <a href="../../index.html#datasets">Datasets</a>
+    <a href="../../index.html#api">API &amp; AI</a>
+    <a href="../../api/v1/manifest.json">manifest.json</a>
+    <a href="../../llms.txt">llms.txt</a>
+    <a href="../../openapi.json">openapi.json</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumb"><a href="../../index.html">← All datasets</a> / Tax, Money &amp; Consumer</p>
+<h1>Payment Gateway Fees Compared — Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Wise (2026)</h1>
+<p class="lede">US card processing rates, international surcharges, merchant-of-record tax handling, payout schedules and chargeback fees for Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Shopify Payments and Wise Business. Read from each provider&#x27;s own pricing page on 2026-12-22; rates are for US accounts billing in USD.</p>
+<div class="meta-row">
+  <span class="chip ok">9 items</span>
+  <span class="chip">Updated 2026-12-22T22:40:00+09:00</span>
+  <span class="chip">Schema v1.0</span>
+  <span class="chip">Facts only · source_url + verified_at on every row</span>
+</div>
+<div class="panel">
+  <h3>Get this dataset</h3>
+  <div class="btnrow">
+    <a class="btn" href="../../api/v1/payment-gateway-fees.json">JSON API</a>
+    <a class="btn alt" href="../../data/payment-gateway-fees.csv">Download CSV</a>
+    <a class="btn alt" href="../../api/v1/history/2026-12-22/payment-gateway-fees.json">Dated snapshot</a>
+  </div>
+  <p style="margin:6px 0 4px;color:var(--sub);font-size:13px">Endpoints: <code>GET /api/v1/payment-gateway-fees.json</code> · <code>GET /data/payment-gateway-fees.csv</code> · <code>GET /api/v1/history/{YYYY-MM-DD}/payment-gateway-fees.json</code></p>
+</div>
+<h2>Full table (9 items)</h2>
+<p class="lede" style="font-size:13px;margin-top:6px">Table columns: <code>provider</code>, <code>fee_us</code>, <code>international</code>, <code>merchant_of_record</code>, <code>payout_schedule</code>, <code>chargeback_fee</code>. Full field list in the JSON API below.</p>
+<div class="toolbar">
+  <label class="sr-only" for="q">Search items</label>
+  <input id="q" type="search" placeholder="Search Payment Gateway Fees...">
+  <label class="sr-only" for="cat">Filter by category</label>
+  <select id="cat"><option value="">All categories</option><option value="Merchant of record">Merchant of record</option><option value="Payment processor">Payment processor</option><option value="Platform processor">Platform processor</option></select>
+  <label class="sr-only" for="reg">Filter by region</label>
+  <select id="reg"><option value="">All regions</option><option value="Global">Global</option></select>
+  <span class="count" id="count">9 of 9 items</span>
+</div>
+<div class="table-wrap" id="table">
+<table>
+<thead><tr><th scope="col">Item</th><th scope="col">Provider</th><th scope="col">US card fee</th><th scope="col">International / extra fees</th><th scope="col">Merchant of record (tax)</th><th scope="col">Payout schedule</th><th scope="col">Chargeback / dispute</th><th scope="col">Source</th></tr></thead>
+<tbody>
+<tr data-q="stripe — standard us card pricing payment processor global the default developer payment api: 2.9% + $0.30 on us cards, with tax, billing and international fees layered on top. 2.9% + $0.30 domestic card · +1.5% international · 2-day rolling payout covers apple pay, google pay and link. stripe billing adds 0.7% of subscription volume; stripe tax basic adds 0.5% where you are registered. refunded payments do not return the processing fee. card-issued-in-another-country surcharge is 1.5%; cross-border currency conversion 1%. stripe 2.9% + $0.30 per successful card payment +1.5% for cards issued outside the us; +1% currency conversion; +0.5% manually keyed no — you register and remit sales tax (stripe tax adds 0.5% basic) 2-day rolling (standard) $15 per dispute; $15 more to counter (returned if you win)" data-cat="Payment processor" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Payment processor</span><span class="badge">Global</span><a href="https://stripe.com/pricing" rel="nofollow noopener" target="_blank">Stripe — standard US card pricing</a><span class="sub">The default developer payment API: 2.9% + $0.30 on US cards, with tax, billing and international fees layered on top.</span><span class="detail">Covers Apple Pay, Google Pay and Link. Stripe Billing adds 0.7% of subscription volume; Stripe Tax Basic adds 0.5% where you are registered. Refunded payments do not return the processing fee. Card-issued-in-another-country surcharge is 1.5%; cross-border currency conversion 1%.</span></td><td data-label="Provider">Stripe</td><td data-label="US card fee">2.9% + $0.30 per successful card payment</td><td data-label="International / extra fees">+1.5% for cards issued outside the US; +1% currency conversion; +0.5% manually keyed</td><td data-label="Merchant of record (tax)">No — you register and remit sales tax (Stripe Tax adds 0.5% Basic)</td><td class="num" data-label="Payout schedule">2-day rolling (standard)</td><td data-label="Chargeback / dispute">$15 per dispute; $15 more to counter (returned if you win)</td><td data-label="Source"><a href="https://stripe.com/pricing" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="stripe managed payments — merchant of record merchant of record global stripe&#x27;s merchant-of-record layer for cross-border sales tax and vat compliance; a 1.5% migration promotion runs for lemon squeezy stores through 2027-12-01. stripe processing + 3.5% of the transaction (merchant of record) aimed at sellers who were on lemon squeezy: a 1.5% migration promotion applies through 2027-12-01 (per stripe&#x27;s managed payments page read 2026-12-05). standard stripe per-transaction fees apply on top of the 3.5%. stripe standard stripe processing fee + 3.5% per successful transaction load handled by stripe as merchant of record in 80+ countries yes — stripe registers and remits sales tax/vat follows the stripe account payout schedule standard stripe dispute fee applies" data-cat="Merchant of record" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Merchant of record</span><span class="badge">Global</span><a href="https://stripe.com/managed-payments" rel="nofollow noopener" target="_blank">Stripe Managed Payments — merchant of record</a><span class="sub">Stripe&#x27;s merchant-of-record layer for cross-border sales tax and VAT compliance; a 1.5% migration promotion runs for Lemon Squeezy stores through 2027-12-01.</span><span class="detail">Aimed at sellers who were on Lemon Squeezy: a 1.5% migration promotion applies through 2027-12-01 (per Stripe&#x27;s Managed Payments page read 2026-12-05). Standard Stripe per-transaction fees apply on top of the 3.5%.</span></td><td data-label="Provider">Stripe</td><td data-label="US card fee">Standard Stripe processing fee + 3.5% per successful transaction</td><td data-label="International / extra fees">Load handled by Stripe as merchant of record in 80+ countries</td><td data-label="Merchant of record (tax)">Yes — Stripe registers and remits sales tax/VAT</td><td data-label="Payout schedule">Follows the Stripe account payout schedule</td><td data-label="Chargeback / dispute">Standard Stripe dispute fee applies</td><td data-label="Source"><a href="https://stripe.com/managed-payments" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="paypal — merchant fees (us) payment processor global highest headline rate among the plain processors (3.49% + $0.49) but familiar to buyers; only card payments through paypal drop to 2.99% + $0.49. 3.49% + $0.49 checkout · 2.99% + $0.49 card payments merchant and business fees updated 2026-11-04: us fixed fee is $0.49 (39p gbp, 39c eur equivalents). international commercial transactions add 1.5%; goods and services rate is 2.99% plus the fixed fee. paypal 3.49% + $0.49 (checkout, venmo, guest checkout) · 2.99% + $0.49 (card payments through paypal) +1.5% on international commercial transactions; fixed fee depends on the currency received no — you manage sales tax yourself balance is available in the paypal account; bank withdrawal timing follows account terms see paypal seller protection / dispute terms" data-cat="Payment processor" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Payment processor</span><span class="badge">Global</span><a href="https://www.paypal.com/us/business/paypal-business-fees" rel="nofollow noopener" target="_blank">PayPal — merchant fees (US)</a><span class="sub">Highest headline rate among the plain processors (3.49% + $0.49) but familiar to buyers; only card payments through PayPal drop to 2.99% + $0.49.</span><span class="detail">Merchant and business fees updated 2026-11-04: US fixed fee is $0.49 (39p GBP, 39c EUR equivalents). International commercial transactions add 1.5%; goods and services rate is 2.99% plus the fixed fee.</span></td><td data-label="Provider">PayPal</td><td data-label="US card fee">3.49% + $0.49 (Checkout, Venmo, Guest Checkout) · 2.99% + $0.49 (card payments through PayPal)</td><td data-label="International / extra fees">+1.5% on international commercial transactions; fixed fee depends on the currency received</td><td data-label="Merchant of record (tax)">No — you manage sales tax yourself</td><td data-label="Payout schedule">Balance is available in the PayPal account; bank withdrawal timing follows account terms</td><td data-label="Chargeback / dispute">See PayPal seller protection / dispute terms</td><td data-label="Source"><a href="https://www.paypal.com/us/business/paypal-business-fees" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="paddle — merchant of record merchant of record global flat 5% + $0.50 seller-of-record for saas and digital goods, with tax compliance built in and no international surcharge. 5% + $0.50 · merchant of record · monthly payout by the 15th contract extras to read: 3.5% on invoices paid by bank transfer, 10% of revenue recovered by checkout recovery, $15 per international bank transfer, up to 1.5% on non-usd payouts. products under $10 are quoted separately. 31 payout currencies, 5 balance currencies. paddle 5% + $0.50 per checkout transaction (on the tax-inclusive total) no extra international card surcharge; currency conversion up to 2% usd/eur/gbp, 2.5% others, up to 3% yes — tax collection, filing and remittance included monthly: converts on the 1st, paid by the 15th, $100 minimum up to $20 + the full refunded amount" data-cat="Merchant of record" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Merchant of record</span><span class="badge">Global</span><a href="https://www.paddle.com/pricing" rel="nofollow noopener" target="_blank">Paddle — merchant of record</a><span class="sub">Flat 5% + $0.50 seller-of-record for SaaS and digital goods, with tax compliance built in and no international surcharge.</span><span class="detail">Contract extras to read: 3.5% on invoices paid by bank transfer, 10% of revenue recovered by checkout recovery, $15 per international bank transfer, up to 1.5% on non-USD payouts. Products under $10 are quoted separately. 31 payout currencies, 5 balance currencies.</span></td><td data-label="Provider">Paddle</td><td data-label="US card fee">5% + $0.50 per checkout transaction (on the tax-inclusive total)</td><td data-label="International / extra fees">No extra international card surcharge; currency conversion up to 2% USD/EUR/GBP, 2.5% others, up to 3%</td><td data-label="Merchant of record (tax)">Yes — tax collection, filing and remittance included</td><td data-label="Payout schedule">Monthly: converts on the 1st, paid by the 15th, $100 minimum</td><td class="num" data-label="Chargeback / dispute">Up to $20 + the full refunded amount</td><td data-label="Source"><a href="https://www.paddle.com/pricing" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="lemon squeezy — merchant of record (closing) merchant of record global closed to new sellers: sign-ups shut on 2026-11-16 and payments stop on 2027-03-31 — existing stores must migrate (stripe managed payments is the promoted path). 5% + $0.50 · closed to new sign-ups 2026-11-16 · processing stops 2027-03-31 only relevant to sellers already on it. adds 1.5% on non-us transactions, 1.5% for paypal and 0.5% for subscriptions on top of 5% + $0.50. listed for comparison because stores that are moving still need to price the difference. lemon squeezy 5% + $0.50 (plus 0.5% for subscription payments) +1.5% non-us transactions; +1.5% paypal; payout 1% on non-us bank accounts or $0.50/3% via paypal yes — tax collection and remittance included twice monthly after a 13-day hold ($50 minimum) $15 per dispute + the refunded amount" data-cat="Merchant of record" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Merchant of record</span><span class="badge">Global</span><a href="https://www.lemonsqueezy.com/pricing" rel="nofollow noopener" target="_blank">Lemon Squeezy — merchant of record (closing)</a><span class="sub">Closed to new sellers: sign-ups shut on 2026-11-16 and payments stop on 2027-03-31 — existing stores must migrate (Stripe Managed Payments is the promoted path).</span><span class="detail">Only relevant to sellers already on it. Adds 1.5% on non-US transactions, 1.5% for PayPal and 0.5% for subscriptions on top of 5% + $0.50. Listed for comparison because stores that are moving still need to price the difference.</span></td><td data-label="Provider">Lemon Squeezy</td><td data-label="US card fee">5% + $0.50 (plus 0.5% for subscription payments)</td><td data-label="International / extra fees">+1.5% non-US transactions; +1.5% PayPal; payout 1% on non-US bank accounts or $0.50/3% via PayPal</td><td data-label="Merchant of record (tax)">Yes — tax collection and remittance included</td><td data-label="Payout schedule">Twice monthly after a 13-day hold ($50 minimum)</td><td class="num" data-label="Chargeback / dispute">$15 per dispute + the refunded amount</td><td data-label="Source"><a href="https://www.lemonsqueezy.com/pricing" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="gumroad — direct sales + marketplace merchant of record global the most expensive direct-sale option once card processing is added; marketplace (discover) sales are a flat 30% all-in. 10% + $0.50 + 2.9% + $0.30 card processing · discover marketplace flat 30% the pricing page quotes 10% + $0.50, but gumroad&#x27;s own fee help page says that excludes card processing of 2.9% + $0.30 — about 12.9% + $0.80 on a direct card sale. sales above $20,000 in a calendar month drop the platform part of a direct sale to 5% + $0.50 plus processing. bank payouts free to krw (₩40,000 minimum). gumroad 10% + $0.50 direct sale, plus card processing 2.9% + $0.30 (≈12.9% + $0.80 all-in) card processing applies to all card sales; paypal payouts +2% yes — merchant of record since january 2025 weekly ($100 minimum balance) refunded amount + gumroad resolution costs; no fixed fee published" data-cat="Merchant of record" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Merchant of record</span><span class="badge">Global</span><a href="https://gumroad.com/pricing" rel="nofollow noopener" target="_blank">Gumroad — direct sales + marketplace</a><span class="sub">The most expensive direct-sale option once card processing is added; marketplace (Discover) sales are a flat 30% all-in.</span><span class="detail">The pricing page quotes 10% + $0.50, but Gumroad&#x27;s own fee help page says that excludes card processing of 2.9% + $0.30 — about 12.9% + $0.80 on a direct card sale. Sales above $20,000 in a calendar month drop the platform part of a direct sale to 5% + $0.50 plus processing. Bank payouts free to KRW (₩40,000 minimum).</span></td><td data-label="Provider">Gumroad</td><td data-label="US card fee">10% + $0.50 direct sale, plus card processing 2.9% + $0.30 (≈12.9% + $0.80 all-in)</td><td data-label="International / extra fees">Card processing applies to all card sales; PayPal payouts +2%</td><td data-label="Merchant of record (tax)">Yes — merchant of record since January 2025</td><td class="num" data-label="Payout schedule">Weekly ($100 minimum balance)</td><td data-label="Chargeback / dispute">Refunded amount + Gumroad resolution costs; no fixed fee published</td><td data-label="Source"><a href="https://gumroad.com/pricing" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="square — square free plan (online &amp; in-person) payment processor global cheapest in-person rate (2.6% + 15¢) and api checkout on par with stripe; online invoices are higher at 3.3% + 30¢ unless on square plus ($49/mo, 2.9% + 30¢). online 3.3% + $0.30 · api 2.9% + $0.30 · in person 2.6% + $0.15 manual entry or card on file 3.5% + $0.15; ach bank transfer 1% ($1 minimum); afterpay 6% + $0.30. square plus ($49/mo) and square premium reduce rates. pricing page © 2026 block, inc. square 3.3% + $0.30 online invoice · 2.9% + $0.30 online api · 2.6% + $0.15 tap/dip/swipe +1.5% for cards issued outside your country no — you manage sales tax processing fees deducted before funds are transferred to the linked bank account see square dispute terms" data-cat="Payment processor" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Payment processor</span><span class="badge">Global</span><a href="https://squareup.com/us/en/payments/our-fees" rel="nofollow noopener" target="_blank">Square — Square Free plan (online &amp; in-person)</a><span class="sub">Cheapest in-person rate (2.6% + 15¢) and API checkout on par with Stripe; online invoices are higher at 3.3% + 30¢ unless on Square Plus ($49/mo, 2.9% + 30¢).</span><span class="detail">Manual entry or card on file 3.5% + $0.15; ACH bank transfer 1% ($1 minimum); Afterpay 6% + $0.30. Square Plus ($49/mo) and Square Premium reduce rates. Pricing page © 2026 Block, Inc.</span></td><td data-label="Provider">Square</td><td data-label="US card fee">3.3% + $0.30 online invoice · 2.9% + $0.30 online API · 2.6% + $0.15 tap/dip/swipe</td><td data-label="International / extra fees">+1.5% for cards issued outside your country</td><td data-label="Merchant of record (tax)">No — you manage sales tax</td><td data-label="Payout schedule">Processing fees deducted before funds are transferred to the linked bank account</td><td data-label="Chargeback / dispute">See Square dispute terms</td><td data-label="Source"><a href="https://squareup.com/us/en/payments/our-fees" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="shopify payments — online card rate platform processor global built-in processor for shopify stores; starts at 2.9% + $0.30 and gets lower on higher shopify plans or with third-party payment gateways (which add shopify&#x27;s own fee). 2.9% + $0.30 online card payment rate shown is the basic online card rate for us stores; in-person pos rates and premium-plan rates differ. using a third-party gateway adds shopify&#x27;s external transaction fee on top. shopify 2.9% + $0.30 per online card payment (entry plan) varies by plan and region; additional fees apply for currency conversion no — shopify tax / seller remits tax paid out with shopify order payouts (schedule set in shopify admin) see shopify payments chargeback terms" data-cat="Platform processor" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Platform processor</span><span class="badge">Global</span><a href="https://www.shopify.com/pricing" rel="nofollow noopener" target="_blank">Shopify Payments — online card rate</a><span class="sub">Built-in processor for Shopify stores; starts at 2.9% + $0.30 and gets lower on higher Shopify plans or with third-party payment gateways (which add Shopify&#x27;s own fee).</span><span class="detail">Rate shown is the basic online card rate for US stores; in-person POS rates and premium-plan rates differ. Using a third-party gateway adds Shopify&#x27;s external transaction fee on top.</span></td><td data-label="Provider">Shopify</td><td data-label="US card fee">2.9% + $0.30 per online card payment (entry plan)</td><td data-label="International / extra fees">Varies by plan and region; additional fees apply for currency conversion</td><td data-label="Merchant of record (tax)">No — Shopify Tax / seller remits tax</td><td data-label="Payout schedule">Paid out with Shopify order payouts (schedule set in Shopify admin)</td><td data-label="Chargeback / dispute">See Shopify Payments chargeback terms</td><td data-label="Source"><a href="https://www.shopify.com/pricing" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="wise business — accept card payments payment processor global payment links, invoices and qr codes in 17+ currencies with no monthly fee and funds held in the customer&#x27;s currency. 2.9% + $0.30 domestic · 4.2% + $0.30 international/business cards · no monthly fee optional conversion at wise&#x27;s standard rate. currently offered only to eligible businesses in certain countries with restricted business types. visa, mastercard and maestro cards accepted. wise 2.9% + $0.30 (domestic consumer cards) 4.2% + $0.30 for international cards and for any business card no — you manage sales tax no payout fees — funds land in the wise account in the currency the customer paid see wise terms" data-cat="Payment processor" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Payment processor</span><span class="badge">Global</span><a href="https://wise.com/us/business/accept-card-payments/" rel="nofollow noopener" target="_blank">Wise Business — accept card payments</a><span class="sub">Payment links, invoices and QR codes in 17+ currencies with no monthly fee and funds held in the customer&#x27;s currency.</span><span class="detail">Optional conversion at Wise&#x27;s standard rate. Currently offered only to eligible businesses in certain countries with restricted business types. Visa, Mastercard and Maestro cards accepted.</span></td><td data-label="Provider">Wise</td><td class="num" data-label="US card fee">2.9% + $0.30 (domestic consumer cards)</td><td data-label="International / extra fees">4.2% + $0.30 for international cards and for any business card</td><td data-label="Merchant of record (tax)">No — you manage sales tax</td><td data-label="Payout schedule">No payout fees — funds land in the Wise account in the currency the customer paid</td><td data-label="Chargeback / dispute">See Wise terms</td><td data-label="Source"><a href="https://wise.com/us/business/accept-card-payments/" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+</tbody>
+</table>
+<p class="empty" id="empty" style="display:none">No items match your filter.</p>
+</div>
+<h2>API examples</h2>
+<pre><code>curl -s https://big-storage.github.io/global-data-hub/api/v1/payment-gateway-fees.json | python3 -m json.tool | head -40</code></pre>
+<pre><code>import json, urllib.request
+data = json.load(urllib.request.urlopen(&#x27;https://big-storage.github.io/global-data-hub/api/v1/payment-gateway-fees.json&#x27;))
+print(data[&#x27;title&#x27;], data[&#x27;item_count&#x27;], &#x27;items&#x27;)
+for row in data[&#x27;items&#x27;][:3]:
+    print(&#x27;-&#x27;, row[&#x27;title&#x27;], &#x27;|&#x27;, row[&#x27;key_value&#x27;])</code></pre>
+<pre><code>const res = await fetch(&#x27;https://big-storage.github.io/global-data-hub/api/v1/payment-gateway-fees.json&#x27;);
+const data = await res.json();
+console.log(data.item_count, data.items.map(i =&gt; i.title).slice(0, 5));</code></pre>
+<h2>Source policy</h2>
+<p class="lede">Every item is facts only, checked against official or primary public sources on the date in verified_at and linked from source_url. No invented numbers, no sample/dummy rows and no personal data. Prices, rules and limits change: re-check the source link before relying on a value.</p>
+<h2>Sources checked</h2>
+<ul class="sources">
+<li><a href="https://stripe.com/pricing" rel="nofollow noopener" target="_blank">Stripe Pricing</a></li>
+<li><a href="https://stripe.com/managed-payments" rel="nofollow noopener" target="_blank">Stripe Managed Payments</a></li>
+<li><a href="https://www.paypal.com/us/business/paypal-business-fees" rel="nofollow noopener" target="_blank">PayPal Business Fees</a></li>
+<li><a href="https://www.paddle.com/pricing" rel="nofollow noopener" target="_blank">Paddle Pricing</a></li>
+<li><a href="https://www.lemonsqueezy.com/pricing" rel="nofollow noopener" target="_blank">Lemon Squeezy Pricing</a></li>
+<li><a href="https://gumroad.com/pricing" rel="nofollow noopener" target="_blank">Gumroad Pricing</a></li>
+<li><a href="https://squareup.com/us/en/payments/our-fees" rel="nofollow noopener" target="_blank">Square Payments Fees</a></li>
+<li><a href="https://www.shopify.com/pricing" rel="nofollow noopener" target="_blank">Shopify Pricing</a></li>
+<li><a href="https://wise.com/us/business/accept-card-payments/" rel="nofollow noopener" target="_blank">Wise Business Card Payments</a></li>
+</ul>
+<h2>FAQ</h2>
+<details class="faq"><summary>Which payment provider is cheapest for a US digital product sold online?</summary><p>On a US domestic card, Stripe, Square (API), Wise Business and Shopify Payments all quote 2.9% + $0.30. PayPal Checkout is 3.49% + $0.49. Square&#x27;s online invoice rate is 3.3% + $0.30. Merchant-of-record options cost more: Paddle/Lemon Squeezy 5% + $0.50, Stripe Managed Payments standard + 3.5%, and Gumroad about 12.9% + $0.80 after card processing.</p></details>
+<details class="faq"><summary>What is a merchant of record and which providers here are one?</summary><p>A merchant of record (MoR) legally sells to the customer, calculates sales tax/VAT from the buyer&#x27;s address and files/remits it. Paddle, Lemon Squeezy, Gumroad and Stripe Managed Payments are MoRs; Stripe, PayPal, Square, Shopify Payments and Wise are plain processors, so you register and remit sales tax yourself (Stripe Tax is an extra 0.5%).</p></details>
+<details class="faq"><summary>When do I get paid?</summary><p>Stripe standard payouts are 2-day rolling. Paddle pays monthly (converts on the 1st, paid by the 15th, $100 minimum). Lemon Squeezy (for existing stores) pays twice monthly after a 13-day hold. Gumroad pays weekly with a $100 minimum balance. Wise Business keeps the money in your Wise account in the currency paid, with no payout fee. Square deducts fees before transferring to your bank.</p></details>
+<details class="faq"><summary>Is Lemon Squeezy still available?</summary><p>No for new sellers. Lemon Squeezy closed new sign-ups on 2026-11-16 and stops processing payments on 2027-03-31. Existing stores are being funneled to Stripe Managed Payments, which runs a 1.5% migration promo through 2027-12-01.</p></details>
+<p style="margin-top:22px;color:var(--sub);font-size:13.5px">Related free calculators (mortgage, 401(k), tax, unit conversion): <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a></p>
+</div></main>
+<script>
+(function(){
+  var input=document.getElementById('q');
+  var catSel=document.getElementById('cat');
+  var regSel=document.getElementById('reg');
+  var rows=Array.prototype.slice.call(document.querySelectorAll('tbody tr[data-q]'));
+  var count=document.getElementById('count');
+  function apply(){
+    var q=(input&&input.value||'').toLowerCase().trim();
+    var c=catSel?catSel.value:'';
+    var r=regSel?regSel.value:'';
+    var n=0;
+    rows.forEach(function(tr){
+      var ok=(!q||tr.getAttribute('data-q').indexOf(q)!==-1)
+        &&(!c||tr.getAttribute('data-cat')===c)
+        &&(!r||tr.getAttribute('data-reg')===r);
+      tr.style.display=ok?'':'none';
+      if(ok)n++;
+    });
+    if(count)count.textContent=n+' of '+rows.length+' items';
+    var empty=document.getElementById('empty');
+    if(empty)empty.style.display=n?'none':'block';
+  }
+  [input,catSel,regSel].forEach(function(el){if(el)el.addEventListener('input',apply);el&&el.addEventListener('change',apply);});
+  apply();
+})();
+</script>
+<footer><div class="wrap">
+  <p><strong>Global Data Hub</strong> — facts verified against official sources; every item carries <code>source_url</code> and <code>verified_at</code>. No personal data. Re-check the linked source before acting on a price or rule.</p>
+  <p>AI &amp; developer index: <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="../../openapi.json">openapi.json</a> · <a href="../../api/v1/manifest.json">manifest.json</a> · <a href="../../sitemap.xml">sitemap.xml</a> · <a href="../../robots.txt">robots.txt</a></p>
+  <p>More free tools and calculators: <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a> (mortgage, 401(k), tax and unit calculators).</p>
+</div></footer>
+</body>
+</html>

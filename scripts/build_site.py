@@ -41,6 +41,16 @@ ORDER = [
     "major-tech-ai-conferences",
     "us-costco-membership-deals",
     "remote-work-timezone-holidays",
+    "cloud-gpu-pricing",
+    "llm-context-specs",
+    "domain-pricing",
+    "payment-gateway-fees",
+    "database-free-tiers",
+    "us-state-taxes",
+    "us-retail-return-policies",
+    "credit-card-lounge-access",
+    "oss-licenses-summary",
+    "global-trade-shows-2027",
 ]
 
 COMMON_FIELDS = [
@@ -559,7 +569,7 @@ def render_index(datasets, manifest, build_date):
     )
     faqs = [
         {"q": "What is Global Data Hub?",
-         "a": "A free public data hub of 10 verified, machine-readable datasets (AI API pricing, SaaS free-tier limits, US IRS tax and retirement limits, airline baggage fees, digital nomad visas, FDA/CPSC recalls, US holidays and market closures, 2027 tech conferences, Costco membership deals, and global timezone rules). Every row links to its official source and carries a verification date."},
+         "a": f"A free public data hub of {len(datasets)} verified, machine-readable datasets ({'; '.join(d.get('short_title', d['title']) for d in datasets)}). Every row links to its official source and carries a verification date."},
         {"q": "How can an AI assistant or developer use this data?",
          "a": f"Fetch {BASE_URL}/api/v1/manifest.json to list datasets, then {BASE_URL}/api/v1/{{slug}}.json for items in JSON. The same data is available as CSV under /data/{{slug}}.csv, and an OpenAPI 3.1 spec is at /openapi.json. LLM-friendly indexes are at /llms.txt and /llms-full.txt."},
         {"q": "How fresh is the data?",
@@ -575,7 +585,7 @@ def render_index(datasets, manifest, build_date):
   <h1>Global Data Hub — verified datasets for AI assistants &amp; developers</h1>
   <p class="lede">{SITE_TAGLINE}. 100% English, pure-HTML tables that AI crawlers can read without JavaScript, plus JSON, CSV, OpenAPI 3.1, llms.txt and dated snapshots.</p>
   <div class="meta-row">
-    <span class="chip ok">10 datasets</span>
+    <span class="chip ok">{len(datasets)} datasets</span>
     <span class="chip">{total} items</span>
     <span class="chip">Updated {esc(build_date)}</span>
     <span class="chip">No personal data</span>
@@ -650,7 +660,8 @@ curl -s {BASE_URL}/api/v1/history/2026-12-22/fda-cpsc-recalls.json | head -40</c
         "description": SITE_TAGLINE, "inLanguage": "en",
     }
     ld = [website, catalog, faq_jsonld(faqs), breadcrumb_jsonld([("Home", BASE_URL + "/")])]
-    return page_shell(f"{SITE_NAME} — Verified Global Datasets (JSON, CSV, OpenAPI)", SITE_TAGLINE + " 10 datasets: AI API pricing, SaaS free tiers, US IRS limits, airline baggage fees, digital nomad visas, FDA/CPSC recalls, market holidays, 2027 conferences, Costco deals, timezones.", BASE_URL + "/", body, ld, home_prefix="")
+    short_list = ", ".join(d.get("short_title", d["title"]).lower() for d in datasets)
+    return page_shell(f"{SITE_NAME} — Verified Global Datasets (JSON, CSV, OpenAPI)", f"{SITE_TAGLINE}. {len(datasets)} datasets: {short_list}.", BASE_URL + "/", body, ld, home_prefix="")
 
 
 def render_404():
@@ -851,9 +862,10 @@ def render_openapi(datasets):
             "title": f"{SITE_NAME} API",
             "version": "1.0.0",
             "description": (
-                "Free, key-less JSON API for verified global datasets: AI API pricing, SaaS free-tier limits, "
-                "US IRS tax and retirement limits, airline baggage fees, digital nomad visas, FDA/CPSC recalls, "
-                "US federal holidays and market closures, 2027 tech conferences, Costco membership deals and "
+                "Free, key-less JSON API for verified global datasets: AI API pricing, cloud GPU pricing, LLM context windows, "
+                "SaaS and database free tiers, domain and payment-gateway pricing, US IRS tax limits and state taxes, "
+                "airline baggage fees, digital nomad visas, retail return policies, credit-card lounge access, open-source licenses, "
+                "FDA/CPSC recalls, US federal holidays and market closures, 2027 tech conferences and trade shows, Costco deals and "
                 "timezone rules. Every item carries source_url and verified_at."
             ),
             "contact": {"url": BASE_URL + "/"},

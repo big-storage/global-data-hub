@@ -4,8 +4,8 @@
   "homepage": "https://big-storage.github.io/global-data-hub/",
   "updated_at": "2026-12-22",
   "schema_version": "1.0",
-  "dataset_count": 10,
-  "item_count_total": 276,
+  "dataset_count": 20,
+  "item_count_total": 482,
   "llms_txt": "https://big-storage.github.io/global-data-hub/llms.txt",
   "llms_full_txt": "https://big-storage.github.io/global-data-hub/llms-full.txt",
   "openapi": "https://big-storage.github.io/global-data-hub/openapi.json",
@@ -476,6 +476,539 @@
         {
           "key": "weekend",
           "label": "Weekend"
+        }
+      ]
+    },
+    {
+      "dataset": "cloud-gpu-pricing",
+      "title": "Cloud GPU Pricing Tracker — AWS, GCP, Azure, RunPod, Lambda, Modal, CoreWeave (2026)",
+      "short_title": "Cloud GPU Pricing",
+      "description": "On-demand, spot, cluster and serverless GPU list prices in USD per GPU-hour from AWS, Google Cloud, Azure and the specialist GPU clouds RunPod, Lambda, Modal, CoreWeave, Together AI, Vast.ai and Hyperstack. Read from each provider's own pricing page or price list on 2026-12-22; storage, egress, taxes and region multipliers are extra.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 46,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/cloud-gpu-pricing/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/cloud-gpu-pricing.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/cloud-gpu-pricing.csv",
+      "keywords": [
+        "cloud GPU pricing",
+        "H100 price per hour",
+        "H200 price",
+        "B200 rental",
+        "A100 price per hour",
+        "RunPod pricing",
+        "Lambda GPU pricing",
+        "Modal pricing",
+        "CoreWeave pricing",
+        "GPU cost comparison"
+      ],
+      "columns": [
+        {
+          "key": "provider",
+          "label": "Provider"
+        },
+        {
+          "key": "gpu_model",
+          "label": "GPU"
+        },
+        {
+          "key": "vram_gb",
+          "label": "VRAM (GB)"
+        },
+        {
+          "key": "price_usd_per_gpu_hour",
+          "label": "USD / GPU-hour"
+        },
+        {
+          "key": "pricing_type",
+          "label": "Price type"
+        },
+        {
+          "key": "billing",
+          "label": "Billing unit"
+        },
+        {
+          "key": "region",
+          "label": "Region"
+        }
+      ]
+    },
+    {
+      "dataset": "llm-context-specs",
+      "title": "LLM Context Window & Modality Specs — GPT-6.3, Claude 5.6, Gemini 4, Llama, Mistral & More (2026)",
+      "short_title": "LLM Context Windows & Specs",
+      "description": "Context-window size, maximum output tokens, supported input/output modalities, open-weight status and release date for the current frontier and budget LLMs from OpenAI, Anthropic, Google, xAI, Meta, Mistral AI, DeepSeek, Alibaba Qwen, Moonshot AI, MiniMax, Z.ai and Tencent. Read from provider model documentation and model catalogs on 2026-12-22.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 31,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/llm-context-specs/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/llm-context-specs.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/llm-context-specs.csv",
+      "keywords": [
+        "LLM context window",
+        "context length comparison",
+        "GPT-6.3 context",
+        "Claude 5.6 context",
+        "Gemini 4 context",
+        "multimodal LLM",
+        "open weights models",
+        "max output tokens"
+      ],
+      "columns": [
+        {
+          "key": "provider",
+          "label": "Provider"
+        },
+        {
+          "key": "model_id",
+          "label": "Model ID"
+        },
+        {
+          "key": "context_window_tokens",
+          "label": "Context window (tokens)"
+        },
+        {
+          "key": "max_output_tokens",
+          "label": "Max output (tokens)"
+        },
+        {
+          "key": "input_modalities",
+          "label": "Input modalities"
+        },
+        {
+          "key": "output_modalities",
+          "label": "Output modalities"
+        },
+        {
+          "key": "open_weights",
+          "label": "Open weights"
+        },
+        {
+          "key": "released",
+          "label": "Released"
+        }
+      ]
+    },
+    {
+      "dataset": "domain-pricing",
+      "title": "Domain Registrar Pricing Comparison — .com, .io, .ai, .dev Registration & Renewal (2026)",
+      "short_title": "Domain Registrar Pricing",
+      "description": "What .com, .io, .ai and .dev domains cost to register and renew at Cloudflare Registrar, Porkbun, Namecheap, Dynadot, Spaceship, GoDaddy, Amazon Route 53, Gandi and Name.com — read from registrar price lists on 2026-12-22. Renewal prices and registry-fee pass-through decide the real cost, not the first-year teaser.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 9,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/domain-pricing/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/domain-pricing.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/domain-pricing.csv",
+      "keywords": [
+        "domain price comparison",
+        ".com renewal price",
+        ".io renewal price",
+        ".ai domain cost",
+        ".dev domain price",
+        "Cloudflare Registrar pricing",
+        "Porkbun pricing",
+        "cheapest domain registrar"
+      ],
+      "columns": [
+        {
+          "key": "registrar",
+          "label": "Registrar"
+        },
+        {
+          "key": "com_register",
+          "label": ".com register (USD)"
+        },
+        {
+          "key": "com_renewal",
+          "label": ".com renewal (USD)"
+        },
+        {
+          "key": "io_renewal",
+          "label": ".io renewal (USD)"
+        },
+        {
+          "key": "ai_renewal",
+          "label": ".ai renewal (USD)"
+        },
+        {
+          "key": "dev_renewal",
+          "label": ".dev renewal (USD)"
+        },
+        {
+          "key": "whois_privacy",
+          "label": "WHOIS privacy"
+        }
+      ]
+    },
+    {
+      "dataset": "payment-gateway-fees",
+      "title": "Payment Gateway Fees Compared — Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Wise (2026)",
+      "short_title": "Payment Gateway Fees",
+      "description": "US card processing rates, international surcharges, merchant-of-record tax handling, payout schedules and chargeback fees for Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Shopify Payments and Wise Business. Read from each provider's own pricing page on 2026-12-22; rates are for US accounts billing in USD.",
+      "category_group": "Tax, Money & Consumer",
+      "item_count": 9,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/payment-gateway-fees/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/payment-gateway-fees.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/payment-gateway-fees.csv",
+      "keywords": [
+        "Stripe fees",
+        "PayPal merchant fees",
+        "Paddle fees",
+        "Lemon Squeezy fees",
+        "Gumroad fees",
+        "merchant of record comparison",
+        "payment processor fees 2026",
+        "Square fees"
+      ],
+      "columns": [
+        {
+          "key": "provider",
+          "label": "Provider"
+        },
+        {
+          "key": "fee_us",
+          "label": "US card fee"
+        },
+        {
+          "key": "international",
+          "label": "International / extra fees"
+        },
+        {
+          "key": "merchant_of_record",
+          "label": "Merchant of record (tax)"
+        },
+        {
+          "key": "payout_schedule",
+          "label": "Payout schedule"
+        },
+        {
+          "key": "chargeback_fee",
+          "label": "Chargeback / dispute"
+        }
+      ]
+    },
+    {
+      "dataset": "database-free-tiers",
+      "title": "Cloud Database & Vector DB Free Tiers — Supabase, Neon, MongoDB, Pinecone, Qdrant, Upstash & More (2026)",
+      "short_title": "Database Free Tiers",
+      "description": "Free-tier limits for managed SQL, document, key-value and vector databases in December 2026: Supabase, Neon, MongoDB Atlas, Pinecone, Qdrant, Weaviate, Upstash, Cloudflare D1, Firebase Firestore/Realtime Database, Turso, Redis Cloud, TiDB Cloud Starter and Aiven — plus PlanetScale's retired free tier. Storage caps, usage meters, idle/pause rules and the first paid step, read from vendor pricing pages on 2026-12-22.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 17,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/database-free-tiers/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/database-free-tiers.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/database-free-tiers.csv",
+      "keywords": [
+        "free database hosting",
+        "Supabase free tier",
+        "Neon free plan",
+        "MongoDB Atlas M0",
+        "Pinecone free tier",
+        "Qdrant free tier",
+        "Upstash free",
+        "vector database free tier",
+        "Cloudflare D1 limits"
+      ],
+      "columns": [
+        {
+          "key": "service",
+          "label": "Service"
+        },
+        {
+          "key": "db_type",
+          "label": "Database type"
+        },
+        {
+          "key": "free_plan",
+          "label": "Free plan"
+        },
+        {
+          "key": "storage",
+          "label": "Storage cap"
+        },
+        {
+          "key": "usage_cap",
+          "label": "Usage cap"
+        },
+        {
+          "key": "idle_rule",
+          "label": "Idle / pause rule"
+        },
+        {
+          "key": "paid_from",
+          "label": "First paid tier"
+        },
+        {
+          "key": "card_required",
+          "label": "Card required"
+        }
+      ]
+    },
+    {
+      "dataset": "us-state-taxes",
+      "title": "US State Sales Tax & Income Tax Overview — 20 Key States (2026)",
+      "short_title": "US State Sales Tax & Income Tax",
+      "description": "2026 sales tax rates (state, average local and combined) and individual income tax structure for 20 key US states: California, New York, Texas, Florida, Washington, Delaware, Oregon, Nevada, New Hampshire, Wyoming, Alaska, Colorado, Illinois, New Jersey, North Carolina, Pennsylvania, Massachusetts, Tennessee, Utah and South Dakota. Sales tax figures are Tax Foundation population-weighted rates as of 2026-01-01; income tax rates are as of 2026-01-01 and verified 2026-12-22.",
+      "category_group": "Tax, Money & Consumer",
+      "item_count": 20,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/us-state-taxes/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-state-taxes.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-state-taxes.csv",
+      "keywords": [
+        "state sales tax rates 2026",
+        "state income tax rates",
+        "no income tax states",
+        "no sales tax states",
+        "California sales tax",
+        "Texas sales tax",
+        "New York income tax",
+        "combined sales tax rate"
+      ],
+      "columns": [
+        {
+          "key": "state",
+          "label": "State"
+        },
+        {
+          "key": "state_sales_tax",
+          "label": "State sales tax"
+        },
+        {
+          "key": "avg_local_sales_tax",
+          "label": "Avg. local sales tax"
+        },
+        {
+          "key": "combined_sales_tax",
+          "label": "Combined sales tax"
+        },
+        {
+          "key": "income_tax_structure",
+          "label": "Income tax structure"
+        },
+        {
+          "key": "top_income_tax_rate",
+          "label": "Top income tax rate"
+        }
+      ]
+    },
+    {
+      "dataset": "us-retail-return-policies",
+      "title": "US Retail Return Policies & 2026 Holiday Return Deadlines — Amazon, Walmart, Target, Best Buy, Costco & More",
+      "short_title": "US Retail Return Policies",
+      "description": "Standard return windows, 2026 holiday return deadlines, receipt rules, restocking fees and return-shipping costs for 18 major US retailers: Amazon, Walmart, Target, Best Buy, Costco, Apple, Nike, Home Depot, Lowe's, Macy's, Kohl's, Nordstrom, Nordstrom Rack, Sephora, Sam's Club, IKEA, Gap, Old Navy and SHEIN. Read from retailer return pages on 2026-12-22.",
+      "category_group": "Retail & Shopping",
+      "item_count": 19,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/us-retail-return-policies/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-retail-return-policies.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-retail-return-policies.csv",
+      "keywords": [
+        "return policy 2026",
+        "holiday return deadline 2026",
+        "Amazon return policy",
+        "Walmart return policy",
+        "Target return policy",
+        "Best Buy return policy",
+        "Costco return policy",
+        "Apple return policy"
+      ],
+      "columns": [
+        {
+          "key": "retailer",
+          "label": "Retailer"
+        },
+        {
+          "key": "category",
+          "label": "Category"
+        },
+        {
+          "key": "standard_window",
+          "label": "Standard return window"
+        },
+        {
+          "key": "holiday_deadline_2026",
+          "label": "2026 holiday deadline"
+        },
+        {
+          "key": "receipt_rule",
+          "label": "Receipt rule"
+        },
+        {
+          "key": "restocking_fee",
+          "label": "Restocking fee"
+        },
+        {
+          "key": "return_shipping",
+          "label": "Return shipping"
+        }
+      ]
+    },
+    {
+      "dataset": "credit-card-lounge-access",
+      "title": "Credit Card Airport Lounge Access Compared — Annual Fees, Guest Rules & Visit Caps (2026)",
+      "short_title": "Credit Card Lounge Access",
+      "description": "Which US credit cards open which airport lounges in December 2026 — annual fees, lounge networks, guest pricing, visit caps and authorized-user rules for the Amex Platinum and Business Platinum, Chase Sapphire Reserve (personal and business), Capital One Venture X (personal and business), Citi Strata Elite, Citi / AAdvantage Executive, Delta SkyMiles Reserve, United Club Card and Explorer, Atmos Rewards Summit, Marriott Bonvoy Brilliant, Ritz-Carlton, Bank of America Premium Rewards Elite and U.S. Bank Altitude Connect. Terms change: verify with the issuer before applying.",
+      "category_group": "Tax, Money & Consumer",
+      "item_count": 17,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/credit-card-lounge-access/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/credit-card-lounge-access.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/credit-card-lounge-access.csv",
+      "keywords": [
+        "credit card lounge access",
+        "Amex Platinum lounge access",
+        "Chase Sapphire Reserve lounges",
+        "Capital One Venture X lounge",
+        "Priority Pass credit card",
+        "airport lounge annual fee comparison",
+        "Delta Sky Club visits",
+        "Admirals Club card"
+      ],
+      "columns": [
+        {
+          "key": "card",
+          "label": "Card"
+        },
+        {
+          "key": "issuer",
+          "label": "Issuer"
+        },
+        {
+          "key": "annual_fee",
+          "label": "Annual fee (USD)"
+        },
+        {
+          "key": "lounge_networks",
+          "label": "Lounges included"
+        },
+        {
+          "key": "guest_policy",
+          "label": "Guest policy"
+        },
+        {
+          "key": "visit_cap",
+          "label": "Visit cap"
+        },
+        {
+          "key": "authorized_users",
+          "label": "Authorized users"
+        }
+      ]
+    },
+    {
+      "dataset": "oss-licenses-summary",
+      "title": "Open-Source Licenses Cheat Sheet — MIT, Apache-2.0, GPL-3.0, AGPL, BSD, MPL, LGPL & Source-Available (2026)",
+      "short_title": "Open-Source Licenses",
+      "description": "What each open-source license lets you do and what it makes you disclose: MIT, Apache-2.0, BSD-2/3-Clause, ISC, zlib, MPL-2.0, LGPL-3.0, GPL-3.0, AGPL-3.0, Unlicense and CC0 — plus the source-available licenses Elastic-2.0, SSPL-1.0, BUSL-1.1 and FSL-1.1. Commercial use, patent grants, copyleft scope, source-disclosure duties and the network trigger, checked against Choose a License and license FAQs on 2026-12-22.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 16,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/oss-licenses-summary/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/oss-licenses-summary.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/oss-licenses-summary.csv",
+      "keywords": [
+        "open source license comparison",
+        "MIT vs Apache 2.0",
+        "GPL vs AGPL",
+        "BSD license",
+        "MPL 2.0",
+        "LGPL",
+        "source available license",
+        "BUSL SSPL Elastic license"
+      ],
+      "columns": [
+        {
+          "key": "license",
+          "label": "License"
+        },
+        {
+          "key": "spdx_id",
+          "label": "SPDX ID"
+        },
+        {
+          "key": "osi_approved",
+          "label": "OSI-approved open source"
+        },
+        {
+          "key": "commercial_use",
+          "label": "Commercial use"
+        },
+        {
+          "key": "patent_grant",
+          "label": "Express patent grant"
+        },
+        {
+          "key": "copyleft_scope",
+          "label": "Copyleft scope"
+        },
+        {
+          "key": "disclose_source",
+          "label": "Must disclose source"
+        },
+        {
+          "key": "same_license",
+          "label": "Derivatives must use same license"
+        },
+        {
+          "key": "network_trigger",
+          "label": "Network use triggers obligations"
+        }
+      ]
+    },
+    {
+      "dataset": "global-trade-shows-2027",
+      "title": "2027 Global Tech & Consumer Trade Shows and Product Launch Calendar — CES, MWC, NAB, Computex, IFA, TGS",
+      "short_title": "2027 Trade Shows & Launches",
+      "description": "Confirmed 2027 dates and cities for the world's major technology and consumer trade shows — CES, MWC Barcelona, NAB Show, Hannover Messe, Canton Fair, COMPUTEX, MWC Shanghai, ChinaJoy, IFA Berlin, Tokyo Game Show, GITEX Global and Slush — plus the expected windows for 2027 consumer product launches from Samsung, Apple, Google and Meta and the AWS re:Invent finale. Confirmed dates come from organizers; unannounced dates are labeled as expected, not guessed. Checked 2026-12-22.",
+      "category_group": "Events & Calendars",
+      "item_count": 22,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/global-trade-shows-2027/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/global-trade-shows-2027.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/global-trade-shows-2027.csv",
+      "keywords": [
+        "2027 trade shows",
+        "CES 2027 dates",
+        "MWC 2027",
+        "NAB Show 2027",
+        "Computex 2027",
+        "IFA 2027",
+        "Tokyo Game Show 2027",
+        "2027 product launches",
+        "iPhone 18 launch 2027",
+        "Galaxy S27 release"
+      ],
+      "columns": [
+        {
+          "key": "event",
+          "label": "Event"
+        },
+        {
+          "key": "event_type",
+          "label": "Type"
+        },
+        {
+          "key": "date_window_2027",
+          "label": "2027 dates"
+        },
+        {
+          "key": "city",
+          "label": "City"
+        },
+        {
+          "key": "venue",
+          "label": "Venue"
+        },
+        {
+          "key": "status",
+          "label": "Status"
+        },
+        {
+          "key": "what_to_watch",
+          "label": "What to watch"
         }
       ]
     }

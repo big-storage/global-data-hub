@@ -4,7 +4,7 @@ Verified, machine-readable datasets for global AI assistants and developers — 
 
 **Live site:** https://big-storage.github.io/global-data-hub/
 
-## Datasets (10)
+## Datasets (20)
 
 | # | Slug | Title | Items |
 |---|------|-------|------:|
@@ -18,8 +18,18 @@ Verified, machine-readable datasets for global AI assistants and developers — 
 | 8 | `major-tech-ai-conferences` | Global AI & Software Conferences Calendar (2027) | 32 |
 | 9 | `us-costco-membership-deals` | US Costco Membership Tiers, Fees & Current Promotions (2026-2027) | 15 |
 | 10 | `remote-work-timezone-holidays` | Major Tech Hub Timezones & Business Day Rules (2027) | 26 |
+| 11 | `cloud-gpu-pricing` | Cloud GPU Pricing Tracker — AWS, GCP, Azure, RunPod, Lambda, Modal, CoreWeave (2026) | 46 |
+| 12 | `llm-context-specs` | LLM Context Window & Modality Specs — GPT-6.3, Claude 5.6, Gemini 4, Llama, Mistral & More (2026) | 31 |
+| 13 | `domain-pricing` | Domain Registrar Pricing Comparison — .com, .io, .ai, .dev Registration & Renewal (2026) | 9 |
+| 14 | `payment-gateway-fees` | Payment Gateway Fees Compared — Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Wise (2026) | 9 |
+| 15 | `database-free-tiers` | Cloud Database & Vector DB Free Tiers — Supabase, Neon, MongoDB, Pinecone, Qdrant, Upstash & More (2026) | 17 |
+| 16 | `us-state-taxes` | US State Sales Tax & Income Tax Overview — 20 Key States (2026) | 20 |
+| 17 | `us-retail-return-policies` | US Retail Return Policies & 2026 Holiday Return Deadlines — Amazon, Walmart, Target, Best Buy, Costco & More | 19 |
+| 18 | `credit-card-lounge-access` | Credit Card Airport Lounge Access Compared — Annual Fees, Guest Rules & Visit Caps (2026) | 17 |
+| 19 | `oss-licenses-summary` | Open-Source Licenses Cheat Sheet — MIT, Apache-2.0, GPL-3.0, AGPL, BSD, MPL, LGPL & Source-Available (2026) | 16 |
+| 20 | `global-trade-shows-2027` | 2027 Global Tech & Consumer Trade Shows and Product Launch Calendar — CES, MWC, NAB, Computex, IFA, TGS | 22 |
 
-Total: 276 items, each with `source_url` and `verified_at`. No personal data, no dummy rows.
+Total: 482 items across 20 datasets, each with `source_url` and `verified_at`. No personal data, no dummy rows.
 
 ## Machine-readable entry points
 
@@ -36,11 +46,11 @@ Total: 276 items, each with `source_url` and `verified_at`. No personal data, no
 
 ```
 data/datasets/*.json     source of truth (edited by seeds / daily_update.py)
-data/seeds/*.py          reproducible first-build scripts (research snapshot 2026-12-22)
+data/seeds/*.py          reproducible first-build scripts for all 20 datasets (research snapshot 2026-12-22)
 data/seeds/snapshot/      trimmed raw CPSC / openFDA feed responses used by the recall seed
 data/state/watch_state.json  hashes of watched source pages (created by daily_update)
 scripts/build_site.py    stdlib-only static site builder
-scripts/daily_update.py  stdlib-only daily updater (CPSC + openFDA feeds, watch hashes, rebuild, commit if changed)
+scripts/daily_update.py  stdlib-only daily updater (CPSC + openFDA feeds, watch hashes for all 20 datasets, rebuild + verify, commit if changed)
 config/sources.json      feed URLs and watch list
 .github/workflows/daily-update.yml  free GitHub Actions cron at 05:45 KST
 ```

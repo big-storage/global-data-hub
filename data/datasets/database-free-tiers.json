@@ -1,0 +1,472 @@
+{
+  "dataset": "database-free-tiers",
+  "title": "Cloud Database & Vector DB Free Tiers — Supabase, Neon, MongoDB, Pinecone, Qdrant, Upstash & More (2026)",
+  "short_title": "Database Free Tiers",
+  "description": "Free-tier limits for managed SQL, document, key-value and vector databases in December 2026: Supabase, Neon, MongoDB Atlas, Pinecone, Qdrant, Weaviate, Upstash, Cloudflare D1, Firebase Firestore/Realtime Database, Turso, Redis Cloud, TiDB Cloud Starter and Aiven — plus PlanetScale's retired free tier. Storage caps, usage meters, idle/pause rules and the first paid step, read from vendor pricing pages on 2026-12-22.",
+  "category_group": "AI & Developer Infrastructure",
+  "updated_at": "2026-12-22T22:40:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "free database hosting",
+    "Supabase free tier",
+    "Neon free plan",
+    "MongoDB Atlas M0",
+    "Pinecone free tier",
+    "Qdrant free tier",
+    "Upstash free",
+    "vector database free tier",
+    "Cloudflare D1 limits"
+  ],
+  "sources": [
+    {
+      "name": "Supabase Pricing",
+      "url": "https://supabase.com/pricing"
+    },
+    {
+      "name": "Neon Pricing",
+      "url": "https://neon.com/pricing"
+    },
+    {
+      "name": "PlanetScale Pricing",
+      "url": "https://planetscale.com/pricing"
+    },
+    {
+      "name": "MongoDB Pricing",
+      "url": "https://www.mongodb.com/pricing"
+    },
+    {
+      "name": "Pinecone Pricing",
+      "url": "https://www.pinecone.io/pricing/"
+    },
+    {
+      "name": "Qdrant Pricing",
+      "url": "https://qdrant.tech/pricing/"
+    },
+    {
+      "name": "Weaviate Pricing",
+      "url": "https://weaviate.io/pricing"
+    },
+    {
+      "name": "Upstash Pricing",
+      "url": "https://upstash.com/pricing"
+    },
+    {
+      "name": "Cloudflare D1 Pricing",
+      "url": "https://developers.cloudflare.com/d1/platform/pricing/"
+    },
+    {
+      "name": "Firebase Pricing",
+      "url": "https://firebase.google.com/pricing"
+    },
+    {
+      "name": "Turso Pricing",
+      "url": "https://turso.tech/pricing"
+    },
+    {
+      "name": "Redis Cloud Pricing",
+      "url": "https://redis.io/pricing/"
+    },
+    {
+      "name": "TiDB Cloud Pricing",
+      "url": "https://www.pingcap.com/tidb-cloud/pricing/"
+    },
+    {
+      "name": "Aiven Free Tier",
+      "url": "https://aiven.io/free-tier"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which free database has the largest storage allowance?",
+      "a": "Aiven OpenSearch gives 20 GB disk (with 4 GB RAM) for vector search, and Aiven Valkey gives 1 GB RAM for a cache. Among SQL databases, Turso gives 5 GB across 100 SQLite databases and TiDB Cloud Starter 5 GiB row + 5 GiB columnar per instance (up to 5 instances); Cloudflare D1 gives 5 GB per account but 500 MB per database; Supabase 500 MB per project."
+    },
+    {
+      "q": "Which free tiers pause, suspend or delete idle databases?",
+      "a": "Supabase pauses projects after 7 days without activity; Qdrant suspends a cluster after 1 week unused and deletes it after 4 weeks; MongoDB Atlas pauses M0 after 30 days with zero connections; Turso archives databases after 10 days idle; Neon scales compute to zero after 5 minutes but keeps the data; Upstash deletes no-signup databases after 3 days unless claimed."
+    },
+    {
+      "q": "Does PlanetScale still have a free tier?",
+      "a": "No. PlanetScale retired its Hobby free tier on 2024-04-08 and its lowest listed plan now starts at $5/month. Xata is a 14-day trial rather than a free plan; CockroachDB lists a trial too."
+    },
+    {
+      "q": "Which free vector DB is best for a RAG prototype?",
+      "a": "Pinecone Starter has the largest managed usage allowance (2 GB storage, 2M write units and 1M read units per month) but is limited to AWS us-east-1 and one project. Qdrant Free gives 4 GB disk with only 0.5 vCPU/1 GB RAM and suspends after a week idle. Weaviate Free allows 100,000 objects and 10 GB disk but one collection. Aiven OpenSearch Free offers 20 GB and 4 GB RAM with vector search."
+    }
+  ],
+  "columns": [
+    {
+      "key": "service",
+      "label": "Service"
+    },
+    {
+      "key": "db_type",
+      "label": "Database type"
+    },
+    {
+      "key": "free_plan",
+      "label": "Free plan"
+    },
+    {
+      "key": "storage",
+      "label": "Storage cap"
+    },
+    {
+      "key": "usage_cap",
+      "label": "Usage cap"
+    },
+    {
+      "key": "idle_rule",
+      "label": "Idle / pause rule"
+    },
+    {
+      "key": "paid_from",
+      "label": "First paid tier"
+    },
+    {
+      "key": "card_required",
+      "label": "Card required"
+    }
+  ],
+  "items": [
+    {
+      "id": "supabase-free",
+      "title": "Supabase — Free plan (Postgres + Auth + Storage)",
+      "category": "Postgres / Backend",
+      "region": "Global",
+      "summary": "Full Postgres backend with Auth, Storage and Edge Functions free up to 500 MB — but projects pause after a week without traffic.",
+      "key_value": "500 MB DB · 1 GB files · 50K MAU · 2 active projects · pauses after 7 days idle",
+      "period": "Checked 2026-12-22",
+      "details": "Automatic backups and point-in-time recovery are not included on Free. Egress beyond 5 GB and a third active project require Pro.",
+      "source_url": "https://supabase.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Supabase",
+      "db_type": "Postgres (with Auth, Storage, Edge Functions)",
+      "free_plan": "Free ($0/month)",
+      "storage": "500 MB database per project; 1 GB file storage",
+      "usage_cap": "Unlimited API requests; 5 GB egress/month; 50,000 monthly active users; Edge Function invocations 500K; limit of 2 active projects",
+      "idle_rule": "Free projects are paused after 1 week of inactivity",
+      "paid_from": "Pro from $25/month",
+      "card_required": "Not stated on the pricing page"
+    },
+    {
+      "id": "neon-free",
+      "title": "Neon — Free plan (serverless Postgres)",
+      "category": "Postgres / Serverless",
+      "region": "Global",
+      "summary": "Serverless Postgres with a permanent free plan, 100 projects and scale-to-zero compute after 5 idle minutes.",
+      "key_value": "100 projects · 1 GB each · 100 CU-hours/project/month · no card needed",
+      "period": "Checked 2026-12-22",
+      "details": "Instant restore up to 6 hours or 1 GB of data changes, 1 snapshot. Overage pauses compute while keeping data; the Free plan is explicitly not a trial.",
+      "source_url": "https://neon.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Neon",
+      "db_type": "Serverless Postgres",
+      "free_plan": "Free ($0, no time limit)",
+      "storage": "1 GB storage per project",
+      "usage_cap": "100 CU-hours/month per project; 5 GB egress/project; 100 projects; 60K MAU auth; compute capped at 2 CU (8 GB RAM)",
+      "idle_rule": "Compute scales to zero after 5 minutes idle; data is retained and pauses rather than deletes at the cap",
+      "paid_from": "Launch from $19/month",
+      "card_required": "No credit card required"
+    },
+    {
+      "id": "planetscale-no-free",
+      "title": "PlanetScale — no free tier (Hobby retired)",
+      "category": "MySQL / Serverless",
+      "region": "Global",
+      "summary": "Included for completeness: PlanetScale no longer offers a free plan — the lowest listed plan starts at $5/month.",
+      "key_value": "No free tier · paid plans start at $5/month",
+      "period": "Checked 2026-12-22",
+      "details": "The Hobby free tier was retired on 2024-04-08 and the pricing page now reads 'Starting at $5/month'. Xata and CockroachDB likewise no longer publish a free plan for new sign-ups (Xata is a 14-day trial).",
+      "source_url": "https://planetscale.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "PlanetScale",
+      "db_type": "MySQL-compatible serverless",
+      "free_plan": "None — Hobby plan retired 2024-04-08",
+      "storage": "—",
+      "usage_cap": "—",
+      "idle_rule": "—",
+      "paid_from": "Starting at $5/month (lowest listed plan)",
+      "card_required": "Yes (paid)"
+    },
+    {
+      "id": "mongodb-atlas-m0",
+      "title": "MongoDB Atlas — M0 free cluster",
+      "category": "Document DB",
+      "region": "Global",
+      "summary": "Managed MongoDB's free M0 cluster is 'free forever' at 512 MB with strict throughput and connection caps.",
+      "key_value": "M0 512 MB · 100 ops/sec · 500 connections · paused after 30 days idle",
+      "period": "Checked 2026-12-22",
+      "details": "Pricing page says backup services are not available for the Free tier, while Atlas docs describe opt-in Free cluster backups keeping up to four snapshots. 30-day pause applies only with zero connections.",
+      "source_url": "https://www.mongodb.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "MongoDB Atlas",
+      "db_type": "MongoDB document database",
+      "free_plan": "M0 'Free forever' (one free cluster per project)",
+      "storage": "512 MB storage; 32 MB sort memory",
+      "usage_cap": "Up to 100 operations/second; 500 connections; 10 GB in and 10 GB out per rolling 7-day period",
+      "idle_rule": "Atlas pauses Free clusters after 30 days with zero connections",
+      "paid_from": "Flex / Dedicated tiers (see pricing)",
+      "card_required": "Not stated on the pricing page"
+    },
+    {
+      "id": "pinecone-starter",
+      "title": "Pinecone — Starter (serverless vector DB)",
+      "category": "Vector DB",
+      "region": "Global",
+      "summary": "Largest managed vector-DB free allowance here, but pinned to AWS us-east-1 and one project.",
+      "key_value": "2 GB storage · 1M read / 2M write units per month · 5 indexes · us-east-1 only",
+      "period": "Checked 2026-12-22",
+      "details": "Read units depend on namespace size (a 10 GB namespace uses 10 read units per query). Exceeding object limits returns HTTP 403 QUOTA_EXCEEDED. Rate limits: 100 query/s and 100 upsert/s per namespace.",
+      "source_url": "https://www.pinecone.io/pricing/",
+      "verified_at": "2026-12-22",
+      "service": "Pinecone",
+      "db_type": "Vector / document database (serverless)",
+      "free_plan": "Starter (Free)",
+      "storage": "2 GB index storage; 1 GB egress/month",
+      "usage_cap": "2M write units/month; 1M read units/month; 5M embedding tokens/month; 500 rerank requests; 5 indexes; 100 namespaces per index; 1 project; 2 users — AWS us-east-1 only",
+      "idle_rule": "Usage past the monthly allowance is blocked until the next billing period (not billed)",
+      "paid_from": "Builder $20/month flat; Standard from $50/month minimum",
+      "card_required": "Not published"
+    },
+    {
+      "id": "qdrant-cloud-free",
+      "title": "Qdrant Cloud — Free tier cluster",
+      "category": "Vector DB",
+      "region": "Global",
+      "summary": "Tightest compute envelope of the vector databases (1 GB RAM) and the only one that suspends and deletes idle clusters.",
+      "key_value": "0.5 vCPU · 1 GB RAM · 4 GB disk · ~1M vectors · suspended after 1 week idle",
+      "period": "Checked 2026-12-22",
+      "details": "Qdrant's FAQ says the free tier is limited to 1 GB RAM and 4 GB disk without high availability; past that you upgrade to Standard. Keep source documents outside Qdrant so an index can be rebuilt.",
+      "source_url": "https://qdrant.tech/pricing/",
+      "verified_at": "2026-12-22",
+      "service": "Qdrant Cloud",
+      "db_type": "Vector database",
+      "free_plan": "Free forever (for testing and prototypes)",
+      "storage": "4 GB disk; single node: 0.5 vCPU / 1 GB RAM",
+      "usage_cap": "Roughly 1M 768-dimension vectors; free Cloud Inference on Qdrant-hosted models",
+      "idle_rule": "Cluster suspended after 1 week unused and deleted after 4 weeks if not reactivated",
+      "paid_from": "Standard tier (usage-based dedicated resources, 99.5% SLA)",
+      "card_required": "Credit card required"
+    },
+    {
+      "id": "weaviate-cloud-free",
+      "title": "Weaviate Cloud — Free sandbox",
+      "category": "Vector DB",
+      "region": "Global",
+      "summary": "Most generous disk allowance (10 GB) but capped at 100,000 objects and a single collection.",
+      "key_value": "100K objects · 1 GB memory · 10 GB disk · 1 collection · 2,000 embeddings/day",
+      "period": "Checked 2026-12-22",
+      "details": "Query Agent 1,000 requests/month; basic support only. Flex pricing is billed by vector dimensions (from $0.00465 per 1M dimensions) plus storage (from $0.12/GiB).",
+      "source_url": "https://weaviate.io/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Weaviate Cloud",
+      "db_type": "Vector database",
+      "free_plan": "Free ($0/month forever, no credit card)",
+      "storage": "100,000 objects; 1 GB memory; 10 GB disk; 1 collection (up to 3 tenants)",
+      "usage_cap": "2,000 embedding requests/day; 1,000 Query Agent requests/month; one database per user",
+      "idle_rule": "No backups or SLA; a suspended cluster still occupies the single free slot",
+      "paid_from": "Flex from $45/month pay-as-you-go",
+      "card_required": "No credit card required"
+    },
+    {
+      "id": "upstash-redis-free",
+      "title": "Upstash — Free Redis database",
+      "category": "Key-value / Cache",
+      "region": "Global",
+      "summary": "Serverless Redis free tier sized for prototypes; the free database disappears once a payment method is added.",
+      "key_value": "250 MB · 500K commands/month · 10 GB bandwidth · 1 database",
+      "period": "Checked 2026-12-22",
+      "details": "Pricing page shows 250 MB on the Free card and 256 MB in the comparison table — both figures appear officially. Three regions supported.",
+      "source_url": "https://upstash.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Upstash",
+      "db_type": "Serverless Redis (key-value)",
+      "free_plan": "Free ($0, no credit card)",
+      "storage": "250 MB data size",
+      "usage_cap": "500K commands/month; 10 GB bandwidth/month; 1 free database per account",
+      "idle_rule": "No-signup databases are deleted after 3 days unless claimed; an account with a payment method cannot have free databases",
+      "paid_from": "Pay-as-you-go (adding a card moves the account to PAYG)",
+      "card_required": "No credit card required"
+    },
+    {
+      "id": "cloudflare-d1-free",
+      "title": "Cloudflare D1 — Workers Free plan",
+      "category": "SQLite / Edge",
+      "region": "Global",
+      "summary": "Edge SQLite bundled with Workers Free: generous daily row reads but only 100K writes per day and 500 MB per database.",
+      "key_value": "5 GB total · 500 MB per DB · 5M rows read / 100K written per day · 10 databases",
+      "period": "Checked 2026-12-22",
+      "details": "Queries error once daily limits are hit; inserts block at the storage cap. Time Travel point-in-time recovery covers 7 days on Free. Workers CPU running the query is billed separately on Workers pricing.",
+      "source_url": "https://developers.cloudflare.com/d1/platform/pricing/",
+      "verified_at": "2026-12-22",
+      "service": "Cloudflare D1",
+      "db_type": "SQLite on Cloudflare Workers",
+      "free_plan": "Included in Workers Free",
+      "storage": "5 GB total per account; 500 MB per database; 10 databases",
+      "usage_cap": "5M rows read/day; 100,000 rows written/day",
+      "idle_rule": "No inactivity rule; daily limits reset at 00:00 UTC",
+      "paid_from": "Workers Paid $5/month minimum",
+      "card_required": "No card for Workers Free"
+    },
+    {
+      "id": "firebase-firestore-spark",
+      "title": "Firebase Cloud Firestore — Spark (no-cost) plan",
+      "category": "Document DB",
+      "region": "Global",
+      "summary": "Daily-quota document database on Spark: generous for an MVP, but daily limits reset only once a day.",
+      "key_value": "1 GiB · 50K reads / 20K writes / 20K deletes per day · 10 GiB egress per month",
+      "period": "Checked 2026-12-22",
+      "details": "Beyond the free quota requires Blaze billing: Iowa (us-central1) charges $0.03 per 100,000 reads and $0.09 per 100,000 writes. Enterprise edition has separate free quotas (40K write units/day, 50K read units/day).",
+      "source_url": "https://firebase.google.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Firebase Firestore",
+      "db_type": "NoSQL document database",
+      "free_plan": "Spark (no-cost; no payment method needed)",
+      "storage": "1 GiB stored data",
+      "usage_cap": "50K document reads/day; 20K writes/day; 20K deletes/day; 10 GiB/month network egress",
+      "idle_rule": "No inactivity rule printed; daily quotas reset around midnight Pacific",
+      "paid_from": "Blaze pay-as-you-go",
+      "card_required": "No payment method needed"
+    },
+    {
+      "id": "firebase-realtime-db-spark",
+      "title": "Firebase Realtime Database — Spark plan",
+      "category": "NoSQL / Realtime",
+      "region": "Global",
+      "summary": "Realtime Database's free tier is capped by 100 simultaneous connections — the binding limit for a live app.",
+      "key_value": "1 GB stored · 100 simultaneous connections · 10 GB/month download",
+      "period": "Checked 2026-12-22",
+      "details": "On Blaze, multiple database instances per project become available (200K concurrent connections per database). Data transfer limit shown per day equivalent on Blaze.",
+      "source_url": "https://firebase.google.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Firebase Realtime Database",
+      "db_type": "Realtime JSON tree database",
+      "free_plan": "Spark (no-cost)",
+      "storage": "1 GB stored",
+      "usage_cap": "100 simultaneous connections; 10 GB/month downloaded (about 360 MB/day); 1 database per project",
+      "idle_rule": "No inactivity rule printed",
+      "paid_from": "Blaze pay-as-you-go",
+      "card_required": "No payment method needed"
+    },
+    {
+      "id": "turso-free",
+      "title": "Turso — Free plan (SQLite edge databases)",
+      "category": "SQLite / Edge",
+      "region": "Global",
+      "summary": "Generous row-read allowance and 100 small databases — ideal for per-tenant SQLite, but idle databases are archived after 10 days.",
+      "key_value": "100 databases · 5 GB · 500M rows read / 10M written per month",
+      "period": "Checked 2026-12-22",
+      "details": "Once any single limit (storage, rows read, rows written, syncs) is passed, the Free plan blocks databases. Point-in-time restore covers 1 day on Free (10 days on Developer, 9 GB).",
+      "source_url": "https://turso.tech/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Turso",
+      "db_type": "SQLite-compatible edge database",
+      "free_plan": "Free ($0)",
+      "storage": "5 GB storage; 100 databases",
+      "usage_cap": "500M rows read/month; 10M rows written/month; 3 GB syncs/month; 1-day point-in-time restore",
+      "idle_rule": "Databases archived after 10 days of inactivity",
+      "paid_from": "Developer $4.99/month billed yearly ($5.99 monthly)",
+      "card_required": "Not stated on the pricing page"
+    },
+    {
+      "id": "redis-cloud-free",
+      "title": "Redis Cloud — 30 MB Essentials free plan",
+      "category": "Key-value / Cache",
+      "region": "Global",
+      "summary": "Official managed Redis free plan designed for learning and test projects.",
+      "key_value": "30 MB · 30 connections · 100 ops/sec · 5 GB/month bandwidth",
+      "period": "Checked 2026-12-22",
+      "details": "Essentials plans scale by memory: 30 MB (free), 250 MB, 1 GB, 2.5 GB, 5 GB, 12 GB. Paid plans add high availability and daily/instant backups.",
+      "source_url": "https://redis.io/pricing/",
+      "verified_at": "2026-12-22",
+      "service": "Redis Cloud",
+      "db_type": "Managed Redis",
+      "free_plan": "30 MB Essentials plan (free)",
+      "storage": "30 MB database",
+      "usage_cap": "30 concurrent connections per database; 5 GB/month network bandwidth; 100 ops/sec; 1 CIDR allow rule",
+      "idle_rule": "Not stated on the plans page",
+      "paid_from": "250 MB Essentials plan (paid, see pricing)",
+      "card_required": "Not stated on the plans page"
+    },
+    {
+      "id": "tidb-cloud-starter",
+      "title": "TiDB Cloud Starter — always-free quota",
+      "category": "MySQL-compatible / HTAP",
+      "region": "Global",
+      "summary": "Distributed SQL with built-in vector and full-text search, free for up to five instances with 5 GiB and 50M RUs each.",
+      "key_value": "5 GiB row + 5 GiB columnar · 50M RUs/month · up to 5 instances · built-in vector search",
+      "period": "Checked 2026-12-22",
+      "details": "Free instances cap memory per query at 256 MiB and are not scalable — fine for prototypes. Setting a spending limit turns on pay-as-you-go beyond the free quota.",
+      "source_url": "https://www.pingcap.com/tidb-cloud/pricing/",
+      "verified_at": "2026-12-22",
+      "service": "TiDB Cloud",
+      "db_type": "MySQL-compatible distributed SQL (HTAP)",
+      "free_plan": "Starter — always-free monthly quota for up to 5 instances per org",
+      "storage": "5 GiB row-based storage + 5 GiB columnar storage per instance",
+      "usage_cap": "50 million Request Units (RUs) per month per instance",
+      "idle_rule": "At the free quota, reads and writes are throttled until the monthly reset or a spending limit is set",
+      "paid_from": "Set a monthly spending limit (pay-as-you-go) for usage beyond the free quota",
+      "card_required": "Not stated on the FAQ"
+    },
+    {
+      "id": "aiven-postgresql-free",
+      "title": "Aiven — Free PostgreSQL",
+      "category": "Postgres / Managed",
+      "region": "Global",
+      "summary": "Always-on managed Postgres at 1 GB storage/RAM in Aiven's free tier, with automated backups and monitoring included.",
+      "key_value": "1 GB storage · 1 GB RAM · no card needed",
+      "period": "Checked 2026-12-22",
+      "details": "Aiven's free Kafka tier is being retired on 2027-01-16; PostgreSQL, OpenSearch and Valkey remain on the free tier.",
+      "source_url": "https://aiven.io/free-tier",
+      "verified_at": "2026-12-22",
+      "service": "Aiven",
+      "db_type": "Managed PostgreSQL",
+      "free_plan": "Free tier (no credit card, no 30-day trial)",
+      "storage": "1 GB storage",
+      "usage_cap": "1 GB RAM; network costs billed",
+      "idle_rule": "Idle free services can be powered off (with a notification before power-off)",
+      "paid_from": "Paid Aiven plans (seamless upgrade)",
+      "card_required": "No credit card required"
+    },
+    {
+      "id": "aiven-opensearch-free",
+      "title": "Aiven — Free OpenSearch (vector search)",
+      "category": "Vector / Search",
+      "region": "Global",
+      "summary": "The largest storage free allowance in this dataset — 20 GB of managed OpenSearch with 4 GB RAM for vector search/RAG.",
+      "key_value": "20 GB storage · 4 GB RAM · up to 20 shards",
+      "period": "Checked 2026-12-22",
+      "details": "Uses the same managed infrastructure as paid plans with monitoring and automated backups capped to sandbox resources.",
+      "source_url": "https://aiven.io/free-tier",
+      "verified_at": "2026-12-22",
+      "service": "Aiven",
+      "db_type": "Managed OpenSearch (vector search, RAG)",
+      "free_plan": "Free tier (no credit card)",
+      "storage": "20 GB storage",
+      "usage_cap": "4 GB RAM; up to 20 shards",
+      "idle_rule": "Idle free services can be powered off (with a notification)",
+      "paid_from": "Paid Aiven plans",
+      "card_required": "No credit card required"
+    },
+    {
+      "id": "aiven-valkey-free",
+      "title": "Aiven — Free Valkey (Redis-compatible cache)",
+      "category": "Key-value / Cache",
+      "region": "Global",
+      "summary": "1 GB Redis-compatible Valkey cache for free — the largest cache RAM allowance among the free tiers listed.",
+      "key_value": "1 GB RAM in-memory cache",
+      "period": "Checked 2026-12-22",
+      "details": "Suitable for caching, message queuing and session storage; no credit card required.",
+      "source_url": "https://aiven.io/free-tier",
+      "verified_at": "2026-12-22",
+      "service": "Aiven",
+      "db_type": "Managed Valkey (Redis-compatible)",
+      "free_plan": "Free tier (no credit card)",
+      "storage": "1 GB RAM",
+      "usage_cap": "1 GB RAM in-memory; network costs billed",
+      "idle_rule": "Idle free services can be powered off (with a notification)",
+      "paid_from": "Paid Aiven plans",
+      "card_required": "No credit card required"
+    }
+  ]
+}

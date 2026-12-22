@@ -7,14 +7,106 @@
     "fda_device": "https://api.fda.gov/device/recall.json?sort=event_date_initiated:desc&limit=15"
   },
   "watch_pages": [
-    {"dataset": "ai-api-pricing", "url": "https://platform.openai.com/docs/pricing.md"},
-    {"dataset": "ai-api-pricing", "url": "https://docs.anthropic.com/en/docs/about-claude/pricing.md"},
-    {"dataset": "saas-free-tier-limits", "url": "https://vercel.com/pricing"},
-    {"dataset": "saas-free-tier-limits", "url": "https://supabase.com/pricing"},
-    {"dataset": "us-irs-tax-retirement-limits", "url": "https://www.irs.gov/newsroom/inflation-adjusted-tax-items-by-tax-year"},
-    {"dataset": "us-market-federal-holidays", "url": "https://www.nyse.com/markets/hours-calendars"},
-    {"dataset": "us-costco-membership-deals", "url": "https://www.costco.com/join-costco.html"},
-    {"dataset": "digital-nomad-visas", "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae"}
+    {
+      "dataset": "ai-api-pricing",
+      "url": "https://platform.openai.com/docs/pricing.md"
+    },
+    {
+      "dataset": "ai-api-pricing",
+      "url": "https://docs.anthropic.com/en/docs/about-claude/pricing.md"
+    },
+    {
+      "dataset": "saas-free-tier-limits",
+      "url": "https://vercel.com/pricing"
+    },
+    {
+      "dataset": "saas-free-tier-limits",
+      "url": "https://supabase.com/pricing"
+    },
+    {
+      "dataset": "us-irs-tax-retirement-limits",
+      "url": "https://www.irs.gov/newsroom/inflation-adjusted-tax-items-by-tax-year"
+    },
+    {
+      "dataset": "us-market-federal-holidays",
+      "url": "https://www.nyse.com/markets/hours-calendars"
+    },
+    {
+      "dataset": "us-costco-membership-deals",
+      "url": "https://www.costco.com/join-costco.html"
+    },
+    {
+      "dataset": "digital-nomad-visas",
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae"
+    },
+    {
+      "dataset": "cloud-gpu-pricing",
+      "url": "https://www.runpod.io/pricing"
+    },
+    {
+      "dataset": "cloud-gpu-pricing",
+      "url": "https://lambda.com/pricing"
+    },
+    {
+      "dataset": "llm-context-specs",
+      "url": "https://ai.google.dev/gemini-api/docs/models"
+    },
+    {
+      "dataset": "llm-context-specs",
+      "url": "https://platform.claude.com/docs/en/about-claude/models/overview"
+    },
+    {
+      "dataset": "llm-context-specs",
+      "url": "https://platform.openai.com/docs/models"
+    },
+    {
+      "dataset": "domain-pricing",
+      "url": "https://www.cloudflare.com/products/registrar/"
+    },
+    {
+      "dataset": "payment-gateway-fees",
+      "url": "https://www.paddle.com/pricing"
+    },
+    {
+      "dataset": "database-free-tiers",
+      "url": "https://neon.com/pricing"
+    },
+    {
+      "dataset": "database-free-tiers",
+      "url": "https://www.pinecone.io/pricing/"
+    },
+    {
+      "dataset": "us-state-taxes",
+      "url": "https://taxfoundation.org/data/all/state/sales-tax-rates/"
+    },
+    {
+      "dataset": "us-retail-return-policies",
+      "url": "https://www.target.com/returns"
+    },
+    {
+      "dataset": "credit-card-lounge-access",
+      "url": "https://www.citi.com/credit-cards/credit-card-rewards/citi-strata-elite-benefits"
+    },
+    {
+      "dataset": "credit-card-lounge-access",
+      "url": "https://www.americanexpress.com/us/credit-cards/card/platinum/"
+    },
+    {
+      "dataset": "oss-licenses-summary",
+      "url": "https://choosealicense.com/appendix/"
+    },
+    {
+      "dataset": "global-trade-shows-2027",
+      "url": "https://www.nabshow.com/"
+    },
+    {
+      "dataset": "global-trade-shows-2027",
+      "url": "https://www.mwcshanghai.com/"
+    },
+    {
+      "dataset": "global-trade-shows-2027",
+      "url": "https://www.hannovermesse.de/en/"
+    }
   ],
   "max_feed_items": 80,
   "user_agent": "Mozilla/5.0 (compatible; GlobalDataHubBot/1.0; +https://big-storage.github.io/global-data-hub/)"

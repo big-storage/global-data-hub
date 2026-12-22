@@ -10,7 +10,9 @@ What it does
   3. Does a lightweight HTTP GET on a short list of watch pages and records an
      SHA-256 hash + HTTP status in data/state/watch_state.json. A changed hash is
      only reported (for a human/agent to review) — it never edits other datasets.
-  4. Rebuilds the whole static site with scripts/build_site.py.
+  4. Rebuilds the whole static site with scripts/build_site.py (all datasets under
+     data/datasets/, currently 20) and verifies that every dataset has its API JSON,
+     CSV, HTML page and manifest entry.
   5. git add / commit / push ONLY when something changed.
 
 Usage:  python3 scripts/daily_update.py [--dry-run] [--no-push] [--date YYYY-MM-DD] [--skip-watch]
@@ -270,6 +272,24 @@ def watch_pages(cfg, today, errors):
     return changed
 
 
+def verify_build(errors):
+    """Confirm the rebuild covered every dataset in data/datasets/*.json."""
+    files = sorted((ROOT / "data" / "datasets").glob("*.json"))
+    try:
+        m = json.loads((ROOT / "api" / "v1" / "manifest.json").read_text(encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"manifest read failed: {e}")
+        return {}
+    slugs = [d["dataset"] for d in m.get("datasets", [])]
+    if m.get("dataset_count") != len(files) or len(slugs) != len(files):
+        errors.append(f"dataset count mismatch: manifest {m.get('dataset_count')} vs files {len(files)}")
+    for slug in slugs:
+        for rel in (f"api/v1/{slug}.json", f"data/{slug}.csv", f"datasets/{slug}/index.html"):
+            if not (ROOT / rel).exists():
+                errors.append(f"missing build artifact: {rel}")
+    return {"datasets": m.get("dataset_count"), "items": m.get("item_count_total")}
+
+
 def git(*args):
     return subprocess.run(["git", *args], cwd=str(ROOT), capture_output=True, text=True)
 
@@ -292,8 +312,11 @@ def main():
     if build.returncode != 0:
         errors.append("build_site failed: " + (build.stderr or build.stdout)[-500:].strip())
 
+    build_stats = verify_build(errors) if build.returncode == 0 else {}
     summary = {
         "date": args.date,
+        "datasets": build_stats.get("datasets"),
+        "items": build_stats.get("items"),
         "new_recalls": added,
         "watch_pages_changed": changed,
         "errors": errors,

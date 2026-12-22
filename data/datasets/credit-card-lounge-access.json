@@ -1,0 +1,466 @@
+{
+  "dataset": "credit-card-lounge-access",
+  "title": "Credit Card Airport Lounge Access Compared — Annual Fees, Guest Rules & Visit Caps (2026)",
+  "short_title": "Credit Card Lounge Access",
+  "description": "Which US credit cards open which airport lounges in December 2026 — annual fees, lounge networks, guest pricing, visit caps and authorized-user rules for the Amex Platinum and Business Platinum, Chase Sapphire Reserve (personal and business), Capital One Venture X (personal and business), Citi Strata Elite, Citi / AAdvantage Executive, Delta SkyMiles Reserve, United Club Card and Explorer, Atmos Rewards Summit, Marriott Bonvoy Brilliant, Ritz-Carlton, Bank of America Premium Rewards Elite and U.S. Bank Altitude Connect. Terms change: verify with the issuer before applying.",
+  "category_group": "Tax, Money & Consumer",
+  "updated_at": "2026-12-22T22:40:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "credit card lounge access",
+    "Amex Platinum lounge access",
+    "Chase Sapphire Reserve lounges",
+    "Capital One Venture X lounge",
+    "Priority Pass credit card",
+    "airport lounge annual fee comparison",
+    "Delta Sky Club visits",
+    "Admirals Club card"
+  ],
+  "sources": [
+    {
+      "name": "Amex Platinum",
+      "url": "https://www.americanexpress.com/us/credit-cards/card/platinum/"
+    },
+    {
+      "name": "Amex Business Platinum",
+      "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/"
+    },
+    {
+      "name": "Chase Sapphire Reserve",
+      "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve"
+    },
+    {
+      "name": "Sapphire Reserve for Business",
+      "url": "https://creditcards.chase.com/business-credit-cards/sapphire-reserve"
+    },
+    {
+      "name": "Capital One Venture X",
+      "url": "https://www.capitalone.com/credit-cards/venture-x/"
+    },
+    {
+      "name": "Venture X Business",
+      "url": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/"
+    },
+    {
+      "name": "Citi Strata Elite Benefits",
+      "url": "https://www.citi.com/credit-cards/credit-card-rewards/citi-strata-elite-benefits"
+    },
+    {
+      "name": "Citi / AAdvantage Executive",
+      "url": "https://creditcards.aa.com/aadvantage-executive-card-citi/"
+    },
+    {
+      "name": "Delta SkyMiles Reserve",
+      "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/"
+    },
+    {
+      "name": "Delta Reserve Business",
+      "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/delta-skymiles-reserve-business-american-express-card/"
+    },
+    {
+      "name": "United Club Card",
+      "url": "https://creditcards.chase.com/travel-credit-cards/united-club"
+    },
+    {
+      "name": "United Explorer Card",
+      "url": "https://creditcards.chase.com/travel-credit-cards/united/explorer-card"
+    },
+    {
+      "name": "Atmos Rewards Summit (Bank of America)",
+      "url": "https://www.bankofamerica.com/credit-cards/products/atmos-rewards-summit-visa-infinite-credit-card/"
+    },
+    {
+      "name": "Marriott Bonvoy Brilliant",
+      "url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/"
+    },
+    {
+      "name": "Ritz-Carlton Card",
+      "url": "https://www.chase.com/ritz-carlton"
+    },
+    {
+      "name": "BofA Premium Rewards Elite",
+      "url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/"
+    },
+    {
+      "name": "U.S. Bank Altitude Connect",
+      "url": "https://www.usbank.com/credit-cards/altitude-connect-credit-card.html"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which credit card gives access to the most airport lounges?",
+      "a": "The Amex Platinum ($895) includes the Amex Global Lounge Collection — 1,550+ lounges including Centurion, Delta Sky Club, Escape, Plaza Premium and Priority Pass (after enrollment). Guest fees vary by network."
+    },
+    {
+      "q": "What is the cheapest card with unlimited lounge access?",
+      "a": "Capital One Venture X at $395/year includes unlimited visits to Capital One Lounges & Landings and Priority Pass (after enrollment) for the primary cardholder, but since 2026-02-01 guests cost $45/$35 and additional cardholders pay $125/year for access. U.S. Bank Altitude Connect has no annual fee but only 4 Priority Pass visits per year."
+    },
+    {
+      "q": "Which card lets me bring guests for free?",
+      "a": "Chase Sapphire Reserve ($795) and Citi Strata Elite ($595) give two free guests at Priority Pass lounges (and Chase Sapphire Lounges for the Reserve; extra guests $27/$35). The Citi / AAdvantage Executive and United Club Card admit immediate family or up to two guests as part of airline club membership. Capital One and Amex Centurion lounges charge $50 (or $45) per adult guest unless you spend $75,000 a year."
+    },
+    {
+      "q": "Are Priority Pass changes coming in 2027?",
+      "a": "Priority Pass memberships issued through credit cards are unchanged for 2027. Walking up and buying a Priority Pass membership directly gets more expensive and visit-capped starting 2027-01-06."
+    },
+    {
+      "q": "Do airline cards give access to the airline's own lounges on every trip?",
+      "a": "Yes for the airline whose card it is: United Club Card ($695) gives unlimited United Club access, Citi / AAdvantage Executive ($695) a full Admirals Club membership, and Delta SkyMiles Reserve ($650) 15 Delta Sky Club visits per Feb 1–Jan 31 (unlimited after $75,000 annual spend). Cards from other banks generally only give Priority Pass access."
+    }
+  ],
+  "columns": [
+    {
+      "key": "card",
+      "label": "Card"
+    },
+    {
+      "key": "issuer",
+      "label": "Issuer"
+    },
+    {
+      "key": "annual_fee",
+      "label": "Annual fee (USD)"
+    },
+    {
+      "key": "lounge_networks",
+      "label": "Lounges included"
+    },
+    {
+      "key": "guest_policy",
+      "label": "Guest policy"
+    },
+    {
+      "key": "visit_cap",
+      "label": "Visit cap"
+    },
+    {
+      "key": "authorized_users",
+      "label": "Authorized users"
+    }
+  ],
+  "items": [
+    {
+      "id": "amex-platinum",
+      "title": "The Platinum Card from American Express",
+      "category": "Premium travel card",
+      "region": "Global",
+      "summary": "The widest lounge reach of any US card: Centurion, Delta Sky Club, Escape, Plaza Premium, Priority Pass and partners — with guest fees that vary by network.",
+      "key_value": "$895 fee · 1,550+ lounges · widest coverage · Sky Club 10 visits/yr",
+      "period": "Checked 2026-12-22",
+      "details": "Same-day confirmed boarding pass needed; Centurion entry within 3 hours of departure. Priority Pass enrollment required and covers lounges only (not restaurants). Lufthansa lounge access ended 2026-10-01. Delta Sky Club 10-visit allowance resets Feb 1, not Jan 1.",
+      "source_url": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+      "verified_at": "2026-12-22",
+      "card": "Amex Platinum",
+      "issuer": "American Express",
+      "annual_fee": "895",
+      "lounge_networks": "Amex Global Lounge Collection (1,550+): Centurion, Delta Sky Club, Escape, Plaza Premium, Priority Pass, partner lounges",
+      "guest_policy": "Centurion: $50 adult / $30 child 2–17 (free for 2 after $75,000/yr spend); Sky Club: $50 each; Escape, Plaza Premium, Priority Pass: 2 free",
+      "visit_cap": "Delta Sky Club: 10 visits per Feb 1–Jan 31 (unlimited after $75K calendar-year spend)",
+      "authorized_users": "Additional Platinum Card $195 each, own lounge access"
+    },
+    {
+      "id": "amex-business-platinum",
+      "title": "The Business Platinum Card from American Express",
+      "category": "Premium business card",
+      "region": "Global",
+      "summary": "Business version with identical Amex Global Lounge Collection access and the same $895 annual fee.",
+      "key_value": "$895 fee · same lounge access as personal Platinum",
+      "period": "Checked 2026-12-22",
+      "details": "Amex applies the same lounge terms to the personal and Business Platinum cards; Priority Pass enrollment is required. Other employee cards (non-Platinum) do not get lounge access.",
+      "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+      "verified_at": "2026-12-22",
+      "card": "Amex Business Platinum",
+      "issuer": "American Express",
+      "annual_fee": "895",
+      "lounge_networks": "Same as personal Amex Platinum (Centurion, Delta Sky Club, Escape, Plaza Premium, Priority Pass)",
+      "guest_policy": "Same as personal Platinum",
+      "visit_cap": "Same as personal Platinum (Delta Sky Club 10 visits per Feb 1–Jan 31)",
+      "authorized_users": "Additional Platinum cards have access; other employee cards do not"
+    },
+    {
+      "id": "chase-sapphire-reserve",
+      "title": "Chase Sapphire Reserve",
+      "category": "Premium travel card",
+      "region": "Global",
+      "summary": "Best for traveling with one or two companions: two free guests at Chase Sapphire Lounges and Priority Pass lounges, plus select Air Canada Maple Leaf lounges.",
+      "key_value": "$795 fee · Sapphire Lounges + Priority Pass · 2 free guests",
+      "period": "Checked 2026-12-22",
+      "details": "Unlimited access; boarding pass for a flight departing within 3 hours required. Air Canada lounges need a same-day Star Alliance boarding pass (signature suites and Montréal lounges excluded). Priority Pass must be activated.",
+      "source_url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+      "verified_at": "2026-12-22",
+      "card": "Chase Sapphire Reserve",
+      "issuer": "Chase",
+      "annual_fee": "795",
+      "lounge_networks": "Chase Sapphire Lounges by The Club, Priority Pass, select Air Canada Maple Leaf Lounges & Cafés",
+      "guest_policy": "2 free at Sapphire and Priority Pass lounges, then $27 each; Air Canada: 1 free",
+      "visit_cap": "None",
+      "authorized_users": "$195 each, own lounge access"
+    },
+    {
+      "id": "chase-sapphire-reserve-business",
+      "title": "Sapphire Reserve for Business",
+      "category": "Premium business card",
+      "region": "Global",
+      "summary": "Business version of the Sapphire Reserve with the same $795 fee and lounge network, but only the primary cardholder has access.",
+      "key_value": "$795 fee · same lounges as personal Reserve · primary cardholder only",
+      "period": "Checked 2026-12-22",
+      "details": "Employee cards do not receive lounge access. Priority Pass activation required.",
+      "source_url": "https://creditcards.chase.com/business-credit-cards/sapphire-reserve",
+      "verified_at": "2026-12-22",
+      "card": "Sapphire Reserve for Business",
+      "issuer": "Chase",
+      "annual_fee": "795",
+      "lounge_networks": "Same as Sapphire Reserve (Sapphire Lounges, Priority Pass, select Air Canada Maple Leaf)",
+      "guest_policy": "2 free at Sapphire and Priority Pass lounges, then $27 each; Air Canada 1 free",
+      "visit_cap": "None",
+      "authorized_users": "Employee cards: no lounge access"
+    },
+    {
+      "id": "capital-one-venture-x",
+      "title": "Capital One Venture X Rewards Credit Card",
+      "category": "Premium travel card",
+      "region": "Global",
+      "summary": "Lowest-cost unlimited lounge option for a solo traveler: $395/year for Capital One Lounges/Landings and Priority Pass.",
+      "key_value": "$395 fee · Capital One Lounges + Priority Pass · paid guests since 2026-02-01",
+      "period": "Checked 2026-12-22",
+      "details": "Rules that took effect 2026-02-01: guests pay at Capital One ($45/$25) and Priority Pass ($35); additional cardholders no longer get automatic access ($125/year each). Free guests return after $75,000 annual spend (Capital One locations only). Children under 2 free.",
+      "source_url": "https://www.capitalone.com/credit-cards/venture-x/",
+      "verified_at": "2026-12-22",
+      "card": "Capital One Venture X",
+      "issuer": "Capital One",
+      "annual_fee": "395",
+      "lounge_networks": "Capital One Lounges (6) and Landings (2), Priority Pass (participating lounges)",
+      "guest_policy": "Capital One: $45 adult / $25 child 2–17 (free for 2 after $75,000/yr spend); Priority Pass: $35 each",
+      "visit_cap": "None",
+      "authorized_users": "No complimentary access — $125/year per person to add lounge access"
+    },
+    {
+      "id": "capital-one-venture-x-business",
+      "title": "Capital One Venture X Business",
+      "category": "Premium business card",
+      "region": "Global",
+      "summary": "Business sibling of Venture X that kept two free Priority Pass guests after the 2026 guest-fee changes.",
+      "key_value": "$395 fee · two free Priority Pass guests retained",
+      "period": "Checked 2026-12-22",
+      "details": "Same $395 annual fee and Capital One Lounge guest pricing as the personal card; differ on Priority Pass guest allowance (2 free) and authorized-user pricing.",
+      "source_url": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
+      "verified_at": "2026-12-22",
+      "card": "Capital One Venture X Business",
+      "issuer": "Capital One",
+      "annual_fee": "395",
+      "lounge_networks": "Capital One Lounges and Landings, Priority Pass",
+      "guest_policy": "Capital One: same as Venture X ($45/$25, free for 2 after $75K/yr); Priority Pass: 2 free, then $35",
+      "visit_cap": "None",
+      "authorized_users": "$125/year each, up to 4 people"
+    },
+    {
+      "id": "citi-strata-elite",
+      "title": "Citi Strata Elite Card",
+      "category": "Premium travel card",
+      "region": "Global",
+      "summary": "Middle-priced premium card that adds four American Airlines Admirals Club passes on top of a Priority Pass Select membership.",
+      "key_value": "$595 fee · Priority Pass + 4 Admirals Club passes/yr",
+      "period": "Checked 2026-12-22",
+      "details": "Priority Pass Select is worth $469/year, includes primary and authorized users and two free guests per visit (then $35). Admirals Club passes are issued to the AAdvantage wallet each calendar year. Priority Pass covers lounges only, not restaurants, cafés or markets.",
+      "source_url": "https://www.citi.com/credit-cards/credit-card-rewards/citi-strata-elite-benefits",
+      "verified_at": "2026-12-22",
+      "card": "Citi Strata Elite",
+      "issuer": "Citi",
+      "annual_fee": "595",
+      "lounge_networks": "Priority Pass Select (1,500+ lounges) plus 4 American Airlines Admirals Club passes per calendar year",
+      "guest_policy": "Priority Pass: 2 free, then $35 each; Admirals Club pass admits one",
+      "visit_cap": "Admirals Club: 4 passes per year",
+      "authorized_users": "Own Priority Pass Select membership"
+    },
+    {
+      "id": "citi-aadvantage-executive",
+      "title": "Citi / AAdvantage Executive World Legend Mastercard",
+      "category": "Airline co-brand card",
+      "region": "Global",
+      "summary": "The only personal card that gives a full Admirals Club membership with no visit cap; authorized users get access for one $175 fee.",
+      "key_value": "$695 fee · Admirals Club membership · immediate family or 2 guests",
+      "period": "Checked 2026-12-22",
+      "details": "Annual fee is $695 for new accounts since 2026-08-23. Admirals Club membership includes partner lounges; the primary cardmember brings immediate family or up to two guests at no charge.",
+      "source_url": "https://creditcards.aa.com/aadvantage-executive-card-citi/",
+      "verified_at": "2026-12-22",
+      "card": "Citi / AAdvantage Executive",
+      "issuer": "Citi",
+      "annual_fee": "695",
+      "lounge_networks": "Full American Airlines Admirals Club membership (nearly 50 lounges) and partner airline lounges",
+      "guest_policy": "Immediate family or up to 2 guests",
+      "visit_cap": "None",
+      "authorized_users": "Up to 3 authorized users for $175/year total, each gets Admirals Club access"
+    },
+    {
+      "id": "delta-skymiles-reserve",
+      "title": "Delta SkyMiles Reserve American Express Card",
+      "category": "Airline co-brand card",
+      "region": "Global",
+      "summary": "Delta's top co-brand card: 15 Sky Club visits per Medallion year, four guest passes, and Centurion/Escape access when flying Delta.",
+      "key_value": "$650 fee · Sky Club 15 visits/yr + 4 guest passes",
+      "period": "Checked 2026-12-22",
+      "details": "Basic Economy tickets do not qualify. A visit covers every Sky Club entered within 24 hours of first entry, so connections count once. Centurion/Escape access requires a same-day Delta boarding pass.",
+      "source_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/",
+      "verified_at": "2026-12-22",
+      "card": "Delta SkyMiles Reserve",
+      "issuer": "American Express",
+      "annual_fee": "650",
+      "lounge_networks": "Delta Sky Club; Centurion and Escape Lounges when flying Delta with the card",
+      "guest_policy": "Delta Sky Club: 4 one-time guest passes/year, then $50 each; Centurion: $50 adult / $30 child; up to 2 guests",
+      "visit_cap": "Delta Sky Club: 15 visits per Feb 1–Jan 31 (unlimited after $75,000/yr spend)",
+      "authorized_users": "Additional Reserve cards get their own 15 visits"
+    },
+    {
+      "id": "delta-skymiles-reserve-business",
+      "title": "Delta SkyMiles Reserve Business American Express Card",
+      "category": "Airline co-brand card",
+      "region": "Global",
+      "summary": "Business version of the Delta Reserve with the same $650 fee, 15 Sky Club visits and four annual guest passes.",
+      "key_value": "$650 fee · same Sky Club terms as the personal Reserve",
+      "period": "Checked 2026-12-22",
+      "details": "Same Medallion-year visit clock (Feb 1–Jan 31) and $50 per-visit fee after the 15th visit; Basic Economy excluded.",
+      "source_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/delta-skymiles-reserve-business-american-express-card/",
+      "verified_at": "2026-12-22",
+      "card": "Delta SkyMiles Reserve Business",
+      "issuer": "American Express",
+      "annual_fee": "650",
+      "lounge_networks": "Delta Sky Club; Centurion and Escape Lounges when flying Delta with the card",
+      "guest_policy": "Delta Sky Club: 4 one-time guest passes/year, then $50 each; up to 2 adult guests or immediate family",
+      "visit_cap": "Delta Sky Club: 15 visits per Feb 1–Jan 31 (unlimited after $75,000/yr spend)",
+      "authorized_users": "Additional Reserve cards get their own 15 visits"
+    },
+    {
+      "id": "united-club-card",
+      "title": "United Club Card (Chase)",
+      "category": "Airline co-brand card",
+      "region": "Global",
+      "summary": "Unlimited United Club access for the primary cardholder, one adult guest and dependent children under 18.",
+      "key_value": "$695 fee · unlimited United Club access · 1 adult guest + dependent kids",
+      "period": "Checked 2026-12-22",
+      "details": "Spend $50,000 on the card in a year or reach Premier Gold status upgrades to 'All Access' membership: two adult guests and Star Alliance partner lounges. Authorized users do not get their own membership.",
+      "source_url": "https://creditcards.chase.com/travel-credit-cards/united-club",
+      "verified_at": "2026-12-22",
+      "card": "United Club Card",
+      "issuer": "Chase",
+      "annual_fee": "695",
+      "lounge_networks": "United Club membership (45+ locations); Star Alliance partner clubs only with All Access",
+      "guest_policy": "1 adult plus dependent children under 18",
+      "visit_cap": "None",
+      "authorized_users": "No membership of their own"
+    },
+    {
+      "id": "united-explorer",
+      "title": "United Explorer Card (Chase)",
+      "category": "Airline co-brand card",
+      "region": "Global",
+      "summary": "A cheap way to taste the lounge life: two single-use United Club passes each year with a $0 first-year annual fee.",
+      "key_value": "$0 intro then $150/yr · 2 United Club one-time passes a year",
+      "period": "Checked 2026-12-22",
+      "details": "Passes are deposited after account opening and every 12 months; not valid at Polaris or arrivals lounges. No other unlimited lounge access.",
+      "source_url": "https://creditcards.chase.com/travel-credit-cards/united/explorer-card",
+      "verified_at": "2026-12-22",
+      "card": "United Explorer",
+      "issuer": "Chase",
+      "annual_fee": "150 ($0 intro for the first year)",
+      "lounge_networks": "2 United Club one-time passes per year",
+      "guest_policy": "Each pass admits one person",
+      "visit_cap": "2 passes per year",
+      "authorized_users": "Passes go to the primary cardmember"
+    },
+    {
+      "id": "atmos-rewards-summit",
+      "title": "Atmos Rewards Summit Visa Infinite (Bank of America)",
+      "category": "Airline co-brand card",
+      "region": "Global",
+      "summary": "Alaska Airlines' premium card gives eight Alaska Lounge day passes a year — not unlimited, but generous for $395.",
+      "key_value": "$395 fee · 8 Alaska Lounge passes/yr (2 per quarter)",
+      "period": "Checked 2026-12-22",
+      "details": "Each pass is good for a full day (multiple lounges in one itinerary) and includes up to two children. Day passes typically cost $70, so the benefit is worth $560–$1,680. Unused quarterly passes are lost.",
+      "source_url": "https://www.bankofamerica.com/credit-cards/products/atmos-rewards-summit-visa-infinite-credit-card/",
+      "verified_at": "2026-12-22",
+      "card": "Atmos Rewards Summit Visa Infinite",
+      "issuer": "Bank of America",
+      "annual_fee": "395",
+      "lounge_networks": "Alaska Lounge — 8 day passes per calendar year (2 per quarter) + 8 Wi-Fi passes",
+      "guest_policy": "Up to 2 children accompanying the cardholder with each pass",
+      "visit_cap": "2 passes per quarter; unused passes do not roll over",
+      "authorized_users": "Not listed"
+    },
+    {
+      "id": "marriott-bonvoy-brilliant",
+      "title": "Marriott Bonvoy Brilliant American Express Card",
+      "category": "Hotel co-brand card",
+      "region": "Global",
+      "summary": "A hotel card that quietly keeps unlimited Priority Pass access with two free guests.",
+      "key_value": "$650 fee · unlimited Priority Pass with 2 free guests",
+      "period": "Checked 2026-12-22",
+      "details": "Enrollment required. Priority Pass membership from Amex covers lounges only, not restaurants.",
+      "source_url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+      "verified_at": "2026-12-22",
+      "card": "Marriott Bonvoy Brilliant",
+      "issuer": "American Express",
+      "annual_fee": "650",
+      "lounge_networks": "Priority Pass (unlimited visits after enrollment)",
+      "guest_policy": "2 free guests",
+      "visit_cap": "None",
+      "authorized_users": "Not listed"
+    },
+    {
+      "id": "ritz-carlton-card",
+      "title": "The Ritz-Carlton Card (Chase)",
+      "category": "Hotel co-brand card",
+      "region": "Global",
+      "summary": "Closed to new applicants but worth knowing: existing holders keep Priority Pass and Chase Sapphire Lounges for $450 with two free guests.",
+      "key_value": "$450 fee · Priority Pass + Sapphire Lounges · 2 free guests",
+      "period": "Checked 2026-12-22",
+      "details": "The earlier unlimited-guest policy ended on 2026-01-15; extra guests now cost $27 each. Primary and each authorized user get their own access with two guests.",
+      "source_url": "https://www.chase.com/ritz-carlton",
+      "verified_at": "2026-12-22",
+      "card": "The Ritz-Carlton Card",
+      "issuer": "Chase",
+      "annual_fee": "450",
+      "lounge_networks": "Priority Pass, Chase Sapphire Lounges by The Club",
+      "guest_policy": "2 free guests, then $27 each",
+      "visit_cap": "None",
+      "authorized_users": "Own access, 2 guests each"
+    },
+    {
+      "id": "boa-premium-rewards-elite",
+      "title": "Bank of America Premium Rewards Elite",
+      "category": "Premium bank card",
+      "region": "Global",
+      "summary": "One of the few cards where up to four people in one household can each hold a Priority Pass membership for a single $550 fee.",
+      "key_value": "$550 fee · unlimited Priority Pass · up to 4 memberships per account",
+      "period": "Checked 2026-12-22",
+      "details": "Enrollment required; unlimited visits. Guest privileges follow the lounge's own policy.",
+      "source_url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/",
+      "verified_at": "2026-12-22",
+      "card": "BofA Premium Rewards Elite",
+      "issuer": "Bank of America",
+      "annual_fee": "550",
+      "lounge_networks": "Priority Pass Select",
+      "guest_policy": "Per lounge policy",
+      "visit_cap": "None",
+      "authorized_users": "Up to 4 complimentary Priority Pass Select memberships per account"
+    },
+    {
+      "id": "us-bank-altitude-connect",
+      "title": "U.S. Bank Altitude Connect (no annual fee)",
+      "category": "No-fee travel card",
+      "region": "Global",
+      "summary": "The only no-annual-fee card here with lounge access: four Priority Pass visits per membership year.",
+      "key_value": "$0 fee · 4 Priority Pass visits a year",
+      "period": "Checked 2026-12-22",
+      "details": "Enrollment required; one member per account. Good for infrequent travelers who do not want a premium annual fee.",
+      "source_url": "https://www.usbank.com/credit-cards/altitude-connect-credit-card.html",
+      "verified_at": "2026-12-22",
+      "card": "U.S. Bank Altitude Connect",
+      "issuer": "U.S. Bank",
+      "annual_fee": "0",
+      "lounge_networks": "Priority Pass (4 visits per membership year)",
+      "guest_policy": "Per membership terms",
+      "visit_cap": "4 visits per year",
+      "authorized_users": "One enrolled member"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "info": {
     "title": "Global Data Hub API",
     "version": "1.0.0",
-    "description": "Free, key-less JSON API for verified global datasets: AI API pricing, SaaS free-tier limits, US IRS tax and retirement limits, airline baggage fees, digital nomad visas, FDA/CPSC recalls, US federal holidays and market closures, 2027 tech conferences, Costco membership deals and timezone rules. Every item carries source_url and verified_at.",
+    "description": "Free, key-less JSON API for verified global datasets: AI API pricing, cloud GPU pricing, LLM context windows, SaaS and database free tiers, domain and payment-gateway pricing, US IRS tax limits and state taxes, airline baggage fees, digital nomad visas, retail return policies, credit-card lounge access, open-source licenses, FDA/CPSC recalls, US federal holidays and market closures, 2027 tech conferences and trade shows, Costco deals and timezone rules. Every item carries source_url and verified_at.",
     "contact": {
       "url": "https://big-storage.github.io/global-data-hub/"
     },
@@ -70,7 +70,17 @@
                 "us-market-federal-holidays",
                 "major-tech-ai-conferences",
                 "us-costco-membership-deals",
-                "remote-work-timezone-holidays"
+                "remote-work-timezone-holidays",
+                "cloud-gpu-pricing",
+                "llm-context-specs",
+                "domain-pricing",
+                "payment-gateway-fees",
+                "database-free-tiers",
+                "us-state-taxes",
+                "us-retail-return-policies",
+                "credit-card-lounge-access",
+                "oss-licenses-summary",
+                "global-trade-shows-2027"
               ]
             }
           }
@@ -125,7 +135,17 @@
                 "us-market-federal-holidays",
                 "major-tech-ai-conferences",
                 "us-costco-membership-deals",
-                "remote-work-timezone-holidays"
+                "remote-work-timezone-holidays",
+                "cloud-gpu-pricing",
+                "llm-context-specs",
+                "domain-pricing",
+                "payment-gateway-fees",
+                "database-free-tiers",
+                "us-state-taxes",
+                "us-retail-return-policies",
+                "credit-card-lounge-access",
+                "oss-licenses-summary",
+                "global-trade-shows-2027"
               ]
             }
           }
@@ -171,7 +191,17 @@
                 "us-market-federal-holidays",
                 "major-tech-ai-conferences",
                 "us-costco-membership-deals",
-                "remote-work-timezone-holidays"
+                "remote-work-timezone-holidays",
+                "cloud-gpu-pricing",
+                "llm-context-specs",
+                "domain-pricing",
+                "payment-gateway-fees",
+                "database-free-tiers",
+                "us-state-taxes",
+                "us-retail-return-policies",
+                "credit-card-lounge-access",
+                "oss-licenses-summary",
+                "global-trade-shows-2027"
               ]
             }
           }
