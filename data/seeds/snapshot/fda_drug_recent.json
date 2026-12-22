@@ -1,0 +1,666 @@
+{
+ "results": [
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {},
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0225-2027",
+   "product_description": "Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot N24131X1 (Exp. 11/30/2026)",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {
+    "application_number": [
+     "ANDA210220"
+    ],
+    "brand_name": [
+     "CEFDINIR"
+    ],
+    "generic_name": [
+     "CEFDINIR"
+    ],
+    "manufacturer_name": [
+     "Northwind Health Company, LLC"
+    ],
+    "product_ndc": [
+     "82868-059"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "ORAL"
+    ],
+    "substance_name": [
+     "CEFDINIR"
+    ],
+    "rxcui": [
+     "200346"
+    ],
+    "spl_id": [
+     "56326225-d131-7e42-e063-6294a90abd06"
+    ],
+    "spl_set_id": [
+     "1d0d50ba-8c2b-855c-e063-6394a90a5c7d"
+    ],
+    "package_ndc": [
+     "82868-059-20"
+    ],
+    "original_packager_product_ndc": [
+     "67877-543"
+    ],
+    "nui": [
+     "N0000175488",
+     "M0003827"
+    ],
+    "pharm_class_epc": [
+     "Cephalosporin Antibacterial [EPC]"
+    ],
+    "pharm_class_cs": [
+     "Cephalosporins [CS]"
+    ],
+    "unii": [
+     "CI0FAO63WC"
+    ]
+   },
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0213-2027",
+   "product_description": "Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Northwind Pharmaceuticals, Indianapolis, IN; NDC: 82868-059-20",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot: E122042507, Exp Date: 11/30/2026",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {
+    "application_number": [
+     "ANDA065282"
+    ],
+    "brand_name": [
+     "CEFADROXIL"
+    ],
+    "generic_name": [
+     "CEFADROXIL"
+    ],
+    "manufacturer_name": [
+     "Redpharm Drug"
+    ],
+    "product_ndc": [
+     "67296-2199"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "ORAL"
+    ],
+    "substance_name": [
+     "CEFADROXIL"
+    ],
+    "rxcui": [
+     "309049"
+    ],
+    "spl_id": [
+     "45ac01b1-b5b8-6fc1-e063-6394a90a271a"
+    ],
+    "spl_set_id": [
+     "45ac01b1-b5b7-6fc1-e063-6394a90a271a"
+    ],
+    "package_ndc": [
+     "67296-2199-1"
+    ],
+    "original_packager_product_ndc": [
+     "0093-3196"
+    ],
+    "unii": [
+     "280111G160"
+    ]
+   },
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0216-2027",
+   "product_description": "Cefadroxil, 500 mg capsules, 14 count bottle, Rx only, Manufactured By: Teva Pharmaceuticals Inc. North Wales, PA; Distributed by: Redpharm Drug INC, Eden Prairie, MN. (NDC 67296-2199-1)",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot 076106X1 (Exp. 08/31/2027); Lot 076106X4 (Exp. 08/31/2027); Lot 076106X2 (Exp. 08/31/2027); Lot 076106X3 (Exp. 08/31/2027)",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {
+    "application_number": [
+     "ANDA065496"
+    ],
+    "brand_name": [
+     "CEFUROXIME AXETIL"
+    ],
+    "generic_name": [
+     "CEFUROXIME AXETIL"
+    ],
+    "manufacturer_name": [
+     "Redpharm Drug"
+    ],
+    "product_ndc": [
+     "67296-2168"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "ORAL"
+    ],
+    "substance_name": [
+     "CEFUROXIME AXETIL"
+    ],
+    "rxcui": [
+     "309098"
+    ],
+    "spl_id": [
+     "45abddff-8c57-a374-e063-6294a90a83ea"
+    ],
+    "spl_set_id": [
+     "3744f28c-c7e1-259c-e063-6294a90a10ed"
+    ],
+    "package_ndc": [
+     "67296-2168-7"
+    ],
+    "original_packager_product_ndc": [
+     "67877-216"
+    ],
+    "unii": [
+     "Z49QDT0J8Z"
+    ]
+   },
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0218-2027",
+   "product_description": "Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Alkem Laboratories Ltd, India, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2168-7",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot 142728X1 (Exp. 06/30/2027)",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {
+    "application_number": [
+     "ANDA065392"
+    ],
+    "brand_name": [
+     "CEFADROXIL"
+    ],
+    "generic_name": [
+     "CEFADROXIL"
+    ],
+    "manufacturer_name": [
+     "Bryant Ranch Prepack"
+    ],
+    "product_ndc": [
+     "63629-9456"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "ORAL"
+    ],
+    "substance_name": [
+     "CEFADROXIL"
+    ],
+    "rxcui": [
+     "309049"
+    ],
+    "spl_id": [
+     "b4980587-a7e5-471a-ba6c-9eed113c91bc"
+    ],
+    "spl_set_id": [
+     "caee9515-9a10-4020-af47-e9833aa69ef8"
+    ],
+    "package_ndc": [
+     "63629-9456-1"
+    ],
+    "original_packager_product_ndc": [
+     "68180-180"
+    ],
+    "unii": [
+     "280111G160"
+    ]
+   },
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0208-2027",
+   "product_description": "Cefadroxil, 500 mg capsules, 20 count bottle, Rx only, Manufactured By: Lupin Limited Mandideep, India; Distributed by: Bryant Ranch, Burbank, CA 91504; NDC: 63629-9456-1.",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot A01937X1 (Exp. 09/30/2027); Lot A01074X1 (Exp. 05/31/2027); Lot B00907X1 (Exp. 07/31/2028)",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Chantilly",
+   "state": "VA",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {
+    "application_number": [
+     "ANDA214608"
+    ],
+    "brand_name": [
+     "PRAZOSIN HYDROCHLORIDE"
+    ],
+    "generic_name": [
+     "PRAZOSIN HYDROCHLORIDE"
+    ],
+    "manufacturer_name": [
+     "Exelan Pharmaceuticals"
+    ],
+    "product_ndc": [
+     "76282-721",
+     "76282-722",
+     "76282-723"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "ORAL"
+    ],
+    "substance_name": [
+     "PRAZOSIN HYDROCHLORIDE"
+    ],
+    "rxcui": [
+     "198141",
+     "312593",
+     "312594"
+    ],
+    "spl_id": [
+     "f3388e9a-2c36-de8d-e053-2a95a90aa213"
+    ],
+    "spl_set_id": [
+     "cdde7b22-6b29-4cac-8bd6-f613dab6eef1"
+    ],
+    "package_ndc": [
+     "76282-721-01",
+     "76282-721-10",
+     "76282-722-01",
+     "76282-722-10",
+     "76282-723-01",
+     "76282-723-25"
+    ],
+    "is_original_packager": [
+     true
+    ],
+    "upc": [
+     "0376282721019",
+     "0376282722016",
+     "0376282723013"
+    ],
+    "unii": [
+     "X0Z7454B90"
+    ]
+   },
+   "product_type": "Drugs",
+   "event_id": "100417",
+   "recalling_firm": "Granules Pharmaceuticals Inc.",
+   "address_1": "3701 Concorde Pkwy",
+   "address_2": "",
+   "postal_code": "20151-1126",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Letter",
+   "distribution_pattern": "Nationwide within the U.S.A.",
+   "recall_number": "D-0202-2027",
+   "product_description": "Prazosin Hydrochloride Capsules, USP, 2 mg, a) 100 capsules (NDC 76282-722-01) and b) 1000 capsules (NDC 76282-722-10) per bottle, Rx only, manufactured by: Granules Pharmaceuticals Inc., Chantilly, VA 20151; Manufactured for: Exelan Pharmaceuticals Inc., Boca Raton, FL 33432.",
+   "product_quantity": "21,744 bottles",
+   "reason_for_recall": "CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI), N-nitroso-prazosin Impurity C, above the FDA acceptable intake limit.",
+   "recall_initiation_date": "20261119",
+   "center_classification_date": "20261208",
+   "report_date": "20261216",
+   "code_info": "a) [100-count] Batch, expiry:  Batch GPC240318A, exp 1/31/2027 and b) [1000-count] Batch, expiry:  GPC240034A , exp 12/31/2026 ; GPC240035A , exp 12/31/2026 ; GPC240036A , exp 12/31/2026 ; GPC240037A , exp 1/31/2027 ; GPC240038A , exp 1/31/2027 ; GPC240039A , exp 1/31/2027 ; GPC240210A , exp 1/31/2027 ; GPC240211A , exp 1/31/2027 ; GPC240212A , exp 1/31/2027 ; GPC240213A , exp 1/31/2027 ; GPC240214A , exp 1/31/2027 ; GPC240215A , exp 1/31/2027 ; GPC240216A , exp 1/31/2027 ; GPC240316A , exp 1/31/2027 ; GPC240317A , exp 1/31/2027 ; GPC240318B , exp 1/31/2027 ; GPC240319A , exp 1/31/2027 ; GPC240320A , exp 1/31/2027 ; GPC240324A , exp 3/31/2027 ; GPC240325A , exp 3/31/2027 ; GPC240552A , exp 3/31/2027 ; GPC240559A , exp 3/31/2027 ; GPC240560A , exp 3/31/2027 ; GPC240561A , exp 3/31/2027 ;",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {
+    "application_number": [
+     "ANDA090836"
+    ],
+    "brand_name": [
+     "CEPHALEXIN"
+    ],
+    "generic_name": [
+     "CEPHALEXIN"
+    ],
+    "manufacturer_name": [
+     "Northwind Health Company, LLC"
+    ],
+    "product_ndc": [
+     "82868-095"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "ORAL"
+    ],
+    "substance_name": [
+     "CEPHALEXIN"
+    ],
+    "rxcui": [
+     "309114"
+    ],
+    "spl_id": [
+     "5dfa97e3-ec79-aac2-e063-6394a90a438a"
+    ],
+    "spl_set_id": [
+     "4ecf9314-76e2-c270-e063-6294a90ad8db"
+    ],
+    "package_ndc": [
+     "82868-095-10",
+     "82868-095-21",
+     "82868-095-28",
+     "82868-095-30",
+     "82868-095-20",
+     "82868-095-40"
+    ],
+    "original_packager_product_ndc": [
+     "67877-219"
+    ],
+    "unii": [
+     "OBN7UDS42Y"
+    ]
+   },
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0221-2027",
+   "product_description": "Cephalexin 500mg, capsules, packaged in a) 10-count bottle (NDC 82868-095-10); and b) 30-count bottle (NDC 82868-095-30).; Repackaged from: Ascend Laboratories, Distributed By: Northwind Pharmaceuticals, Indianapolis, IN 46203",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot # E103502501 (Exp Date: 12/31/2027); Lot # E103502502 (Exp Date: 12/31/2027); Lot # E103502503 (Exp Date: 12/31/2027).",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {},
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0207-2027",
+   "product_description": "Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Bryant Ranch, Burbank, CA 91504, NDC: 63629-8968-01",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot 140316X1 (Exp. 11/30/2026)",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Lawrence",
+   "state": "MA",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {
+    "application_number": [
+     "NDA020171"
+    ],
+    "brand_name": [
+     "DELFLEX"
+    ],
+    "generic_name": [
+     "DEXTROSE MONOHYDRATE, SODIUM CHLORIDE, SODIUM LACTATE, CALCIUM CHLORIDE, MAGNESIUM CHLORIDE"
+    ],
+    "manufacturer_name": [
+     "Fresenius Medical Care de Mexico, S.A. de C.V."
+    ],
+    "product_ndc": [
+     "46163-206",
+     "46163-209",
+     "46163-212"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "INTRAPERITONEAL"
+    ],
+    "substance_name": [
+     "DEXTROSE MONOHYDRATE",
+     "SODIUM CHLORIDE",
+     "SODIUM LACTATE",
+     "CALCIUM CHLORIDE",
+     "MAGNESIUM CHLORIDE"
+    ],
+    "spl_id": [
+     "5f14959c-adcd-923c-e063-6294a90ab6de"
+    ],
+    "spl_set_id": [
+     "a98facd6-9daa-4d37-8209-63a0599dbfaa"
+    ],
+    "package_ndc": [
+     "46163-209-92",
+     "46163-209-94",
+     "46163-209-95",
+     "46163-212-95",
+     "46163-212-92",
+     "46163-212-94",
+     "46163-206-92",
+     "46163-206-94",
+     "46163-206-95"
+    ],
+    "is_original_packager": [
+     true
+    ],
+    "unii": [
+     "02F3473H9O",
+     "M4I0D6VV5M",
+     "LX22YL083G",
+     "TU7HW0W0QT",
+     "451W47IQ8X"
+    ]
+   },
+   "product_type": "Drugs",
+   "event_id": "100471",
+   "recalling_firm": "NxStage Medical",
+   "address_1": "350 Merrimack St",
+   "address_2": "",
+   "postal_code": "01843-1748",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Letter",
+   "distribution_pattern": "Nationwide in the USA.",
+   "recall_number": "D-0199-2027",
+   "product_description": "DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesium/ Low Calcium and Attached stay\"safe Exchange Set, 2,500 mL Single dose bag, Sterile and Non-Pyrogenic, Rx only, CAT. NO. 054-25322. Fresenius Medical Care, Renal Therapies Group, LLC, Lawrence, MA 01843. NDC 46163-209-94",
+   "product_quantity": "868 cases (5 bags per case)",
+   "reason_for_recall": "Lack of Assurance of Sterility: complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.",
+   "recall_initiation_date": "20261113",
+   "center_classification_date": "20261204",
+   "report_date": "20261216",
+   "code_info": "Lot #: 25SGPD061, Exp. Date 6/30/2027",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {
+    "application_number": [
+     "ANDA065392"
+    ],
+    "brand_name": [
+     "CEFADROXIL"
+    ],
+    "generic_name": [
+     "CEFADROXIL"
+    ],
+    "manufacturer_name": [
+     "Proficient Rx LP"
+    ],
+    "product_ndc": [
+     "63187-883"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "ORAL"
+    ],
+    "substance_name": [
+     "CEFADROXIL"
+    ],
+    "rxcui": [
+     "309049"
+    ],
+    "spl_id": [
+     "c504976b-32ea-44a2-a05a-459bd9bbdde6"
+    ],
+    "spl_set_id": [
+     "57eebea5-28b6-44a3-888b-76950f6038f4"
+    ],
+    "package_ndc": [
+     "63187-883-06",
+     "63187-883-20",
+     "63187-883-30",
+     "63187-883-40"
+    ],
+    "original_packager_product_ndc": [
+     "68180-180"
+    ],
+    "upc": [
+     "0363187883201"
+    ],
+    "unii": [
+     "280111G160"
+    ]
+   },
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0217-2027",
+   "product_description": "Cefadroxil, 500 mg capsules, 20 count, Rx only, Manufactured By: Lupin Limited Manideep, India; Relabeled by: Proficient Rx LP, Thousand Oaks, CA, 91320. NDC 63187-883-20.",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot 25161006 (Exp. 09/30/2027); Lot 25349015 (Exp. 05/31/2028)",
+   "more_code_info": ""
+  }
+ ],
+ "meta": {
+  "last_updated": "2026-12-16",
+  "results": {
+   "skip": 0,
+   "limit": 10,
+   "total": 18237
+  }
+ }
+}

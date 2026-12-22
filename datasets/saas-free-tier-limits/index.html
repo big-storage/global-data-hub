@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloud &amp; Developer SaaS Free Tier Limits Tracker — Global Data Hub</title>
+<meta name="description" content="What you actually get on the free plans of Vercel, Supabase, Cloudflare, GitHub Actions, Netlify, Render, Railway, Firebase, Neon and Sentry — monthly caps, sleeping rules, credit costs and when paid tiers start. Checked against each provider&#x27;s official pricing page on 2026-12-22.">
+<link rel="canonical" href="https://big-storage.github.io/global-data-hub/datasets/saas-free-tier-limits/">
+<meta property="og:title" content="Cloud &amp; Developer SaaS Free Tier Limits Tracker — Global Data Hub">
+<meta property="og:description" content="What you actually get on the free plans of Vercel, Supabase, Cloudflare, GitHub Actions, Netlify, Render, Railway, Firebase, Neon and Sentry — monthly caps, sleeping rules, credit costs and when paid tiers start. Checked against each provider&#x27;s official pricing page on 2026-12-22.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://big-storage.github.io/global-data-hub/datasets/saas-free-tier-limits/">
+<meta property="og:site_name" content="Global Data Hub">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="alternate" type="application/json" href="../../api/v1/manifest.json" title="API manifest">
+<link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
+<style>
+:root{--bg:#f5f7fa;--panel:#ffffff;--ink:#111827;--sub:#5b6675;--line:#e1e6ed;--accent:#1a56db;--accent-soft:#e8f0fe;--chip:#eef2f7;--ok:#0b7a4b;--warn:#9a6700;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+@media (prefers-color-scheme: dark){:root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--sub:#9aa7b5;--line:#2a323d;--accent:#79b0ff;--accent-soft:#1b2a44;--chip:#222a35;--ok:#58d39b;--warn:#e3b341;}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;font-size:15.5px;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header.top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--ink);font-size:16.5px;letter-spacing:-.01em}
+.brand small{color:var(--sub);font-weight:500;margin-left:6px;font-size:12px}
+nav.top a{color:var(--sub);margin-left:14px;font-size:13px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+main{padding:28px 0 60px}
+h1{font-size:30px;line-height:1.22;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:20px;letter-spacing:-.01em;margin:36px 0 12px}
+h3{font-size:15.5px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--sub);margin:0 0 18px;max-width:860px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chip.ok{color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:17px}
+.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;margin-top:auto;padding-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em}
+.stat span{color:var(--sub);font-size:12px}
+code,pre{font-family:var(--mono);font-size:12.5px}
+pre{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;overflow:auto;line-height:1.5;border:1px solid #222b36}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+pre code{background:none;padding:0}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.btn{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:7px 12px;font-size:13px;font-weight:600}
+.btn.alt{background:var(--panel);color:var(--accent);border:1px solid var(--line)}
+.btn:hover{text-decoration:none;opacity:.92}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
+.toolbar input[type=search]{flex:1 1 260px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar .count{color:var(--sub);font-size:12.5px;white-space:nowrap}
+.table-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);color:var(--sub);font-size:12px;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.title{min-width:240px;max-width:340px}
+td.title a{font-weight:700}
+td .sub{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+.detail{display:block;color:var(--sub);font-size:12px;margin-top:4px}
+.badge{display:inline-block;font-size:11.5px;background:var(--chip);color:var(--sub);padding:1px 7px;border-radius:999px;margin:0 4px 3px 0;white-space:nowrap}
+td.num{font-variant-numeric:tabular-nums}
+.empty{padding:22px;text-align:center;color:var(--sub)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{margin:8px 0 0;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:12.5px;background:var(--panel)}
+ul.sources{padding-left:18px;margin:6px 0}
+ul.sources li{margin:3px 0;font-size:13px}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 8px}
+.hero{background:linear-gradient(135deg,var(--accent-soft),transparent 70%);border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;margin-bottom:8px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:780px){
+  h1{font-size:24px}
+  body{font-size:14.5px}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 2px}
+  td{border:0;padding:6px 14px;display:grid;grid-template-columns:112px 1fr;gap:8px}
+  td.title{min-width:0;max-width:none;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:4px;display:block}
+  td::before{content:attr(data-label);color:var(--sub);font-size:11.5px;font-weight:600;padding-top:2px}
+  td.title::before{content:none}
+  td.empty::before{content:none}
+  td:empty{display:none}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Cloud & Developer SaaS Free Tier Limits Tracker", "description": "What you actually get on the free plans of Vercel, Supabase, Cloudflare, GitHub Actions, Netlify, Render, Railway, Firebase, Neon and Sentry — monthly caps, sleeping rules, credit costs and when paid tiers start. Checked against each provider's official pricing page on 2026-12-22.", "url": "https://big-storage.github.io/global-data-hub/datasets/saas-free-tier-limits/", "identifier": "saas-free-tier-limits", "version": "1.0", "dateModified": "2026-12-22T18:44:07+09:00", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Organization", "name": "Global Data Hub", "url": "https://big-storage.github.io/global-data-hub/"}, "publisher": {"@type": "Organization", "name": "Global Data Hub", "url": "https://big-storage.github.io/global-data-hub/"}, "keywords": ["free tier limits", "Vercel hobby limits", "Supabase free plan", "Cloudflare Workers free", "GitHub Actions minutes", "Render free instance hours", "Neon free plan", "SaaS pricing comparison"], "spatialCoverage": ["Global"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://big-storage.github.io/global-data-hub/api/v1/saas-free-tier-limits.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://big-storage.github.io/global-data-hub/data/saas-free-tier-limits.csv"}], "variableMeasured": ["id", "title", "category", "region", "summary", "key_value", "period", "details", "source_url", "verified_at", "service", "free_plan", "paid_from"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebAPI", "name": "Cloud & Developer SaaS Free Tier Limits Tracker — JSON API", "description": "What you actually get on the free plans of Vercel, Supabase, Cloudflare, GitHub Actions, Netlify, Render, Railway, Firebase, Neon and Sentry — monthly caps, sleeping rules, credit costs and when paid tiers start. Checked against each provider's official pricing page on 2026-12-22.", "url": "https://big-storage.github.io/global-data-hub/api/v1/saas-free-tier-limits.json", "documentation": "https://big-storage.github.io/global-data-hub/datasets/saas-free-tier-limits/", "termsOfService": "https://big-storage.github.io/global-data-hub/llms.txt", "provider": {"@type": "Organization", "name": "Global Data Hub", "url": "https://big-storage.github.io/global-data-hub/"}, "serviceType": "REST JSON dataset API", "responseFormat": "application/json"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which free tier is best for hosting a static site with unlimited traffic?", "acceptedAnswer": {"@type": "Answer", "text": "Cloudflare Pages Free has unlimited static requests and bandwidth with 500 builds per month and up to 20,000 files per site. Vercel Hobby includes 100 GB Fast Data Transfer and 1M edge requests per month, and Netlify Free gives 300 credits per month where bandwidth costs 20 credits per GB."}}, {"@type": "Question", "name": "Why did GitHub Actions stop showing free minutes?", "acceptedAnswer": {"@type": "Answer", "text": "GitHub now expresses the monthly allowance as included compute usage in dollars: GitHub Free includes $12 USD per month (about 2,000 standard Linux minutes at $0.006 per minute), 500 MB artifact storage and 10 GB cache storage per repository. Standard runners in public repositories remain free."}}, {"@type": "Question", "name": "Which free services sleep or pause when idle?", "acceptedAnswer": {"@type": "Answer", "text": "Supabase Free pauses projects after 1 week without activity; Render Free spins down web services after 15 minutes idle; Railway Free containers sleep after 5-10 minutes without outbound traffic; Neon Free suspends compute after 5 minutes (cannot be disabled)."}}, {"@type": "Question", "name": "Are these free tiers safe for production?", "acceptedAnswer": {"@type": "Answer", "text": "Most are intended for prototypes and personal projects. Render Free Postgres expires after 30 days; Netlify Free production deploys consume 15 of 300 monthly credits each; Vercel Hobby is for personal, non-commercial use. Confirm the current terms on the linked provider page before relying on them."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://big-storage.github.io/global-data-hub/"}, {"@type": "ListItem", "position": 2, "name": "SaaS Free Tier Limits", "item": "https://big-storage.github.io/global-data-hub/datasets/saas-free-tier-limits/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html">Global Data Hub <small>verified data · JSON API</small></a>
+  <nav class="top">
+    <a href="../../index.html#datasets">Datasets</a>
+    <a href="../../index.html#api">API &amp; AI</a>
+    <a href="../../api/v1/manifest.json">manifest.json</a>
+    <a href="../../llms.txt">llms.txt</a>
+    <a href="../../openapi.json">openapi.json</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumb"><a href="../../index.html">← All datasets</a> / AI &amp; Developer Infrastructure</p>
+<h1>Cloud &amp; Developer SaaS Free Tier Limits Tracker</h1>
+<p class="lede">What you actually get on the free plans of Vercel, Supabase, Cloudflare, GitHub Actions, Netlify, Render, Railway, Firebase, Neon and Sentry — monthly caps, sleeping rules, credit costs and when paid tiers start. Checked against each provider&#x27;s official pricing page on 2026-12-22.</p>
+<div class="meta-row">
+  <span class="chip ok">11 items</span>
+  <span class="chip">Updated 2026-12-22T18:44:07+09:00</span>
+  <span class="chip">Schema v1.0</span>
+  <span class="chip">Facts only · source_url + verified_at on every row</span>
+</div>
+<div class="panel">
+  <h3>Get this dataset</h3>
+  <div class="btnrow">
+    <a class="btn" href="../../api/v1/saas-free-tier-limits.json">JSON API</a>
+    <a class="btn alt" href="../../data/saas-free-tier-limits.csv">Download CSV</a>
+    <a class="btn alt" href="../../api/v1/history/2026-12-22/saas-free-tier-limits.json">Dated snapshot</a>
+  </div>
+  <p style="margin:6px 0 4px;color:var(--sub);font-size:13px">Endpoints: <code>GET /api/v1/saas-free-tier-limits.json</code> · <code>GET /data/saas-free-tier-limits.csv</code> · <code>GET /api/v1/history/{YYYY-MM-DD}/saas-free-tier-limits.json</code></p>
+</div>
+<h2>Full table (11 items)</h2>
+<p class="lede" style="font-size:13px;margin-top:6px">Table columns: <code>service</code>, <code>free_plan</code>, <code>paid_from</code>. Full field list in the JSON API below.</p>
+<div class="toolbar">
+  <label class="sr-only" for="q">Search items</label>
+  <input id="q" type="search" placeholder="Search SaaS Free Tier Limits...">
+  <label class="sr-only" for="cat">Filter by category</label>
+  <select id="cat"><option value="">All categories</option><option value="CI/CD">CI/CD</option><option value="Database &amp; Backend">Database &amp; Backend</option><option value="Hosting &amp; Edge">Hosting &amp; Edge</option><option value="Hosting &amp; PaaS">Hosting &amp; PaaS</option><option value="Monitoring">Monitoring</option></select>
+  <label class="sr-only" for="reg">Filter by region</label>
+  <select id="reg"><option value="">All regions</option><option value="Global">Global</option></select>
+  <span class="count" id="count">11 of 11 items</span>
+</div>
+<div class="table-wrap" id="table">
+<table>
+<thead><tr><th scope="col">Item</th><th scope="col">Service</th><th scope="col">Free plan</th><th scope="col">Paid starts at</th><th scope="col">Source</th></tr></thead>
+<tbody>
+<tr data-q="vercel — hobby plan hosting &amp; edge global free personal hosting plan with generous edge/cdn request allowances but hard monthly caps on every metered resource. 100 gb fast data transfer + 1m edge requests + 1m function invocations per month no-account deploys are supported via `vercel deploy --temporary` or vercel drop. hobby is for personal, non-commercial projects; team use requires pro. vercel hobby ($0/mo) pro $20/mo" data-cat="Hosting &amp; Edge" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Hosting &amp; Edge</span><span class="badge">Global</span><a href="https://vercel.com/pricing" rel="nofollow noopener" target="_blank">Vercel — Hobby plan</a><span class="sub">Free personal hosting plan with generous edge/CDN request allowances but hard monthly caps on every metered resource.</span><span class="detail">No-account deploys are supported via `vercel deploy --temporary` or Vercel Drop. Hobby is for personal, non-commercial projects; team use requires Pro.</span></td><td data-label="Service">Vercel</td><td class="num" data-label="Free plan">Hobby ($0/mo)</td><td class="num" data-label="Paid starts at">Pro $20/mo</td><td data-label="Source"><a href="https://vercel.com/pricing" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="supabase — free plan database &amp; backend global full postgres backend with auth, storage and edge functions on a free tier; projects pause after one week without activity. 500 mb postgres database + 1 gb file storage + 50,000 mau per project free projects are paused after 1 week of inactivity. paid plans are not paused. compute is billed separately on paid plans from $10/mo per project (pro includes $10 compute credit). supabase free ($0/mo) pro from $25/mo" data-cat="Database &amp; Backend" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Database &amp; Backend</span><span class="badge">Global</span><a href="https://supabase.com/pricing" rel="nofollow noopener" target="_blank">Supabase — Free plan</a><span class="sub">Full Postgres backend with Auth, Storage and Edge Functions on a free tier; projects pause after one week without activity.</span><span class="detail">Free projects are paused after 1 week of inactivity. Paid plans are not paused. Compute is billed separately on paid plans from $10/mo per project (Pro includes $10 compute credit).</span></td><td data-label="Service">Supabase</td><td class="num" data-label="Free plan">Free ($0/mo)</td><td class="num" data-label="Paid starts at">Pro from $25/mo</td><td data-label="Source"><a href="https://supabase.com/pricing" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="cloudflare workers — free plan hosting &amp; edge global serverless compute free tier with a daily request cap and a very short cpu budget per invocation. 100,000 requests/day · 10 ms cpu per invocation daily limits reset at 00:00 utc. requests to workers static assets are free and unlimited. paid plan starts at $5/month with 10m requests and 30m cpu-ms included. cloudflare workers free workers paid $5/mo minimum" data-cat="Hosting &amp; Edge" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Hosting &amp; Edge</span><span class="badge">Global</span><a href="https://developers.cloudflare.com/workers/platform/pricing/" rel="nofollow noopener" target="_blank">Cloudflare Workers — Free plan</a><span class="sub">Serverless compute free tier with a daily request cap and a very short CPU budget per invocation.</span><span class="detail">Daily limits reset at 00:00 UTC. Requests to Workers static assets are free and unlimited. Paid plan starts at $5/month with 10M requests and 30M CPU-ms included.</span></td><td data-label="Service">Cloudflare</td><td data-label="Free plan">Workers Free</td><td class="num" data-label="Paid starts at">Workers Paid $5/mo minimum</td><td data-label="Source"><a href="https://developers.cloudflare.com/workers/platform/pricing/" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="cloudflare pages — free plan hosting &amp; edge global static site hosting for git-connected projects with unlimited traffic and a monthly build cap. 500 builds/month · 1 concurrent build · unlimited requests &amp; bandwidth pages functions requests count toward your workers plan request quota and cpu limits. workers static assets is an alternative for sites up to 100,000 static assets on paid plans. cloudflare pages pages free pro $20/mo" data-cat="Hosting &amp; Edge" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Hosting &amp; Edge</span><span class="badge">Global</span><a href="https://developers.cloudflare.com/pages/platform/limits/" rel="nofollow noopener" target="_blank">Cloudflare Pages — Free plan</a><span class="sub">Static site hosting for Git-connected projects with unlimited traffic and a monthly build cap.</span><span class="detail">Pages Functions requests count toward your Workers plan request quota and CPU limits. Workers static assets is an alternative for sites up to 100,000 static assets on paid plans.</span></td><td data-label="Service">Cloudflare Pages</td><td data-label="Free plan">Pages Free</td><td class="num" data-label="Paid starts at">Pro $20/mo</td><td data-label="Source"><a href="https://developers.cloudflare.com/pages/platform/limits/" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="github actions — github free plan ci/cd global private-repo ci minutes are now metered as a dollar allowance; public repos run standard github-hosted runners for free. $12 usd included compute usage/month (≈2,000 standard linux minutes) + 500 mb artifact storage free on public repositories, github pages and dependabot. cache storage is a separate 10 gb allowance per repository. if no payment method is on file, usage is blocked once the included compute usage is spent. github github free github pro/team $18/mo included compute" data-cat="CI/CD" data-reg="Global"><td class="title" data-label="Item"><span class="badge">CI/CD</span><span class="badge">Global</span><a href="https://docs.github.com/en/billing/concepts/product-billing/github-actions" rel="nofollow noopener" target="_blank">GitHub Actions — GitHub Free plan</a><span class="sub">Private-repo CI minutes are now metered as a dollar allowance; public repos run standard GitHub-hosted runners for free.</span><span class="detail">Free on public repositories, GitHub Pages and Dependabot. Cache storage is a separate 10 GB allowance per repository. If no payment method is on file, usage is blocked once the included compute usage is spent.</span></td><td data-label="Service">GitHub</td><td data-label="Free plan">GitHub Free</td><td class="num" data-label="Paid starts at">GitHub Pro/Team $18/mo included compute</td><td data-label="Source"><a href="https://docs.github.com/en/billing/concepts/product-billing/github-actions" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="netlify — free plan hosting &amp; edge global netlify&#x27;s free tier is now credit-based: each production deploy uses 15 of your 300 monthly credits before bandwidth is counted. 300 usage credits/month (production deploy = 15 credits; bandwidth = 20 credits per gb) credit packs are available for auto recharge (personal 500 credits for $5; pro 1,500 credits for $10). pro adds 3+ concurrent builds and 3,000 credits for $20/month. netlify free ($0 forever) personal $9/mo (1,000 credits)" data-cat="Hosting &amp; Edge" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Hosting &amp; Edge</span><span class="badge">Global</span><a href="https://www.netlify.com/pricing/" rel="nofollow noopener" target="_blank">Netlify — Free plan</a><span class="sub">Netlify&#x27;s free tier is now credit-based: each production deploy uses 15 of your 300 monthly credits before bandwidth is counted.</span><span class="detail">Credit packs are available for auto recharge (Personal 500 credits for $5; Pro 1,500 credits for $10). Pro adds 3+ concurrent builds and 3,000 credits for $20/month.</span></td><td data-label="Service">Netlify</td><td class="num" data-label="Free plan">Free ($0 forever)</td><td class="num" data-label="Paid starts at">Personal $9/mo (1,000 credits)</td><td data-label="Source"><a href="https://www.netlify.com/pricing/" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="render — free web services &amp; hobby workspace hosting &amp; paas global free web services and databases that sleep when idle; good for demos and prototypes, not for always-on apis. 750 free instance hours/month · spins down after 15 min idle spun-down free services do not consume instance hours. exhausting 750 hours suspends all free web services until the next month. free postgres databases expire after 30 days and have no backups. hobby includes 5 gb bandwidth; 500 build pipeline minutes/month. render free compute / hobby workspace ($0 + compute) pro $25/mo workspace" data-cat="Hosting &amp; PaaS" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Hosting &amp; PaaS</span><span class="badge">Global</span><a href="https://render.com/docs/free" rel="nofollow noopener" target="_blank">Render — Free web services &amp; Hobby workspace</a><span class="sub">Free web services and databases that sleep when idle; good for demos and prototypes, not for always-on APIs.</span><span class="detail">Spun-down free services do not consume instance hours. Exhausting 750 hours suspends all free web services until the next month. Free Postgres databases expire after 30 days and have no backups. Hobby includes 5 GB bandwidth; 500 build pipeline minutes/month.</span></td><td data-label="Service">Render</td><td data-label="Free plan">Free compute / Hobby workspace ($0 + compute)</td><td class="num" data-label="Paid starts at">Pro $25/mo workspace</td><td data-label="Source"><a href="https://render.com/docs/free" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="railway — free plan &amp; free trial hosting &amp; paas global small always-capped free allowance with serverless sleeping containers; $5 in credits buys a modest always-on app. $5 of monthly usage credits · 1 vcpu / 0.5 gb per service no credit card required. hobby is $5/month including $5 of usage credits with 48 vcpu / 48 gb per service and always-on containers. railway free ($0/mo) / free trial hobby $5/mo" data-cat="Hosting &amp; PaaS" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Hosting &amp; PaaS</span><span class="badge">Global</span><a href="https://railway.com/pricing" rel="nofollow noopener" target="_blank">Railway — Free plan &amp; Free Trial</a><span class="sub">Small always-capped free allowance with serverless sleeping containers; $5 in credits buys a modest always-on app.</span><span class="detail">No credit card required. Hobby is $5/month including $5 of usage credits with 48 vCPU / 48 GB per service and always-on containers.</span></td><td data-label="Service">Railway</td><td class="num" data-label="Free plan">Free ($0/mo) / Free Trial</td><td class="num" data-label="Paid starts at">Hobby $5/mo</td><td data-label="Source"><a href="https://railway.com/pricing" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="firebase — spark (no-cost) plan database &amp; backend global free google backend for mobile and web apps, with daily firestore read/write quotas and daily hosting transfer limits. firestore 1 gib stored · 50k reads/day · 20k writes/day no-cost firestore limits apply to the standard edition. blaze adds $300 in google cloud credit for eligible new accounts. some integrations (e.g. app hosting) require a billing account. firebase spark (no-cost) blaze pay-as-you-go" data-cat="Database &amp; Backend" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Database &amp; Backend</span><span class="badge">Global</span><a href="https://firebase.google.com/pricing" rel="nofollow noopener" target="_blank">Firebase — Spark (no-cost) plan</a><span class="sub">Free Google backend for mobile and web apps, with daily Firestore read/write quotas and daily Hosting transfer limits.</span><span class="detail">No-cost Firestore limits apply to the Standard edition. Blaze adds $300 in Google Cloud credit for eligible new accounts. Some integrations (e.g. App Hosting) require a billing account.</span></td><td data-label="Service">Firebase</td><td data-label="Free plan">Spark (no-cost)</td><td data-label="Paid starts at">Blaze pay-as-you-go</td><td data-label="Source"><a href="https://firebase.google.com/pricing" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="neon — free plan database &amp; backend global permanent serverless postgres free tier with per-project compute and storage caps. 100 cu-hours + 1 gb storage per project (20 gb total) + 5 gb egress free compute always suspends after 5 minutes of inactivity and cannot be disabled. paid plans are pay-as-you-go with no monthly minimum; launch estimates start around $16/month. neon free (permanent, no card) launch $16/mo typical" data-cat="Database &amp; Backend" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Database &amp; Backend</span><span class="badge">Global</span><a href="https://neon.com/pricing" rel="nofollow noopener" target="_blank">Neon — Free plan</a><span class="sub">Permanent serverless Postgres free tier with per-project compute and storage caps.</span><span class="detail">Free compute always suspends after 5 minutes of inactivity and cannot be disabled. Paid plans are pay-as-you-go with no monthly minimum; Launch estimates start around $16/month.</span></td><td data-label="Service">Neon</td><td data-label="Free plan">Free (permanent, no card)</td><td class="num" data-label="Paid starts at">Launch $16/mo typical</td><td data-label="Source"><a href="https://neon.com/pricing" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+<tr data-q="sentry — developer (free) plan monitoring global free error tracking for small projects, capped at 5,000 errors and 50 replays a month. 5,000 errors + 50 session replays per month additional usage is billed per event on paid plans (from $0.000363/error on team). the developer plan is free with 1 user. sentry developer (free) team plan (50k errors)" data-cat="Monitoring" data-reg="Global"><td class="title" data-label="Item"><span class="badge">Monitoring</span><span class="badge">Global</span><a href="https://sentry.io/pricing/" rel="nofollow noopener" target="_blank">Sentry — Developer (Free) plan</a><span class="sub">Free error tracking for small projects, capped at 5,000 errors and 50 replays a month.</span><span class="detail">Additional usage is billed per event on paid plans (from $0.000363/error on Team). The Developer plan is free with 1 user.</span></td><td data-label="Service">Sentry</td><td data-label="Free plan">Developer (Free)</td><td class="num" data-label="Paid starts at">Team plan (50K errors)</td><td data-label="Source"><a href="https://sentry.io/pricing/" rel="nofollow noopener" target="_blank">Source</a> <span class="badge">2026-12-22</span></td></tr>
+</tbody>
+</table>
+<p class="empty" id="empty" style="display:none">No items match your filter.</p>
+</div>
+<h2>API examples</h2>
+<pre><code>curl -s https://big-storage.github.io/global-data-hub/api/v1/saas-free-tier-limits.json | python3 -m json.tool | head -40</code></pre>
+<pre><code>import json, urllib.request
+data = json.load(urllib.request.urlopen(&#x27;https://big-storage.github.io/global-data-hub/api/v1/saas-free-tier-limits.json&#x27;))
+print(data[&#x27;title&#x27;], data[&#x27;item_count&#x27;], &#x27;items&#x27;)
+for row in data[&#x27;items&#x27;][:3]:
+    print(&#x27;-&#x27;, row[&#x27;title&#x27;], &#x27;|&#x27;, row[&#x27;key_value&#x27;])</code></pre>
+<pre><code>const res = await fetch(&#x27;https://big-storage.github.io/global-data-hub/api/v1/saas-free-tier-limits.json&#x27;);
+const data = await res.json();
+console.log(data.item_count, data.items.map(i =&gt; i.title).slice(0, 5));</code></pre>
+<h2>Source policy</h2>
+<p class="lede">Every item is facts only, checked against official or primary public sources on the date in verified_at and linked from source_url. No invented numbers, no sample/dummy rows and no personal data. Prices, rules and limits change: re-check the source link before relying on a value.</p>
+<h2>Sources checked</h2>
+<ul class="sources">
+<li><a href="https://vercel.com/pricing" rel="nofollow noopener" target="_blank">Vercel Pricing</a></li>
+<li><a href="https://supabase.com/pricing" rel="nofollow noopener" target="_blank">Supabase Pricing</a></li>
+<li><a href="https://developers.cloudflare.com/workers/platform/pricing/" rel="nofollow noopener" target="_blank">Cloudflare Workers Pricing</a></li>
+<li><a href="https://developers.cloudflare.com/pages/platform/limits/" rel="nofollow noopener" target="_blank">Cloudflare Pages Limits</a></li>
+<li><a href="https://docs.github.com/en/billing/concepts/product-billing/github-actions" rel="nofollow noopener" target="_blank">GitHub Actions billing</a></li>
+<li><a href="https://www.netlify.com/pricing/" rel="nofollow noopener" target="_blank">Netlify Pricing</a></li>
+<li><a href="https://render.com/docs/free" rel="nofollow noopener" target="_blank">Render Free docs</a></li>
+<li><a href="https://railway.com/pricing" rel="nofollow noopener" target="_blank">Railway Pricing</a></li>
+<li><a href="https://firebase.google.com/pricing" rel="nofollow noopener" target="_blank">Firebase Pricing</a></li>
+<li><a href="https://neon.com/pricing" rel="nofollow noopener" target="_blank">Neon Pricing</a></li>
+<li><a href="https://sentry.io/pricing/" rel="nofollow noopener" target="_blank">Sentry Pricing</a></li>
+</ul>
+<h2>FAQ</h2>
+<details class="faq"><summary>Which free tier is best for hosting a static site with unlimited traffic?</summary><p>Cloudflare Pages Free has unlimited static requests and bandwidth with 500 builds per month and up to 20,000 files per site. Vercel Hobby includes 100 GB Fast Data Transfer and 1M edge requests per month, and Netlify Free gives 300 credits per month where bandwidth costs 20 credits per GB.</p></details>
+<details class="faq"><summary>Why did GitHub Actions stop showing free minutes?</summary><p>GitHub now expresses the monthly allowance as included compute usage in dollars: GitHub Free includes $12 USD per month (about 2,000 standard Linux minutes at $0.006 per minute), 500 MB artifact storage and 10 GB cache storage per repository. Standard runners in public repositories remain free.</p></details>
+<details class="faq"><summary>Which free services sleep or pause when idle?</summary><p>Supabase Free pauses projects after 1 week without activity; Render Free spins down web services after 15 minutes idle; Railway Free containers sleep after 5-10 minutes without outbound traffic; Neon Free suspends compute after 5 minutes (cannot be disabled).</p></details>
+<details class="faq"><summary>Are these free tiers safe for production?</summary><p>Most are intended for prototypes and personal projects. Render Free Postgres expires after 30 days; Netlify Free production deploys consume 15 of 300 monthly credits each; Vercel Hobby is for personal, non-commercial use. Confirm the current terms on the linked provider page before relying on them.</p></details>
+<p style="margin-top:22px;color:var(--sub);font-size:13.5px">Related free calculators (mortgage, 401(k), tax, unit conversion): <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a></p>
+</div></main>
+<script>
+(function(){
+  var input=document.getElementById('q');
+  var catSel=document.getElementById('cat');
+  var regSel=document.getElementById('reg');
+  var rows=Array.prototype.slice.call(document.querySelectorAll('tbody tr[data-q]'));
+  var count=document.getElementById('count');
+  function apply(){
+    var q=(input&&input.value||'').toLowerCase().trim();
+    var c=catSel?catSel.value:'';
+    var r=regSel?regSel.value:'';
+    var n=0;
+    rows.forEach(function(tr){
+      var ok=(!q||tr.getAttribute('data-q').indexOf(q)!==-1)
+        &&(!c||tr.getAttribute('data-cat')===c)
+        &&(!r||tr.getAttribute('data-reg')===r);
+      tr.style.display=ok?'':'none';
+      if(ok)n++;
+    });
+    if(count)count.textContent=n+' of '+rows.length+' items';
+    var empty=document.getElementById('empty');
+    if(empty)empty.style.display=n?'none':'block';
+  }
+  [input,catSel,regSel].forEach(function(el){if(el)el.addEventListener('input',apply);el&&el.addEventListener('change',apply);});
+  apply();
+})();
+</script>
+<footer><div class="wrap">
+  <p><strong>Global Data Hub</strong> — facts verified against official sources; every item carries <code>source_url</code> and <code>verified_at</code>. No personal data. Re-check the linked source before acting on a price or rule.</p>
+  <p>AI &amp; developer index: <a href="../../llms.txt">llms.txt</a> · <a href="../../llms-full.txt">llms-full.txt</a> · <a href="../../openapi.json">openapi.json</a> · <a href="../../api/v1/manifest.json">manifest.json</a> · <a href="../../sitemap.xml">sitemap.xml</a> · <a href="../../robots.txt">robots.txt</a></p>
+  <p>More free tools and calculators: <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a> (mortgage, 401(k), tax and unit calculators).</p>
+</div></footer>
+</body>
+</html>

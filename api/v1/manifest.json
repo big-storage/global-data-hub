@@ -1,0 +1,483 @@
+{
+  "name": "Global Data Hub",
+  "description": "Verified, machine-readable data for global AI assistants and developers",
+  "homepage": "https://big-storage.github.io/global-data-hub/",
+  "updated_at": "2026-12-22",
+  "schema_version": "1.0",
+  "dataset_count": 10,
+  "item_count_total": 276,
+  "llms_txt": "https://big-storage.github.io/global-data-hub/llms.txt",
+  "llms_full_txt": "https://big-storage.github.io/global-data-hub/llms-full.txt",
+  "openapi": "https://big-storage.github.io/global-data-hub/openapi.json",
+  "robots": "https://big-storage.github.io/global-data-hub/robots.txt",
+  "sitemap": "https://big-storage.github.io/global-data-hub/sitemap.xml",
+  "endpoints": {
+    "dataset_json": "https://big-storage.github.io/global-data-hub/api/v1/{slug}.json",
+    "dataset_csv": "https://big-storage.github.io/global-data-hub/data/{slug}.csv",
+    "history": "https://big-storage.github.io/global-data-hub/api/v1/history/{YYYY-MM-DD}/{slug}.json",
+    "manifest": "https://big-storage.github.io/global-data-hub/api/v1/manifest.json"
+  },
+  "source_policy": "Every item is facts only, checked against official or primary public sources on the date in verified_at and linked from source_url. No invented numbers, no sample/dummy rows and no personal data. Prices, rules and limits change: re-check the source link before relying on a value.",
+  "datasets": [
+    {
+      "dataset": "ai-api-pricing",
+      "title": "AI LLM Model & API Pricing Tracker",
+      "short_title": "AI API Pricing",
+      "description": "Current list prices, context windows and practical billing notes for flagship and budget LLMs from OpenAI, Anthropic, Google Gemini, xAI, DeepSeek and Mistral. Prices are per 1 million tokens in USD, read from each provider's official pricing page on 2026-12-22.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 26,
+      "updated_at": "2026-12-22T18:44:07+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/ai-api-pricing/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/ai-api-pricing.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/ai-api-pricing.csv",
+      "keywords": [
+        "LLM API pricing",
+        "GPT pricing",
+        "Claude pricing",
+        "Gemini pricing",
+        "Grok pricing",
+        "DeepSeek pricing",
+        "token cost calculator",
+        "AI model comparison"
+      ],
+      "columns": [
+        {
+          "key": "provider",
+          "label": "Provider"
+        },
+        {
+          "key": "model_id",
+          "label": "Model ID"
+        },
+        {
+          "key": "input_usd_per_1m",
+          "label": "Input / 1M tokens"
+        },
+        {
+          "key": "output_usd_per_1m",
+          "label": "Output / 1M tokens"
+        },
+        {
+          "key": "cached_input_usd_per_1m",
+          "label": "Cached input / 1M"
+        },
+        {
+          "key": "context_window_tokens",
+          "label": "Context window"
+        }
+      ]
+    },
+    {
+      "dataset": "saas-free-tier-limits",
+      "title": "Cloud & Developer SaaS Free Tier Limits Tracker",
+      "short_title": "SaaS Free Tier Limits",
+      "description": "What you actually get on the free plans of Vercel, Supabase, Cloudflare, GitHub Actions, Netlify, Render, Railway, Firebase, Neon and Sentry — monthly caps, sleeping rules, credit costs and when paid tiers start. Checked against each provider's official pricing page on 2026-12-22.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 11,
+      "updated_at": "2026-12-22T18:44:07+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/saas-free-tier-limits/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/saas-free-tier-limits.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/saas-free-tier-limits.csv",
+      "keywords": [
+        "free tier limits",
+        "Vercel hobby limits",
+        "Supabase free plan",
+        "Cloudflare Workers free",
+        "GitHub Actions minutes",
+        "Render free instance hours",
+        "Neon free plan",
+        "SaaS pricing comparison"
+      ],
+      "columns": [
+        {
+          "key": "service",
+          "label": "Service"
+        },
+        {
+          "key": "free_plan",
+          "label": "Free plan"
+        },
+        {
+          "key": "key_value",
+          "label": "Headline limits"
+        },
+        {
+          "key": "paid_from",
+          "label": "Paid starts at"
+        }
+      ]
+    },
+    {
+      "dataset": "us-irs-tax-retirement-limits",
+      "title": "US IRS Tax Brackets, 401(k)/IRA Limits & Standard Deduction (2026-2027)",
+      "short_title": "US IRS Tax & Retirement Limits",
+      "description": "Official IRS numbers for tax years 2026 and 2027: federal tax brackets by filing status, standard deduction, 401(k)/403(b)/IRA/SIMPLE limits, catch-up contributions, 415(c) annual additions, HSA limits, Social Security wage base, foreign earned income exclusion and gift/estate exclusions. Compiled from IRS revenue procedures and newsroom releases on 2026-12-22.",
+      "category_group": "Tax, Money & Consumer",
+      "item_count": 27,
+      "updated_at": "2026-12-22T18:44:07+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/us-irs-tax-retirement-limits/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-irs-tax-retirement-limits.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-irs-tax-retirement-limits.csv",
+      "keywords": [
+        "2027 tax brackets",
+        "2026 tax brackets",
+        "standard deduction 2027",
+        "401k limit 2027",
+        "IRA limit 2027",
+        "HSA limit 2027",
+        "IRS inflation adjustments",
+        "Social Security wage base 2027"
+      ],
+      "columns": [
+        {
+          "key": "tax_year",
+          "label": "Tax year"
+        },
+        {
+          "key": "category",
+          "label": "Category"
+        },
+        {
+          "key": "filing_status_or_item",
+          "label": "Filing status / item"
+        },
+        {
+          "key": "key_value",
+          "label": "Value"
+        },
+        {
+          "key": "change_vs_prior_year",
+          "label": "Change vs prior year"
+        }
+      ]
+    },
+    {
+      "dataset": "global-airline-baggage-fees",
+      "title": "Major Airlines Carry-On Size & Baggage Fee Matrix (2026-2027)",
+      "short_title": "Airline Baggage Fees",
+      "description": "Carry-on size and weight limits, personal item rules and checked-bag fees for major US, European, Asian and Middle East airlines. Fees reflect each airline's published rules after the 2026 round of increases (most changes took effect for tickets bought March-April 2026, and JetBlue on November 3, 2026). Checked 2026-12-22.",
+      "category_group": "Travel & Mobility",
+      "item_count": 13,
+      "updated_at": "2026-12-22T18:44:07+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/global-airline-baggage-fees/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/global-airline-baggage-fees.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/global-airline-baggage-fees.csv",
+      "keywords": [
+        "airline baggage fees",
+        "carry-on size",
+        "checked bag fee 2026",
+        "Delta bag fee",
+        "American Airlines bag fee",
+        "Ryanair cabin bag",
+        "Korean Air carry-on",
+        "airline baggage comparison"
+      ],
+      "columns": [
+        {
+          "key": "airline",
+          "label": "Airline"
+        },
+        {
+          "key": "carry_on_size",
+          "label": "Carry-on size"
+        },
+        {
+          "key": "carry_on_weight",
+          "label": "Carry-on weight"
+        },
+        {
+          "key": "first_checked_bag_fee",
+          "label": "1st checked bag"
+        },
+        {
+          "key": "second_checked_bag_fee",
+          "label": "2nd checked bag"
+        },
+        {
+          "key": "checked_weight_limit",
+          "label": "Checked limit"
+        }
+      ]
+    },
+    {
+      "dataset": "digital-nomad-visas",
+      "title": "Digital Nomad Visa & Remote Work Country Rules (2026-2027)",
+      "short_title": "Digital Nomad Visas",
+      "description": "Income thresholds, stay lengths, renewal rules and application channels for digital nomad and remote-work visas in 19 countries — Europe (Portugal, Spain, Italy, Estonia, Croatia, Greece, Hungary, Latvia, Czechia), the Middle East (UAE), Asia-Pacific (Thailand, Japan, South Korea, Malaysia, Indonesia), the Americas (Brazil, Colombia, Costa Rica) and Georgia. Checked against official and consular sources on 2026-12-22.",
+      "category_group": "Travel & Mobility",
+      "item_count": 19,
+      "updated_at": "2026-12-22T18:44:07+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/digital-nomad-visas/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/digital-nomad-visas.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/digital-nomad-visas.csv",
+      "keywords": [
+        "digital nomad visa",
+        "remote work visa",
+        "digital nomad visa income requirements 2026",
+        "DTV Thailand",
+        "Korea F-1-D workation",
+        "Portugal D8",
+        "Spain digital nomad visa",
+        "Estonia digital nomad visa"
+      ],
+      "columns": [
+        {
+          "key": "country",
+          "label": "Country"
+        },
+        {
+          "key": "visa_name",
+          "label": "Visa / route"
+        },
+        {
+          "key": "income_requirement",
+          "label": "Income requirement"
+        },
+        {
+          "key": "stay_duration",
+          "label": "Initial stay"
+        },
+        {
+          "key": "renewal",
+          "label": "Renewal"
+        },
+        {
+          "key": "apply_via",
+          "label": "Where to apply"
+        }
+      ]
+    },
+    {
+      "dataset": "fda-cpsc-recalls",
+      "title": "US FDA & CPSC Product Recalls Feed (Latest)",
+      "short_title": "FDA & CPSC Recalls",
+      "description": "Latest US product recalls pulled directly from official public feeds: CPSC recalls (saferproducts.gov Rest Web Services API) and FDA food, drug and medical-device recalls (openFDA enforcement and device recall APIs). Each record carries the recall number, date, company, hazard or reason, remedy/status and the official URL. Data refreshed from the live feeds on 2026-12-22; no personal data.",
+      "category_group": "Safety & Public Data",
+      "item_count": 80,
+      "updated_at": "2026-12-22T18:47:10+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/fda-cpsc-recalls/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/fda-cpsc-recalls.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/fda-cpsc-recalls.csv",
+      "keywords": [
+        "FDA recall",
+        "CPSC recall",
+        "product recall 2026",
+        "food recall",
+        "drug recall",
+        "medical device recall",
+        "recall feed",
+        "openFDA"
+      ],
+      "columns": [
+        {
+          "key": "source",
+          "label": "Source"
+        },
+        {
+          "key": "recall_number",
+          "label": "Recall no."
+        },
+        {
+          "key": "recall_date",
+          "label": "Date"
+        },
+        {
+          "key": "company",
+          "label": "Company"
+        },
+        {
+          "key": "product_name",
+          "label": "Product"
+        },
+        {
+          "key": "classification",
+          "label": "Class / type"
+        },
+        {
+          "key": "hazard_reason",
+          "label": "Hazard / reason"
+        }
+      ]
+    },
+    {
+      "dataset": "us-market-federal-holidays",
+      "title": "US Federal Holidays & NYSE/NASDAQ Market Closures (2026-2027)",
+      "short_title": "US Federal Holidays & Market Closures",
+      "description": "Complete list of US federal holidays for 2026 and 2027 alongside NYSE/Nasdaq closure and early-close days, including the days when equities trade but federal offices are closed (Columbus Day, Veterans Day) and Good Friday, when markets close but the federal government is open. Compiled from the OPM federal holiday schedule and the NYSE holidays and trading hours calendar on 2026-12-22.",
+      "category_group": "Money & Markets",
+      "item_count": 27,
+      "updated_at": "2026-12-22T18:45:21+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/us-market-federal-holidays/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-market-federal-holidays.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-market-federal-holidays.csv",
+      "keywords": [
+        "US federal holidays 2027",
+        "federal holidays 2026",
+        "NYSE holidays 2027",
+        "NASDAQ closures",
+        "stock market holidays",
+        "NYSE early close",
+        "OPM holiday schedule"
+      ],
+      "columns": [
+        {
+          "key": "date",
+          "label": "Date"
+        },
+        {
+          "key": "holiday_or_event",
+          "label": "Holiday / event"
+        },
+        {
+          "key": "federal_offices",
+          "label": "Federal offices"
+        },
+        {
+          "key": "nyse_nasdaq",
+          "label": "NYSE / Nasdaq"
+        },
+        {
+          "key": "early_close",
+          "label": "Early close"
+        }
+      ]
+    },
+    {
+      "dataset": "major-tech-ai-conferences",
+      "title": "Global AI & Software Conferences Calendar (2027)",
+      "short_title": "Tech & AI Conferences 2027",
+      "description": "Confirmed 2027 dates, cities and venues for the world's major AI, developer, cloud, security and consumer-technology conferences — CES, MWC Barcelona, NVIDIA GTC, SXSW, Microsoft Build, Computex, IFA, AWS re:Invent, ICML, CVPR and more — plus the events whose 2027 dates have not yet been announced (Google I/O, Apple WWDC, GITEX Global). Verified against organizer sites on 2026-12-22; unannounced dates are labeled, not guessed.",
+      "category_group": "Events & Calendars",
+      "item_count": 32,
+      "updated_at": "2026-12-22T18:45:21+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/major-tech-ai-conferences/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/major-tech-ai-conferences.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/major-tech-ai-conferences.csv",
+      "keywords": [
+        "tech conferences 2027",
+        "AI conferences 2027",
+        "CES 2027 dates",
+        "NVIDIA GTC 2027",
+        "MWC 2027",
+        "Microsoft Build 2027",
+        "WWDC 2027",
+        "AWS re:Invent 2027",
+        "CVPR 2027",
+        "ICML 2027"
+      ],
+      "columns": [
+        {
+          "key": "event",
+          "label": "Event"
+        },
+        {
+          "key": "dates_2027",
+          "label": "2027 dates"
+        },
+        {
+          "key": "city",
+          "label": "City"
+        },
+        {
+          "key": "venue",
+          "label": "Venue"
+        },
+        {
+          "key": "status",
+          "label": "Status"
+        }
+      ]
+    },
+    {
+      "dataset": "us-costco-membership-deals",
+      "title": "US Costco Membership Tiers, Fees & Current Promotions (2026-2027)",
+      "short_title": "US Costco Membership & Deals",
+      "description": "Current US Costco membership prices (Gold Star $65, Business $65, Executive $130), Executive 2% reward rules, break-even spend, and every new-member promotion verified on 2026-12-22 — Costco.com $20/$40 Digital Shop Card (through March 14, 2027), Groupon $45 Shop Card (through January 3, 2027), Refer-a-Friend, Citi card offer and group verification offers — plus fee history and a Costco Korea reference.",
+      "category_group": "Retail & Shopping",
+      "item_count": 15,
+      "updated_at": "2026-12-22T18:45:21+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/us-costco-membership-deals/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-costco-membership-deals.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-costco-membership-deals.csv",
+      "keywords": [
+        "Costco membership fee",
+        "Costco $65",
+        "Costco Executive $130",
+        "Costco promotion 2026",
+        "Costco shop card deal",
+        "Costco 2% reward",
+        "Costco Groupon"
+      ],
+      "columns": [
+        {
+          "key": "item_type",
+          "label": "Type"
+        },
+        {
+          "key": "price_or_value",
+          "label": "Price / value"
+        },
+        {
+          "key": "eligibility",
+          "label": "Who qualifies"
+        },
+        {
+          "key": "valid_until",
+          "label": "Valid until"
+        }
+      ]
+    },
+    {
+      "dataset": "remote-work-timezone-holidays",
+      "title": "Major Tech Hub Timezones & Business Day Rules (2027)",
+      "short_title": "Timezone & Business Day Rules",
+      "description": "UTC offsets, 2027 daylight-saving transition dates, weekend days and typical business hours for 26 major remote-work and tech hubs — San Francisco, New York, Austin, Denver, Toronto, Vancouver, Mexico City, Sao Paulo, London, Dublin, Lisbon, Berlin, Paris, Amsterdam, Stockholm, Tel Aviv, Dubai, Bengaluru, Singapore, Jakarta, Hong Kong, Shanghai, Tokyo, Seoul, Sydney and Auckland. Offsets and transitions computed from the IANA time zone database; special rules (BC Pacific Time, UAE weekend, Israel Sun-Thu week) verified on 2026-12-22.",
+      "category_group": "Events & Calendars",
+      "item_count": 26,
+      "updated_at": "2026-12-22T18:46:08+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/remote-work-timezone-holidays/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/remote-work-timezone-holidays.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/remote-work-timezone-holidays.csv",
+      "keywords": [
+        "time zone converter 2027",
+        "DST 2027 dates",
+        "remote work time zones",
+        "UTC offset",
+        "US DST 2027",
+        "EU summer time 2027",
+        "Vancouver Pacific Time",
+        "business hours worldwide"
+      ],
+      "columns": [
+        {
+          "key": "city",
+          "label": "City"
+        },
+        {
+          "key": "iana_tz",
+          "label": "IANA time zone"
+        },
+        {
+          "key": "utc_offset_standard",
+          "label": "Standard offset"
+        },
+        {
+          "key": "utc_offset_dst",
+          "label": "DST offset"
+        },
+        {
+          "key": "dst_2027_start",
+          "label": "DST starts 2027"
+        },
+        {
+          "key": "dst_2027_end",
+          "label": "DST ends 2027"
+        },
+        {
+          "key": "weekend",
+          "label": "Weekend"
+        }
+      ]
+    }
+  ]
+}

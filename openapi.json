@@ -1,0 +1,388 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Global Data Hub API",
+    "version": "1.0.0",
+    "description": "Free, key-less JSON API for verified global datasets: AI API pricing, SaaS free-tier limits, US IRS tax and retirement limits, airline baggage fees, digital nomad visas, FDA/CPSC recalls, US federal holidays and market closures, 2027 tech conferences, Costco membership deals and timezone rules. Every item carries source_url and verified_at.",
+    "contact": {
+      "url": "https://big-storage.github.io/global-data-hub/"
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://big-storage.github.io/global-data-hub",
+      "description": "GitHub Pages production"
+    }
+  ],
+  "tags": [
+    {
+      "name": "datasets",
+      "description": "Dataset endpoints"
+    }
+  ],
+  "paths": {
+    "/api/v1/manifest.json": {
+      "get": {
+        "operationId": "getManifest",
+        "summary": "List all datasets",
+        "tags": [
+          "datasets"
+        ],
+        "responses": {
+          "200": {
+            "description": "Manifest",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Manifest"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/{slug}.json": {
+      "get": {
+        "operationId": "getDataset",
+        "summary": "Get one dataset with all items",
+        "tags": [
+          "datasets"
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "ai-api-pricing",
+                "saas-free-tier-limits",
+                "us-irs-tax-retirement-limits",
+                "global-airline-baggage-fees",
+                "digital-nomad-visas",
+                "fda-cpsc-recalls",
+                "us-market-federal-holidays",
+                "major-tech-ai-conferences",
+                "us-costco-membership-deals",
+                "remote-work-timezone-holidays"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Dataset payload",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Dataset"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown slug"
+          }
+        }
+      }
+    },
+    "/api/v1/history/{date}/{slug}.json": {
+      "get": {
+        "operationId": "getDatasetSnapshot",
+        "summary": "Get the dated snapshot of a dataset",
+        "tags": [
+          "datasets"
+        ],
+        "parameters": [
+          {
+            "name": "date",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "ai-api-pricing",
+                "saas-free-tier-limits",
+                "us-irs-tax-retirement-limits",
+                "global-airline-baggage-fees",
+                "digital-nomad-visas",
+                "fda-cpsc-recalls",
+                "us-market-federal-holidays",
+                "major-tech-ai-conferences",
+                "us-costco-membership-deals",
+                "remote-work-timezone-holidays"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Dated snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Dataset"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No snapshot"
+          }
+        }
+      }
+    },
+    "/data/{slug}.csv": {
+      "get": {
+        "operationId": "getDatasetCsv",
+        "summary": "Download a dataset as CSV (UTF-8)",
+        "tags": [
+          "datasets"
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "ai-api-pricing",
+                "saas-free-tier-limits",
+                "us-irs-tax-retirement-limits",
+                "global-airline-baggage-fees",
+                "digital-nomad-visas",
+                "fda-cpsc-recalls",
+                "us-market-federal-holidays",
+                "major-tech-ai-conferences",
+                "us-costco-membership-deals",
+                "remote-work-timezone-holidays"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "CSV file",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Item": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "source_url",
+          "verified_at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "region": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "key_value": {
+            "type": "string"
+          },
+          "period": {
+            "type": "string"
+          },
+          "details": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "verified_at": {
+            "type": "string",
+            "format": "date"
+          }
+        },
+        "additionalProperties": true
+      },
+      "Dataset": {
+        "type": "object",
+        "properties": {
+          "dataset": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "schema_version": {
+            "type": "string"
+          },
+          "source_policy": {
+            "type": "string"
+          },
+          "item_count": {
+            "type": "integer"
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "columns": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "faqs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "q": {
+                  "type": "string"
+                },
+                "a": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Item"
+            }
+          }
+        }
+      },
+      "Manifest": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "dataset_count": {
+            "type": "integer"
+          },
+          "item_count_total": {
+            "type": "integer"
+          },
+          "datasets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "dataset": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                },
+                "item_count": {
+                  "type": "integer"
+                },
+                "updated_at": {
+                  "type": "string"
+                },
+                "html_url": {
+                  "type": "string"
+                },
+                "json_url": {
+                  "type": "string"
+                },
+                "csv_url": {
+                  "type": "string"
+                },
+                "keywords": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "columns": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

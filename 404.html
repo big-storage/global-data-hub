@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — Global Data Hub</title>
+<meta name="description" content="Page not found">
+<link rel="canonical" href="https://big-storage.github.io/global-data-hub/404.html">
+<meta property="og:title" content="404 — Global Data Hub">
+<meta property="og:description" content="Page not found">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://big-storage.github.io/global-data-hub/404.html">
+<meta property="og:site_name" content="Global Data Hub">
+<meta name="robots" content="noindex, follow">
+<link rel="alternate" type="application/json" href="api/v1/manifest.json" title="API manifest">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<style>
+:root{--bg:#f5f7fa;--panel:#ffffff;--ink:#111827;--sub:#5b6675;--line:#e1e6ed;--accent:#1a56db;--accent-soft:#e8f0fe;--chip:#eef2f7;--ok:#0b7a4b;--warn:#9a6700;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;}
+@media (prefers-color-scheme: dark){:root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--sub:#9aa7b5;--line:#2a323d;--accent:#79b0ff;--accent-soft:#1b2a44;--chip:#222a35;--ok:#58d39b;--warn:#e3b341;}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;font-size:15.5px;-webkit-text-size-adjust:100%}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header.top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--ink);font-size:16.5px;letter-spacing:-.01em}
+.brand small{color:var(--sub);font-weight:500;margin-left:6px;font-size:12px}
+nav.top a{color:var(--sub);margin-left:14px;font-size:13px;white-space:nowrap}
+nav.top a:hover{color:var(--accent)}
+main{padding:28px 0 60px}
+h1{font-size:30px;line-height:1.22;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:20px;letter-spacing:-.01em;margin:36px 0 12px}
+h3{font-size:15.5px;margin:0 0 4px;letter-spacing:-.01em}
+.lede{color:var(--sub);margin:0 0 18px;max-width:860px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{display:inline-block;background:var(--chip);color:var(--sub);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chip.ok{color:var(--ok)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h2{margin:0;font-size:17px}
+.card h2 a{color:var(--ink)}
+.card p{margin:0;color:var(--sub);font-size:13.5px}
+.card .links{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;margin-top:auto;padding-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-width:120px;flex:1 1 120px}
+.stat b{display:block;font-size:22px;letter-spacing:-.02em}
+.stat span{color:var(--sub);font-size:12px}
+code,pre{font-family:var(--mono);font-size:12.5px}
+pre{background:#0d1117;color:#e6edf3;border-radius:10px;padding:14px 16px;overflow:auto;line-height:1.5;border:1px solid #222b36}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+pre code{background:none;padding:0}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.btn{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:7px 12px;font-size:13px;font-weight:600}
+.btn.alt{background:var(--panel);color:var(--accent);border:1px solid var(--line)}
+.btn:hover{text-decoration:none;opacity:.92}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
+.toolbar input[type=search]{flex:1 1 260px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
+.toolbar .count{color:var(--sub);font-size:12.5px;white-space:nowrap}
+.table-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{background:var(--chip);color:var(--sub);font-size:12px;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.title{min-width:240px;max-width:340px}
+td.title a{font-weight:700}
+td .sub{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+.detail{display:block;color:var(--sub);font-size:12px;margin-top:4px}
+.badge{display:inline-block;font-size:11.5px;background:var(--chip);color:var(--sub);padding:1px 7px;border-radius:999px;margin:0 4px 3px 0;white-space:nowrap}
+td.num{font-variant-numeric:tabular-nums}
+.empty{padding:22px;text-align:center;color:var(--sub)}
+details.faq{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{margin:8px 0 0;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--sub);font-size:12.5px;background:var(--panel)}
+ul.sources{padding-left:18px;margin:6px 0}
+ul.sources li{margin:3px 0;font-size:13px}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 8px}
+.hero{background:linear-gradient(135deg,var(--accent-soft),transparent 70%);border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;margin-bottom:8px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:780px){
+  h1{font-size:24px}
+  body{font-size:14.5px}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 2px}
+  td{border:0;padding:6px 14px;display:grid;grid-template-columns:112px 1fr;gap:8px}
+  td.title{min-width:0;max-width:none;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:4px;display:block}
+  td::before{content:attr(data-label);color:var(--sub);font-size:11.5px;font-weight:600;padding-top:2px}
+  td.title::before{content:none}
+  td.empty::before{content:none}
+  td:empty{display:none}
+}
+</style>
+
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">Global Data Hub <small>verified data · JSON API</small></a>
+  <nav class="top">
+    <a href="index.html#datasets">Datasets</a>
+    <a href="index.html#api">API &amp; AI</a>
+    <a href="api/v1/manifest.json">manifest.json</a>
+    <a href="llms.txt">llms.txt</a>
+    <a href="openapi.json">openapi.json</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<h1>404 — Page not found</h1>
+<p class="lede">The page you requested does not exist. Try the dataset index or the machine-readable entry points below.</p>
+<div class="btnrow">
+  <a class="btn" href="https://big-storage.github.io/global-data-hub/">Home</a>
+  <a class="btn alt" href="https://big-storage.github.io/global-data-hub/api/v1/manifest.json">manifest.json</a>
+  <a class="btn alt" href="https://big-storage.github.io/global-data-hub/llms.txt">llms.txt</a>
+</div>
+</div></main>
+<footer><div class="wrap">
+  <p><strong>Global Data Hub</strong> — facts verified against official sources; every item carries <code>source_url</code> and <code>verified_at</code>. No personal data. Re-check the linked source before acting on a price or rule.</p>
+  <p>AI &amp; developer index: <a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> · <a href="openapi.json">openapi.json</a> · <a href="api/v1/manifest.json">manifest.json</a> · <a href="sitemap.xml">sitemap.xml</a> · <a href="robots.txt">robots.txt</a></p>
+  <p>More free tools and calculators: <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a> (mortgage, 401(k), tax and unit calculators).</p>
+</div></footer>
+</body>
+</html>

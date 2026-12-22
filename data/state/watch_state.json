@@ -1,0 +1,61 @@
+{
+  "pages": {
+    "https://platform.openai.com/docs/pricing.md": {
+      "dataset": "ai-api-pricing",
+      "sha256": "6afeb283f6b6c552a91a5157be8b1c81dc9090d0f189e1f7ad8988fbf4917030",
+      "status": 200,
+      "bytes": 28807,
+      "checked_at": "2026-12-22T18:46:38+09:00"
+    },
+    "https://docs.anthropic.com/en/docs/about-claude/pricing.md": {
+      "dataset": "ai-api-pricing",
+      "sha256": "04f664dbf11c8bcafb8317f951666f3b4d736c542b754cb82b47c92933d7d5c2",
+      "status": 200,
+      "bytes": 40962,
+      "checked_at": "2026-12-22T18:46:38+09:00"
+    },
+    "https://vercel.com/pricing": {
+      "dataset": "saas-free-tier-limits",
+      "sha256": "9838fb63762a69cfffdb46176b565245c3792d870034051dc54241e660233135",
+      "status": 200,
+      "bytes": 1335853,
+      "checked_at": "2026-12-22T18:46:38+09:00"
+    },
+    "https://supabase.com/pricing": {
+      "dataset": "saas-free-tier-limits",
+      "sha256": "5dfda23a0494cd0046aa0ec3cceeaf9906a2286676d8ead1629b05518c6bdbb9",
+      "status": 200,
+      "bytes": 27732,
+      "checked_at": "2026-12-22T18:46:38+09:00"
+    },
+    "https://www.irs.gov/newsroom/inflation-adjusted-tax-items-by-tax-year": {
+      "dataset": "us-irs-tax-retirement-limits",
+      "sha256": "1844a9a1b4b56a6681a5055311947a2bc82128de9eabd5e65f017cf7633d9097",
+      "status": 200,
+      "bytes": 106903,
+      "checked_at": "2026-12-22T18:46:39+09:00"
+    },
+    "https://www.nyse.com/markets/hours-calendars": {
+      "dataset": "us-market-federal-holidays",
+      "sha256": "ef96db5e183821fd6072b02e215b63727c43daffb0601d0b106a108984e007a1",
+      "status": 200,
+      "bytes": 184246,
+      "checked_at": "2026-12-22T18:46:39+09:00"
+    },
+    "https://www.costco.com/join-costco.html": {
+      "dataset": "us-costco-membership-deals",
+      "sha256": "46c29ef1496c72b46d3202ca2ae9ebe9096c0e0d3e8327b7508dfac165b3e493",
+      "status": 200,
+      "bytes": 2510898,
+      "checked_at": "2026-12-22T18:46:39+09:00"
+    },
+    "https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae": {
+      "dataset": "digital-nomad-visas",
+      "sha256": "cbd7a4f1920c6335e3577de4816287542c60e737692ddce3c55025e05f45fe59",
+      "status": 200,
+      "bytes": 67268,
+      "checked_at": "2026-12-22T18:46:47+09:00"
+    }
+  },
+  "updated_at": "2026-12-22T18:46:47+09:00"
+}

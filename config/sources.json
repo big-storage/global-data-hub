@@ -1,0 +1,21 @@
+{
+  "description": "Lightweight sources checked by scripts/daily_update.py (no browser, stdlib urllib only).",
+  "feeds": {
+    "cpsc_recalls": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart={date_minus_30}",
+    "fda_food": "https://api.fda.gov/food/enforcement.json?sort=report_date:desc&limit=25",
+    "fda_drug": "https://api.fda.gov/drug/enforcement.json?sort=report_date:desc&limit=25",
+    "fda_device": "https://api.fda.gov/device/recall.json?sort=event_date_initiated:desc&limit=15"
+  },
+  "watch_pages": [
+    {"dataset": "ai-api-pricing", "url": "https://platform.openai.com/docs/pricing.md"},
+    {"dataset": "ai-api-pricing", "url": "https://docs.anthropic.com/en/docs/about-claude/pricing.md"},
+    {"dataset": "saas-free-tier-limits", "url": "https://vercel.com/pricing"},
+    {"dataset": "saas-free-tier-limits", "url": "https://supabase.com/pricing"},
+    {"dataset": "us-irs-tax-retirement-limits", "url": "https://www.irs.gov/newsroom/inflation-adjusted-tax-items-by-tax-year"},
+    {"dataset": "us-market-federal-holidays", "url": "https://www.nyse.com/markets/hours-calendars"},
+    {"dataset": "us-costco-membership-deals", "url": "https://www.costco.com/join-costco.html"},
+    {"dataset": "digital-nomad-visas", "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae"}
+  ],
+  "max_feed_items": 80,
+  "user_agent": "Mozilla/5.0 (compatible; GlobalDataHubBot/1.0; +https://big-storage.github.io/global-data-hub/)"
+}
