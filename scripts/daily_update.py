@@ -32,6 +32,7 @@ KST = dt.timezone(dt.timedelta(hours=9))
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CFG_PATH = ROOT / "config" / "sources.json"
 STATE_PATH = ROOT / "data" / "state" / "watch_state.json"
+SEEN_PATH = ROOT / "data" / "state" / "seen_recalls.json"
 RECALL_PATH = ROOT / "data" / "datasets" / "fda-cpsc-recalls.json"
 UA = "Mozilla/5.0 (compatible; GlobalDataHubBot/1.0; +https://big-storage.github.io/global-data-hub/)"
 
@@ -215,8 +216,18 @@ def update_recalls(cfg, today, max_items, errors, write=True):
     if ds is None:
         errors.append("recall dataset missing")
         return 0
-    existing_ids = {it["id"] for it in ds["items"]}
-    added = [it for it in fresh if it["id"] not in existing_ids]
+    dataset_ids = {it["id"] for it in ds["items"]}
+    fresh_ids = [it["id"] for it in fresh]
+    seen_doc = load_json(SEEN_PATH, None)
+    if seen_doc is None:
+        # First run: remember every recall id currently in the feeds so the list does not
+        # re-shuffle items that were intentionally trimmed by the 80-item cap.
+        if write:
+            save_json(SEEN_PATH, {"ids": sorted(dataset_ids | set(fresh_ids)), "updated_at": now_kst().isoformat()})
+        return 0
+    seen_ids = set(seen_doc.get("ids", [])) | dataset_ids
+    added = [it for it in fresh if it["id"] not in seen_ids]
+    new_seen = set(fresh_ids) - set(seen_doc.get("ids", []))
     # de-dupe within fresh
     seen = set()
     uniq = []
@@ -225,6 +236,8 @@ def update_recalls(cfg, today, max_items, errors, write=True):
             continue
         seen.add(it["id"])
         uniq.append(it)
+    if new_seen and write:
+        save_json(SEEN_PATH, {"ids": sorted(set(seen_doc.get("ids", [])) | new_seen | set(fresh_ids)), "updated_at": now_kst().isoformat()})
     if uniq:
         items = uniq + ds["items"]
         items.sort(key=lambda x: (x.get("recall_date") or ""), reverse=True)
