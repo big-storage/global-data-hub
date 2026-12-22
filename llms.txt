@@ -1,6 +1,6 @@
 # Global Data Hub
 
-> Verified, machine-readable data for global AI assistants and developers. 20 datasets, 482 verified items. Every item includes source_url and verified_at; no personal data, no dummy rows. Updated 2026-12-22.
+> Verified, machine-readable data for global AI assistants and developers. 20 datasets, 482 verified items. Every item includes source_url and verified_at; no personal data, no dummy rows. Updated 2026-12-23.
 
 ## Quick paths for AI agents and developers
 
