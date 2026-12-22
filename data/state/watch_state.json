@@ -5,176 +5,177 @@
       "sha256": "6afeb283f6b6c552a91a5157be8b1c81dc9090d0f189e1f7ad8988fbf4917030",
       "status": 200,
       "bytes": 28807,
-      "checked_at": "2026-12-22T22:17:38+09:00"
+      "checked_at": "2026-12-22T22:19:22+09:00"
     },
     "https://docs.anthropic.com/en/docs/about-claude/pricing.md": {
       "dataset": "ai-api-pricing",
       "sha256": "04f664dbf11c8bcafb8317f951666f3b4d736c542b754cb82b47c92933d7d5c2",
       "status": 200,
       "bytes": 40962,
-      "checked_at": "2026-12-22T22:17:39+09:00"
+      "checked_at": "2026-12-22T22:19:22+09:00"
     },
     "https://vercel.com/pricing": {
       "dataset": "saas-free-tier-limits",
-      "sha256": "49b06878ce00d95817b744bf6ad67a6d876e537ae2f5bb019c17092dd202fff9",
+      "sha256": "c0761e613bce95b2fd33ac33599b186307a4972cb7f3a004ad0ec8e7390d5f24",
       "status": 200,
-      "bytes": 1336076,
-      "checked_at": "2026-12-22T22:17:39+09:00"
+      "bytes": 1335853,
+      "checked_at": "2026-12-22T22:19:22+09:00"
     },
     "https://supabase.com/pricing": {
       "dataset": "saas-free-tier-limits",
       "sha256": "5dfda23a0494cd0046aa0ec3cceeaf9906a2286676d8ead1629b05518c6bdbb9",
       "status": 200,
       "bytes": 27732,
-      "checked_at": "2026-12-22T22:17:39+09:00"
+      "checked_at": "2026-12-22T22:19:22+09:00"
     },
     "https://www.irs.gov/newsroom/inflation-adjusted-tax-items-by-tax-year": {
       "dataset": "us-irs-tax-retirement-limits",
-      "sha256": "83cfab110d7f747ff41e8b2a02946120f22b2858fef9b02b66619da039bb8aac",
+      "sha256": "12e28ecd66ab70a25ffb0e5ee7fe8485f389704cea4ced969366ec9479e26303",
       "status": 200,
       "bytes": 106903,
-      "checked_at": "2026-12-22T22:17:39+09:00"
+      "checked_at": "2026-12-22T22:19:22+09:00"
     },
     "https://www.nyse.com/markets/hours-calendars": {
       "dataset": "us-market-federal-holidays",
       "sha256": "ef96db5e183821fd6072b02e215b63727c43daffb0601d0b106a108984e007a1",
-      "status": 200,
+      "status": null,
       "bytes": 184246,
-      "checked_at": "2026-12-22T22:17:39+09:00"
+      "checked_at": "2026-12-22T22:19:23+09:00",
+      "error": "HTTP Error 403: Forbidden"
     },
     "https://www.costco.com/join-costco.html": {
       "dataset": "us-costco-membership-deals",
-      "sha256": "af8a8f78b573140f6d8b6ee5ed9631ab6be1afd3e0056c71f4b000e054a5b320",
+      "sha256": "42aa6d9fe48842e4ea73563d02bbcd19d6a28418482291d46af353689b2f6423",
       "status": 200,
-      "bytes": 2510696,
-      "checked_at": "2026-12-22T22:17:39+09:00"
+      "bytes": 2510610,
+      "checked_at": "2026-12-22T22:19:23+09:00"
     },
     "https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae": {
       "dataset": "digital-nomad-visas",
-      "sha256": "ad060b5bf8d814842517be257af71e39b22b5526d46a9e3170fc742c2dfc5d8e",
+      "sha256": "efd5bf66cab6b429f1f83c5089768a03e9150beabdae77cf31746a4a9cdbfd69",
       "status": 200,
       "bytes": 67268,
-      "checked_at": "2026-12-22T22:17:44+09:00"
+      "checked_at": "2026-12-22T22:19:26+09:00"
     },
     "https://www.runpod.io/pricing": {
       "dataset": "cloud-gpu-pricing",
       "sha256": "761ac756a430dc90454a9ab8d223e3a712c27731a5880ae43201b3917f286eeb",
       "status": 200,
       "bytes": 335596,
-      "checked_at": "2026-12-22T22:17:44+09:00"
+      "checked_at": "2026-12-22T22:19:26+09:00"
     },
     "https://lambda.com/pricing": {
       "dataset": "cloud-gpu-pricing",
       "sha256": "f3fefbf6997f1d0e13b0288f53e42dce597e5906499705db31cbd080767a8ec5",
       "status": 200,
       "bytes": 88845,
-      "checked_at": "2026-12-22T22:17:45+09:00"
+      "checked_at": "2026-12-22T22:19:26+09:00"
     },
     "https://ai.google.dev/gemini-api/docs/models": {
       "dataset": "llm-context-specs",
       "sha256": "3e775dc00a6f88917416b356a71a3decb0cd1a6daec4ff7a0ea553ebaf33015d",
       "status": 200,
       "bytes": 30643,
-      "checked_at": "2026-12-22T22:17:45+09:00"
+      "checked_at": "2026-12-22T22:19:27+09:00"
     },
     "https://platform.claude.com/docs/en/about-claude/models/overview": {
       "dataset": "llm-context-specs",
       "sha256": "1eb4d520c2aee253ca3a435bf01e12d55302697659980238385c2e110e6e439b",
       "status": 200,
       "bytes": 20494,
-      "checked_at": "2026-12-22T22:17:46+09:00"
+      "checked_at": "2026-12-22T22:19:27+09:00"
     },
     "https://platform.openai.com/docs/models": {
       "dataset": "llm-context-specs",
       "sha256": "eade1bad1c32b16914ca4000b1d3e1de0d2aed0c16799b2ee23f5645b5482bb0",
       "status": 200,
       "bytes": 434494,
-      "checked_at": "2026-12-22T22:17:46+09:00"
+      "checked_at": "2026-12-22T22:19:27+09:00"
     },
     "https://www.cloudflare.com/products/registrar/": {
       "dataset": "domain-pricing",
       "sha256": "ee720932e2d22ffc29ac0a5b9ae9b0eef981ad76e9df1b234441f294e4619ee9",
       "status": 200,
       "bytes": 6086,
-      "checked_at": "2026-12-22T22:17:46+09:00"
+      "checked_at": "2026-12-22T22:19:27+09:00"
     },
     "https://www.paddle.com/pricing": {
       "dataset": "payment-gateway-fees",
       "sha256": "36d3af547919e392bdd13cb15acf74a771b32ea5e1d4bc4e86236f98ebba1f0d",
       "status": 200,
       "bytes": 145529,
-      "checked_at": "2026-12-22T22:17:46+09:00"
+      "checked_at": "2026-12-22T22:19:27+09:00"
     },
     "https://neon.com/pricing": {
       "dataset": "database-free-tiers",
       "sha256": "036087818add949cb4a423b86f469ab63b75078ba0fa0c22711d0b13b955e957",
       "status": 200,
       "bytes": 30670,
-      "checked_at": "2026-12-22T22:17:46+09:00"
+      "checked_at": "2026-12-22T22:19:27+09:00"
     },
     "https://www.pinecone.io/pricing/": {
       "dataset": "database-free-tiers",
       "sha256": "f7102de6a0163880f25f4be58f06f6b739ae42d0b1795d17bc7677f94772c009",
       "status": 200,
       "bytes": 29760,
-      "checked_at": "2026-12-22T22:17:47+09:00"
+      "checked_at": "2026-12-22T22:19:27+09:00"
     },
     "https://taxfoundation.org/data/all/state/sales-tax-rates/": {
       "dataset": "us-state-taxes",
       "sha256": "78734690277b9ca0b98c49ce835532ff7e97e2ddc3dce7032f8c4dc0e7d5b7ea",
       "status": 200,
       "bytes": 233059,
-      "checked_at": "2026-12-22T22:17:47+09:00"
+      "checked_at": "2026-12-22T22:19:28+09:00"
     },
     "https://www.target.com/returns": {
       "dataset": "us-retail-return-policies",
-      "sha256": "d2275693b5cfb4cfb9a15ab3816fe18ec926c80eaf707c7f67b421d70f7ee017",
+      "sha256": "d4787c92b9c5db9eaeb6ae55458abde9e5d2f42d4f311ef12e1d9def33b65b79",
       "status": 200,
       "bytes": 117933,
-      "checked_at": "2026-12-22T22:17:47+09:00"
+      "checked_at": "2026-12-22T22:19:28+09:00"
     },
     "https://www.citi.com/credit-cards/credit-card-rewards/citi-strata-elite-benefits": {
       "dataset": "credit-card-lounge-access",
       "sha256": "82c9c772d3952ba64417a8d58f64938da0842a92a252516e9becf250a532f2ea",
       "status": 200,
       "bytes": 24675,
-      "checked_at": "2026-12-22T22:17:47+09:00"
+      "checked_at": "2026-12-22T22:19:28+09:00"
     },
     "https://choosealicense.com/appendix/": {
       "dataset": "oss-licenses-summary",
       "sha256": "efc0f5ee05547aa192f3deb53822a95805a60e1dec0211f83a9913afca01229e",
       "status": 200,
       "bytes": 322673,
-      "checked_at": "2026-12-22T22:17:47+09:00"
+      "checked_at": "2026-12-22T22:19:28+09:00"
     },
     "https://www.nabshow.com/": {
       "dataset": "global-trade-shows-2027",
       "sha256": "0a8aba1d66c1757c2ad3119a276672e0cc8efa3f16fddd689d272eade3a85bdc",
       "status": 200,
       "bytes": 220365,
-      "checked_at": "2026-12-22T22:17:47+09:00"
+      "checked_at": "2026-12-22T22:19:28+09:00"
     },
     "https://www.mwcshanghai.com/": {
       "dataset": "global-trade-shows-2027",
       "sha256": "ef7505caaffcd02cc10fb88b458367cdfd60e155347348811e8c03032bec2965",
       "status": 200,
       "bytes": 172184,
-      "checked_at": "2026-12-22T22:17:47+09:00"
+      "checked_at": "2026-12-22T22:19:28+09:00"
     },
     "https://www.hannovermesse.de/en/": {
       "dataset": "global-trade-shows-2027",
       "sha256": "94860af8f90ecbb89b623d1ebe04fdc13a2a31d99ee91fc9881eab2045cc06b0",
       "status": 200,
       "bytes": 592253,
-      "checked_at": "2026-12-22T22:17:49+09:00"
+      "checked_at": "2026-12-22T22:19:29+09:00"
     },
     "https://www.americanexpress.com/us/credit-cards/card/platinum/": {
       "dataset": "credit-card-lounge-access",
-      "sha256": "5019466db4f56bc074a75bc1424aafa7054c5b0c8e29fc82ab1612c96f7eaf73",
+      "sha256": "9fda87283300d805a6a21777dbff4623140b8f82f7533e44a9792fcdf225860c",
       "status": 200,
-      "bytes": 4361589,
-      "checked_at": "2026-12-22T22:17:47+09:00"
+      "bytes": 4360493,
+      "checked_at": "2026-12-22T22:19:28+09:00"
     }
   },
-  "updated_at": "2026-12-22T22:17:49+09:00"
+  "updated_at": "2026-12-22T22:19:29+09:00"
 }
