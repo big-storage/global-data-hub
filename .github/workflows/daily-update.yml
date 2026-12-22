@@ -1,0 +1,43 @@
+name: Daily data update
+
+on:
+  schedule:
+    # 20:45 UTC = 05:45 KST (Asia/Seoul)
+    - cron: "45 20 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Configure git author
+        run: |
+          git config user.name "global-data-hub-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Fetch official feeds, rebuild site, commit only if changed
+        run: python3 scripts/daily_update.py
+
+      - name: Summary
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          m = json.load(open("api/v1/manifest.json"))
+          print(f"Global Data Hub: {m['dataset_count']} datasets / {m['item_count_total']} items")
+          PY
