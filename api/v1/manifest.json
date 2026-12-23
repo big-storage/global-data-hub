@@ -2,10 +2,10 @@
   "name": "Global Data Hub",
   "description": "Verified, machine-readable data for global AI assistants and developers",
   "homepage": "https://big-storage.github.io/global-data-hub/",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "schema_version": "1.0",
-  "dataset_count": 20,
-  "item_count_total": 482,
+  "dataset_count": 30,
+  "item_count_total": 923,
   "llms_txt": "https://big-storage.github.io/global-data-hub/llms.txt",
   "llms_full_txt": "https://big-storage.github.io/global-data-hub/llms-full.txt",
   "openapi": "https://big-storage.github.io/global-data-hub/openapi.json",
@@ -1009,6 +1009,510 @@
         {
           "key": "what_to_watch",
           "label": "What to watch"
+        }
+      ]
+    },
+    {
+      "dataset": "cloud-storage-pricing",
+      "title": "Cloud Object Storage Pricing Compared — AWS S3, Cloudflare R2, Backblaze B2, Google Cloud Storage & Azure Blob (2026)",
+      "short_title": "Cloud Storage Pricing",
+      "description": "Per-GB storage rates by storage class, request fees, retrieval fees, minimum durations and internet egress prices for AWS S3, Cloudflare R2, Backblaze B2, Google Cloud Storage and Azure Blob Storage in USD. Checked on 2026-12-23 against each provider's official pricing page or price list API (AmazonS3 us-east-1 price list published 2026-12-14; Azure Retail Prices API East US). Prices are list prices before taxes, discounts and committed-use agreements.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 23,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/cloud-storage-pricing/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/cloud-storage-pricing.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/cloud-storage-pricing.csv",
+      "keywords": [
+        "S3 pricing",
+        "Cloudflare R2 pricing",
+        "Backblaze B2 pricing",
+        "Google Cloud Storage pricing",
+        "Azure Blob storage pricing",
+        "cloud egress fees",
+        "object storage cost per GB",
+        "S3 Glacier pricing",
+        "R2 vs S3"
+      ],
+      "columns": [
+        {
+          "key": "provider",
+          "label": "Provider"
+        },
+        {
+          "key": "storage_class",
+          "label": "Storage class"
+        },
+        {
+          "key": "storage_per_gb_month",
+          "label": "Storage (USD / GB-month)"
+        },
+        {
+          "key": "requests",
+          "label": "Request fees"
+        },
+        {
+          "key": "retrieval",
+          "label": "Retrieval fee"
+        },
+        {
+          "key": "egress",
+          "label": "Internet egress"
+        },
+        {
+          "key": "min_duration",
+          "label": "Minimum duration / object size"
+        },
+        {
+          "key": "free_tier",
+          "label": "Free tier"
+        }
+      ]
+    },
+    {
+      "dataset": "developer-api-rate-limits",
+      "title": "Developer API Rate Limits & Quotas Compared — GitHub, OpenAI, Anthropic, Gemini, Stripe, Cloudflare, Slack, Discord, Shopify & YouTube (2026)",
+      "short_title": "API Rate Limits",
+      "description": "Request, token and quota limits for the APIs developers hit daily: GitHub REST/GraphQL/Search, OpenAI, Anthropic Claude, Google Gemini, Stripe, Cloudflare, Slack, Discord, Shopify and YouTube Data API. Each row states the scope, the numeric limit, the time window and the HTTP headers or error code to watch — read from each provider's official rate-limit documentation on 2026-12-23.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 27,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/developer-api-rate-limits/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/developer-api-rate-limits.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/developer-api-rate-limits.csv",
+      "keywords": [
+        "GitHub API rate limit",
+        "OpenAI rate limit RPM TPM",
+        "Anthropic API rate limits",
+        "Gemini API rate limits",
+        "Stripe rate limits",
+        "Cloudflare API rate limit",
+        "Slack API rate limit tiers",
+        "Discord rate limit",
+        "API throttling",
+        "429 retry-after"
+      ],
+      "columns": [
+        {
+          "key": "provider",
+          "label": "Provider"
+        },
+        {
+          "key": "limit_scope",
+          "label": "Scope"
+        },
+        {
+          "key": "limit_value",
+          "label": "Limit"
+        },
+        {
+          "key": "window",
+          "label": "Window"
+        },
+        {
+          "key": "headers",
+          "label": "Response headers / signal"
+        },
+        {
+          "key": "notes",
+          "label": "Notes"
+        }
+      ]
+    },
+    {
+      "dataset": "http-status-codes",
+      "title": "HTTP Status Codes Reference — Meaning, Retryability & Retry-After (RFC 9110, IANA Registry 2026)",
+      "short_title": "HTTP Status Codes",
+      "description": "Every registered HTTP status code in the IANA HTTP Status Code Registry (last updated 2026-12-08) with its class, the RFC that defines it, whether a client should retry, and when a Retry-After header applies. Built from the IANA registry and RFC 9110 (HTTP Semantics) plus RFC 6585 (429/431/511), RFC 4918 (WebDAV) and RFC 8470 (425).",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 64,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/http-status-codes/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/http-status-codes.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/http-status-codes.csv",
+      "keywords": [
+        "HTTP status codes",
+        "HTTP 429 retry after",
+        "HTTP 503 retry",
+        "HTTP 502 vs 504",
+        "HTTP 401 vs 403",
+        "RFC 9110 status codes",
+        "HTTP 308",
+        "REST API error codes",
+        "retryable status codes"
+      ],
+      "columns": [
+        {
+          "key": "code",
+          "label": "Status code"
+        },
+        {
+          "key": "status_name",
+          "label": "Name"
+        },
+        {
+          "key": "class",
+          "label": "Class"
+        },
+        {
+          "key": "rfc_reference",
+          "label": "Specification reference"
+        },
+        {
+          "key": "retry",
+          "label": "Client retry guidance"
+        },
+        {
+          "key": "retry_after",
+          "label": "Retry-After header"
+        }
+      ]
+    },
+    {
+      "dataset": "cloud-regions-az",
+      "title": "Cloud Regions & Availability Zones Directory — AWS (34), Google Cloud (43) & Microsoft Azure (60) Regions (2026)",
+      "short_title": "Cloud Regions & Availability Zones",
+      "description": "Full directory of public cloud regions and availability zones: 34 AWS commercial Regions (with AZ counts, geography and opt-in status) from the AWS Regions documentation, 43 Google Cloud regions (130 zones, with city locations) from the Compute Engine regions and zones page, and 60 Microsoft Azure regions (with availability zone counts, paired regions and physical locations) from the Azure regions list. Read 2026-12-23.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 137,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/cloud-regions-az/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/cloud-regions-az.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/cloud-regions-az.csv",
+      "keywords": [
+        "AWS regions list",
+        "Google Cloud regions list",
+        "Azure regions list",
+        "availability zones by region",
+        "AWS region codes",
+        "GCP regions zones",
+        "Azure region codes",
+        "data residency cloud region",
+        "cloud region directory 2026"
+      ],
+      "columns": [
+        {
+          "key": "provider",
+          "label": "Provider"
+        },
+        {
+          "key": "region_code",
+          "label": "Region code"
+        },
+        {
+          "key": "region_name",
+          "label": "Region name / location"
+        },
+        {
+          "key": "geography",
+          "label": "Geography"
+        },
+        {
+          "key": "zones",
+          "label": "Availability zones / zones"
+        },
+        {
+          "key": "notes",
+          "label": "Details"
+        }
+      ]
+    },
+    {
+      "dataset": "app-store-commission-fees",
+      "title": "App Store Commission & Fee Comparison — Apple App Store vs Google Play (2026)",
+      "short_title": "App Store Commission Fees",
+      "description": "Commission and service-fee rates, billing fees, program discounts and regional rules for Apple's App Store (standard 30%/15%, Small Business Program, subscriptions, EU unified terms effective 2026-10-01 with 26%/20%/15% and the 5% Core Technology Commission) and Google Play (new fee structure from 2026-06-30 with 10% first $1M, 10% subscriptions, 20%/25% other transactions and a 5% billing fee, plus legacy 15%/30% markets). Read from Apple's and Google's official developer pages on 2026-12-23.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 17,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/app-store-commission-fees/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/app-store-commission-fees.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/app-store-commission-fees.csv",
+      "keywords": [
+        "App Store commission",
+        "Apple Small Business Program 15%",
+        "Google Play service fee 2026",
+        "Apple EU commission 26%",
+        "Google Play billing fee 5%",
+        "Core Technology Commission",
+        "app store fees comparison",
+        "Google Play 10% first $1M",
+        "in-app purchase fees"
+      ],
+      "columns": [
+        {
+          "key": "store",
+          "label": "Store"
+        },
+        {
+          "key": "program",
+          "label": "Program / fee type"
+        },
+        {
+          "key": "rate",
+          "label": "Commission / service fee"
+        },
+        {
+          "key": "billing_fee",
+          "label": "Extra billing fee"
+        },
+        {
+          "key": "applies_to",
+          "label": "Applies to"
+        },
+        {
+          "key": "effective",
+          "label": "Effective / rollout"
+        }
+      ]
+    },
+    {
+      "dataset": "global-vat-rates",
+      "title": "EU & UK VAT Rates 2026 — Standard, Reduced, Super-Reduced & Parking Rates for 27 EU Countries + UK",
+      "short_title": "EU & UK VAT Rates",
+      "description": "Standard, reduced, super-reduced and parking VAT rates for all 27 EU member states (Your Europe table, last checked 13/07/2026) and the United Kingdom (GOV.UK VAT rates), with the EU VAT Directive rules (standard rate minimum 15%, up to two reduced rates as low as 5%, one super-reduced rate and one zero rate for limited categories, parking rate of at least 12%). Read 2026-12-23.",
+      "category_group": "Tax, Money & Consumer",
+      "item_count": 28,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/global-vat-rates/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/global-vat-rates.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/global-vat-rates.csv",
+      "keywords": [
+        "VAT rates EU 2026",
+        "VAT rate by country",
+        "standard VAT rate Germany",
+        "Hungary VAT 27",
+        "Luxembourg VAT 17",
+        "UK VAT 20%",
+        "EU reduced VAT rates",
+        "digital services VAT europe",
+        "parking rate VAT"
+      ],
+      "columns": [
+        {
+          "key": "country_code",
+          "label": "Code"
+        },
+        {
+          "key": "country",
+          "label": "Country"
+        },
+        {
+          "key": "standard_rate",
+          "label": "Standard rate (%)"
+        },
+        {
+          "key": "reduced_rate",
+          "label": "Reduced rate(s) (%)"
+        },
+        {
+          "key": "super_reduced_rate",
+          "label": "Super-reduced rate (%)"
+        },
+        {
+          "key": "parking_rate",
+          "label": "Parking rate (%)"
+        },
+        {
+          "key": "notes",
+          "label": "Notes"
+        }
+      ]
+    },
+    {
+      "dataset": "us-state-minimum-wages",
+      "title": "US State Minimum Wages 2026–2027 — All 50 States, DC & Territories (DOL Table)",
+      "short_title": "US State Minimum Wages",
+      "description": "Basic hourly minimum wage for all 50 US states, the District of Columbia and four territories, taken from the U.S. Department of Labor Wage and Hour Division's state minimum wage table (updated 2026-11-05, read 2026-12-23), with coverage thresholds, premium-pay rules, annual adjustment schedules and the one 2027 increase DOL lists (Michigan to $15.00 on 2027-01-01). The federal FLSA floor is $7.25/hour.",
+      "category_group": "Tax, Money & Consumer",
+      "item_count": 56,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/us-state-minimum-wages/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-state-minimum-wages.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-state-minimum-wages.csv",
+      "keywords": [
+        "minimum wage by state",
+        "2027 minimum wage",
+        "state minimum wage 2026",
+        "US minimum wage $7.25",
+        "tipped minimum wage",
+        "DOL minimum wage table",
+        "Washington minimum wage",
+        "New York minimum wage",
+        "California minimum wage"
+      ],
+      "columns": [
+        {
+          "key": "state_code",
+          "label": "State / territory"
+        },
+        {
+          "key": "basic_rate",
+          "label": "Basic minimum rate (per hour)"
+        },
+        {
+          "key": "federal_floor",
+          "label": "Federal floor applies"
+        },
+        {
+          "key": "coverage",
+          "label": "Coverage"
+        },
+        {
+          "key": "overtime_rule",
+          "label": "Premium pay after"
+        },
+        {
+          "key": "annual_adjustment",
+          "label": "Annual adjustment"
+        },
+        {
+          "key": "scheduled_change",
+          "label": "Scheduled change noted by DOL"
+        }
+      ]
+    },
+    {
+      "dataset": "corporate-income-tax-rates",
+      "title": "Statutory Corporate Income Tax Rates by Country 2026 — Combined, Central & Sub-Central Rates (OECD)",
+      "short_title": "Corporate Income Tax Rates",
+      "description": "Combined statutory corporate income tax rates (central plus sub-central government) and the central and sub-central components for 56 major economies in 2026, with the targeted small-business rate where the OECD reports one. Data is the OECD Corporate Tax Statistics Corporate Income Tax Rates database (DSD_TAX_CIT@DF_CIT, version 2.0), 2026 annual observations, retrieved from the OECD SDMX API on 2026-12-23. The combined rate is the headline statutory rate; effective rates after deductions and credits can be lower.",
+      "category_group": "Tax, Money & Consumer",
+      "item_count": 56,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/corporate-income-tax-rates/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/corporate-income-tax-rates.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/corporate-income-tax-rates.csv",
+      "keywords": [
+        "corporate tax rate by country",
+        "corporate income tax 2026",
+        "OECD corporate tax",
+        "statutory corporate income tax rate",
+        "combined corporate tax rate",
+        "small business corporate tax rate",
+        "corporate tax Germany 30%",
+        "corporate tax France 36.13%",
+        "corporate tax Ireland 12.5%"
+      ],
+      "columns": [
+        {
+          "key": "iso3",
+          "label": "ISO3"
+        },
+        {
+          "key": "combined_rate",
+          "label": "Combined statutory rate (%)"
+        },
+        {
+          "key": "central_rate",
+          "label": "Central government rate (%)"
+        },
+        {
+          "key": "subcentral_rate",
+          "label": "Sub-central rate (%)"
+        },
+        {
+          "key": "small_business_rate",
+          "label": "Small-business targeted rate (%)"
+        }
+      ]
+    },
+    {
+      "dataset": "shipping-carrier-limits",
+      "title": "Parcel Size, Weight & Surcharge Limits Compared — USPS, UPS, FedEx & DHL Express (2026–2027)",
+      "short_title": "Shipping Carrier Limits",
+      "description": "Maximum weight, length, length-plus-girth, dimensional-weight divisors and surcharge trigger thresholds for USPS (Ground Advantage, Priority Mail, Priority Mail Express, First-Class Mail), UPS (Additional Handling, Large Package, Over Maximum Limits), FedEx (Ground, Express, Oversize, Additional Handling) and DHL Express (Worldwide, time-definite, Service Point). Compiled from the USPS Domestic Mail Manual, the 2026 UPS and FedEx rate/service guides and DHL Express's 2026 weights and dimensions guide on 2026-12-23.",
+      "category_group": "Retail & Shopping",
+      "item_count": 17,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/shipping-carrier-limits/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/shipping-carrier-limits.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/shipping-carrier-limits.csv",
+      "keywords": [
+        "USPS size limits",
+        "UPS maximum weight",
+        "FedEx oversize charge",
+        "DHL Express max weight",
+        "length plus girth",
+        "dimensional weight divisor 139",
+        "additional handling surcharge 2026",
+        "large package surcharge",
+        "shipping carrier size limits"
+      ],
+      "columns": [
+        {
+          "key": "carrier",
+          "label": "Carrier"
+        },
+        {
+          "key": "service",
+          "label": "Service"
+        },
+        {
+          "key": "max_weight",
+          "label": "Maximum weight"
+        },
+        {
+          "key": "max_length",
+          "label": "Maximum length"
+        },
+        {
+          "key": "max_length_girth",
+          "label": "Max length + girth"
+        },
+        {
+          "key": "dim_divisor",
+          "label": "DIM weight divisor"
+        },
+        {
+          "key": "surcharges",
+          "label": "Surcharge triggers"
+        }
+      ]
+    },
+    {
+      "dataset": "email-sender-requirements",
+      "title": "Email Authentication & Bulk Sender Requirements — SPF, DKIM, DMARC, Gmail 5,000/Day Rules & One-Click Unsubscribe (2026)",
+      "short_title": "Email Sender Requirements",
+      "description": "What a domain has to publish to reach Gmail and other major inboxes: Gmail's sender guidelines (in force since February 1, 2024 for all senders, with stricter rules above 5,000 messages per day — SPF + DKIM + DMARC, From: alignment, one-click unsubscribe, spam rate under 0.30%, PTR records, TLS, RFC 5322), plus the underlying standards: SPF (RFC 7208), DKIM (RFC 6376), DMARC (RFC 7489), List-Unsubscribe (RFC 2369) and one-click unsubscribe (RFC 8058), and Yahoo's Sender Hub. Read from Google Support, the RFC Editor and senders.yahooinc.com on 2026-12-23.",
+      "category_group": "AI & Developer Infrastructure",
+      "item_count": 16,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "html_url": "https://big-storage.github.io/global-data-hub/datasets/email-sender-requirements/",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/email-sender-requirements.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/email-sender-requirements.csv",
+      "keywords": [
+        "Gmail sender requirements",
+        "Gmail 5000 messages per day",
+        "SPF DKIM DMARC",
+        "one-click unsubscribe",
+        "List-Unsubscribe-Post",
+        "email deliverability 2026",
+        "DMARC policy none quarantine reject",
+        "Gmail spam rate 0.3%",
+        "bulk email sender guidelines",
+        "RFC 7489"
+      ],
+      "columns": [
+        {
+          "key": "scope",
+          "label": "Scope"
+        },
+        {
+          "key": "requirement",
+          "label": "Requirement"
+        },
+        {
+          "key": "value",
+          "label": "Value / setting"
+        },
+        {
+          "key": "mechanism",
+          "label": "Header / record / mechanism"
+        },
+        {
+          "key": "notes",
+          "label": "Notes"
         }
       ]
     }

@@ -1,0 +1,407 @@
+{
+  "dataset": "app-store-commission-fees",
+  "title": "App Store Commission & Fee Comparison — Apple App Store vs Google Play (2026)",
+  "short_title": "App Store Commission Fees",
+  "description": "Commission and service-fee rates, billing fees, program discounts and regional rules for Apple's App Store (standard 30%/15%, Small Business Program, subscriptions, EU unified terms effective 2026-10-01 with 26%/20%/15% and the 5% Core Technology Commission) and Google Play (new fee structure from 2026-06-30 with 10% first $1M, 10% subscriptions, 20%/25% other transactions and a 5% billing fee, plus legacy 15%/30% markets). Read from Apple's and Google's official developer pages on 2026-12-23.",
+  "category_group": "AI & Developer Infrastructure",
+  "updated_at": "2026-12-23T23:59:00+09:00",
+  "schema_version": "1.0",
+  "source_policy": "Every item is facts only, checked against official or primary public sources on the date in verified_at and linked from source_url. No invented numbers, no sample/dummy rows and no personal data. Prices, rules and limits change: re-check the source link before relying on a value.",
+  "item_count": 17,
+  "keywords": [
+    "App Store commission",
+    "Apple Small Business Program 15%",
+    "Google Play service fee 2026",
+    "Apple EU commission 26%",
+    "Google Play billing fee 5%",
+    "Core Technology Commission",
+    "app store fees comparison",
+    "Google Play 10% first $1M",
+    "in-app purchase fees"
+  ],
+  "columns": [
+    {
+      "key": "store",
+      "label": "Store"
+    },
+    {
+      "key": "program",
+      "label": "Program / fee type"
+    },
+    {
+      "key": "rate",
+      "label": "Commission / service fee"
+    },
+    {
+      "key": "billing_fee",
+      "label": "Extra billing fee"
+    },
+    {
+      "key": "applies_to",
+      "label": "Applies to"
+    },
+    {
+      "key": "effective",
+      "label": "Effective / rollout"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Apple Developer Program — Membership Details & Pricing",
+      "url": "https://developer.apple.com/programs/whats-included/"
+    },
+    {
+      "name": "Apple — App Store Small Business Program",
+      "url": "https://developer.apple.com/app-store/small-business-program/"
+    },
+    {
+      "name": "Apple — Payment options on the App Store in the EU",
+      "url": "https://developer.apple.com/support/payment-options-on-the-app-store-in-the-eu/"
+    },
+    {
+      "name": "Apple Newsroom — Changes for apps in the European Union (2026-08-18)",
+      "url": "https://www.apple.com/newsroom/2026/08/apple-announces-changes-for-apps-in-the-european-union/"
+    },
+    {
+      "name": "Google Play Console Help — Service fees",
+      "url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en"
+    },
+    {
+      "name": "Google Play Console Help — Understanding Google Play's lower service fees",
+      "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What commission does Apple charge on the App Store in 2026?",
+      "a": "Outside the EU the standard commission is 30% on digital goods and services sold through the App Store, with 15% for developers in the App Store Small Business Program (up to $1M in prior-year proceeds), Video Partner, Mini Apps Partner or News Partner programs, and 15% for qualifying subscriptions. Members of the Small Business Program get 15% from the first billing cycle. The Apple Developer Program costs $99 per year."
+    },
+    {
+      "q": "What changed for Apple in the EU on October 1, 2026?",
+      "a": "Apple moved EU developers to a single set of business terms: App Store In-App Purchase commission 26% (15% for the Small Business, Mini Apps and Video Partner programs and subscriptions after year one); alternative payment inside the app 20% (10% reduced); out-of-app offers with an actionable link 15% (10% reduced); and a 5% Core Technology Commission on digital transactions in apps distributed outside the App Store, replacing the Core Technology Fee."
+    },
+    {
+      "q": "How does Google Play's new service fee structure work?",
+      "a": "Since June 30, 2026 in the US, UK and EEA (Australia and Japan from September 30, 2026), Google Play charges: 10% service fee on the first $1M of annual earnings for all transaction types; 10% for all auto-renewing subscriptions; 20% for other transactions from new-install users; 25% for other transactions from existing-install users (20% via external web link); and 15%/20% for Games Level Up or Apps Experience program members. A separate 5% billing fee applies when Google Play Billing processes the payment."
+    },
+    {
+      "q": "What is the 'billing fee' on Google Play?",
+      "a": "Since the new structure launched, Google Play separated its service fee from a billing fee. In the US, UK and EEA the billing fee is 5% and applies when a user completes a purchase using Google Play Billing (including the initial purchase of a paid app). It does not apply to transactions processed via alternative billing or external web links. Details for other markets are forthcoming."
+    },
+    {
+      "q": "Which markets still use the old Google Play 15%/30% fees?",
+      "a": "Markets scheduled for the new fee structure after their rollout date: Korea, Türkiye and South Africa from December 31, 2026, and the rest of the world from September 30, 2027. Until then: 15% on the first $1M of annual revenue and 30% above (for developers in the 15% tier), 15% for auto-renewing subscriptions, and 15% or lower for eligible programs. India alternative billing gets the service fee reduced by 4%."
+    }
+  ],
+  "homepage": "https://big-storage.github.io/global-data-hub/datasets/app-store-commission-fees/",
+  "json_url": "https://big-storage.github.io/global-data-hub/api/v1/app-store-commission-fees.json",
+  "csv_url": "https://big-storage.github.io/global-data-hub/data/app-store-commission-fees.csv",
+  "items": [
+    {
+      "id": "apple-standard-commission",
+      "title": "Apple App Store — standard commission (30%)",
+      "category": "Apple App Store",
+      "region": "Global",
+      "summary": "Apple takes 30% on the sale of digital goods and services through the App Store, dropping to 15% for qualifying subscriptions and for developers in the Small Business, Video, Mini Apps or News partner programs.",
+      "key_value": "30% standard App Store commission · 15% for qualifying subscriptions",
+      "period": "Checked 2026-12-23",
+      "details": "Apple Developer Program pricing page: 'The commission on the sale of digital goods and services through the App Store is 30% (15% if you're enrolled in the App Store Small Business Program, Video Partner Program, Mini Apps Partner Program, or News Partner Program) and 15% for qualifying subscriptions.' Different commission rates and fees may apply for certain apps distributed in Brazil, the European Union, Japan, the Netherlands, Russia and South Korea.",
+      "source_url": "https://developer.apple.com/programs/whats-included/",
+      "verified_at": "2026-12-23",
+      "store": "Apple App Store",
+      "program": "Standard commission (Apple In-App Purchase)",
+      "rate": "30%",
+      "billing_fee": "Included (no separate billing fee)",
+      "applies_to": "Sale of digital goods and services through the App Store",
+      "effective": "Current (read 2026-12-23)"
+    },
+    {
+      "id": "apple-small-business-program",
+      "title": "Apple — App Store Small Business Program (15%)",
+      "category": "Apple App Store",
+      "region": "Global",
+      "summary": "Developers who earned up to $1 million USD in proceeds in the prior calendar year (across all associated developer accounts) qualify for a 15% commission on paid apps and in-app purchases.",
+      "key_value": "15% if ≤ $1M proceeds in prior calendar year",
+      "period": "Checked 2026-12-23",
+      "details": "Eligibility: no more than $1 million USD in total proceeds during the previous calendar year and no more than $1 million during the current year. If a participant surpasses the threshold in the current year, the standard rate applies to future sales; falling below it in a future year allows re-qualification the year after. Enrollment requires being the Account Holder, accepting the latest Paid Apps agreement and listing all Associated Developer Accounts.",
+      "source_url": "https://developer.apple.com/app-store/small-business-program/",
+      "verified_at": "2026-12-23",
+      "store": "Apple App Store",
+      "program": "App Store Small Business Program",
+      "rate": "15%",
+      "billing_fee": "Included",
+      "applies_to": "Paid apps and In-App Purchases by qualifying small developers",
+      "effective": "Current (read 2026-12-23)"
+    },
+    {
+      "id": "apple-subscriptions",
+      "title": "Apple — auto-renewable subscriptions (15% after year one)",
+      "category": "Apple App Store",
+      "region": "Global",
+      "summary": "Auto-renewable subscriptions drop to 15% after a customer has completed one year of paid service in a subscription group; Small Business Program members get 15% from the first billing cycle.",
+      "key_value": "15% after 1 year of paid service · Small Business Program members 15% from the first cycle",
+      "period": "Checked 2026-12-23",
+      "details": "Apple lists 15% for qualifying subscriptions. In the EU under the unified terms from 2026-10-01, auto-renewable subscriptions after the first year also get the reduced rates for IAP (15%), alternative payment (10%) and out-of-app offers (10%).",
+      "source_url": "https://developer.apple.com/programs/whats-included/",
+      "verified_at": "2026-12-23",
+      "store": "Apple App Store",
+      "program": "Auto-renewable subscriptions",
+      "rate": "15% after the first year of paid service (standard 30% in year one unless in the Small Business Program)",
+      "billing_fee": "Included",
+      "applies_to": "Auto-renewable subscription products",
+      "effective": "Current (read 2026-12-23)"
+    },
+    {
+      "id": "apple-eu-iap",
+      "title": "Apple EU — App Store commission (Apple In-App Purchase), 26% / 15%",
+      "category": "Apple App Store (EU)",
+      "region": "Global",
+      "summary": "Under the EU business terms effective October 1, 2026, Apple's commission on In-App Purchase sales in the EU is 26%, with 15% for the Small Business, Mini Apps and Video Partner programs and for auto-renewable subscriptions after their first year.",
+      "key_value": "EU IAP: 26% standard · 15% for Small Business / Mini Apps / Video Partner programs and subscriptions after year 1",
+      "period": "Checked 2026-12-23",
+      "details": "From Apple's 'Payment options on the App Store in the EU' page: App Store commission (Apple In-App Purchase) — 26% for sales processed by Apple In-App Purchase; 15% for participants in the App Store Small Business Program, Mini Apps Partner Program or Video Partner Program, and sales of auto-renewable subscriptions after their first year. Commission applies to the price paid by the customer, before applicable taxes.",
+      "source_url": "https://developer.apple.com/support/payment-options-on-the-app-store-in-the-eu/",
+      "verified_at": "2026-12-23",
+      "store": "Apple App Store",
+      "program": "EU unified terms — Apple In-App Purchase",
+      "rate": "26% · 15% reduced",
+      "billing_fee": "Included",
+      "applies_to": "Sales processed by Apple In-App Purchase in the EU",
+      "effective": "From 2026-10-01"
+    },
+    {
+      "id": "apple-eu-alternative-payment",
+      "title": "Apple EU — alternative payment processing in the app, 20% / 10%",
+      "category": "Apple App Store (EU)",
+      "region": "Global",
+      "summary": "Apps that use an alternative payment processor inside the app pay Apple a 20% commission in the EU (10% for Small Business/Mini Apps/Video Partner members and subscriptions after year one).",
+      "key_value": "EU alternative payment: 20% standard · 10% reduced",
+      "period": "Checked 2026-12-23",
+      "details": "Requires the StoreKit External Purchases or Offers Entitlement and the ExternalPurchaseCustomLink API with an in-app disclosure sheet; Apple In-App Purchase must be offered alongside and at least as prominently. Developers are responsible for collecting and remitting taxes on sales processed by an alternative provider.",
+      "source_url": "https://developer.apple.com/support/payment-options-on-the-app-store-in-the-eu/",
+      "verified_at": "2026-12-23",
+      "store": "Apple App Store",
+      "program": "EU unified terms — alternative payment processing within the app",
+      "rate": "20% · 10% reduced",
+      "billing_fee": "—",
+      "applies_to": "Sales processed via alternative payment processing within the app in the EU",
+      "effective": "From 2026-10-01"
+    },
+    {
+      "id": "apple-eu-out-of-app-offers",
+      "title": "Apple EU — store services commission on out-of-app offers (link-out), 15% / 10%",
+      "category": "Apple App Store (EU)",
+      "region": "Global",
+      "summary": "When an app links out to complete a purchase, Apple charges a 15% store services commission (10% for program members and subscriptions after year one) — but only on sales made within 7 days of the link tap.",
+      "key_value": "EU link-out: 15% · 10% reduced · only sales made within 7 days of the link tap",
+      "period": "Checked 2026-12-23",
+      "details": "Apple: 'The store services commission applies when your app uses an out-of-app offer with an actionable link that directs users to offers and promotions at a destination of your choice — a website, an alternative app marketplace, or another app. Only sales made within 7 days of the link tap are subject to this commission.' Rates: 15% standard; 10% for App Store Small Business Program, Mini Apps Partner Program and Video Partner Program participants and relevant auto-renewable subscriptions after their first year.",
+      "source_url": "https://developer.apple.com/support/payment-options-on-the-app-store-in-the-eu/",
+      "verified_at": "2026-12-23",
+      "store": "Apple App Store",
+      "program": "EU unified terms — out-of-app offers with an actionable link",
+      "rate": "15% · 10% reduced",
+      "billing_fee": "—",
+      "applies_to": "Out-of-app offers with an actionable link (website, alternative marketplace or another app)",
+      "effective": "From 2026-10-01"
+    },
+    {
+      "id": "apple-eu-core-technology-commission",
+      "title": "Apple EU — Core Technology Commission (5%) for apps distributed outside the App Store",
+      "category": "Apple App Store (EU)",
+      "region": "Global",
+      "summary": "Apple replaced the per-install Core Technology Fee with a 5% Core Technology Commission on digital transactions in apps distributed outside the App Store in the EU, and eliminated the initial acquisition fee and store services fee.",
+      "key_value": "5% Core Technology Commission replaces the Core Technology Fee",
+      "period": "Checked 2026-12-23",
+      "details": "Apple Newsroom (2026-08-18): following collaboration with the European Commission, Apple moved every developer that distributes apps in the EU to a single set of business terms effective October 1, 2026. The Core Technology Fee (a per-install fee for developers at extraordinary scale) is replaced by the Core Technology Commission, a 5% commission on digital transactions in apps distributed outside the App Store.",
+      "source_url": "https://www.apple.com/newsroom/2026/08/apple-announces-changes-for-apps-in-the-european-union/",
+      "verified_at": "2026-12-23",
+      "store": "Apple App Store",
+      "program": "EU unified terms — Core Technology Commission",
+      "rate": "5% of digital transactions",
+      "billing_fee": "—",
+      "applies_to": "Apps distributed via alternative app marketplaces or the web in the EU",
+      "effective": "From 2026-10-01"
+    },
+    {
+      "id": "apple-eu-unified-terms",
+      "title": "Apple EU — unified business terms and phased-out addenda",
+      "category": "Apple App Store (EU)",
+      "region": "Global",
+      "summary": "As of October 1, 2026, Apple's EU business terms are unified: the Alternative Terms Addendum and the StoreKit External Purchase Link Entitlement (EU) Addendum were superseded by Attachment 14 of the Developer Program License Agreement.",
+      "key_value": "Single EU term set · Alternative Terms Addendum & External Purchase Link Addendum phased out 2026-10-01",
+      "period": "Checked 2026-12-23",
+      "details": "Developers must agree to the updated Apple Developer Program License Agreement to move to the unified EU terms; accounts then fall under them. Fees accrued under the discontinued agreements remain owed. Apple also notes commission rates across the App Store, alternative payment and alternatively distributed apps were adjusted as part of the new terms.",
+      "source_url": "https://developer.apple.com/support/payment-options-on-the-app-store-in-the-eu/",
+      "verified_at": "2026-12-23",
+      "store": "Apple App Store",
+      "program": "EU unified business terms",
+      "rate": "—",
+      "billing_fee": "—",
+      "applies_to": "All developers distributing apps in the EU",
+      "effective": "From 2026-10-01"
+    },
+    {
+      "id": "apple-developer-program-fee",
+      "title": "Apple Developer Program — annual membership fee ($99/year)",
+      "category": "Apple Developer Program",
+      "region": "Global",
+      "summary": "Joining the Apple Developer Program costs $99 USD per membership year (or local-currency equivalent) and is separate from the commission on sales.",
+      "key_value": "$99 per membership year",
+      "period": "Checked 2026-12-23",
+      "details": "Apple Developer Program page: 'The Apple Developer Program is 99 USD per membership year, or in local currency where available.' Eligible nonprofit organizations, accredited educational institutions and government entities can request a fee waiver.",
+      "source_url": "https://developer.apple.com/programs/whats-included/",
+      "verified_at": "2026-12-23",
+      "store": "Apple App Store",
+      "program": "Apple Developer Program membership",
+      "rate": "$99 USD per membership year",
+      "billing_fee": "—",
+      "applies_to": "Developer program membership (separate from commissions)",
+      "effective": "Current (read 2026-12-23)"
+    },
+    {
+      "id": "gplay-first-1m",
+      "title": "Google Play — first $1M annual earnings: 10% service fee",
+      "category": "Google Play",
+      "region": "Global",
+      "summary": "Under Google Play's new fee structure, the first $1M USD of annual earnings pays a 10% service fee for all transaction types — subscriptions, other in-app purchases and paid app purchases — plus a 5% billing fee when Play Billing is used.",
+      "key_value": "First $1M: 10% service fee + 5% billing fee (Play Billing)",
+      "period": "Checked 2026-12-23",
+      "details": "Google Play separated its service fee from the billing fee starting June 30, 2026 in the US, EEA and UK. The 5% billing fee applies when a user completes a purchase using Google Play Billing (in-app or initial paid app purchase); it does not apply to alternative billing or external web links. Billing fee details for other markets are forthcoming.",
+      "source_url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+      "verified_at": "2026-12-23",
+      "store": "Google Play",
+      "program": "First $1M annual earnings",
+      "rate": "10% service fee",
+      "billing_fee": "+5% billing fee if using Google Play Billing (US, UK, EEA)",
+      "applies_to": "All transaction types for the first $1M of annual earnings (new fee structure markets)",
+      "effective": "US/UK/EEA 2026-06-30 · AU/JP 2026-09-30 · KR/TR/ZA 2026-12-31 · rest of world 2027-09-30"
+    },
+    {
+      "id": "gplay-subscriptions",
+      "title": "Google Play — auto-renewing subscriptions: 10% service fee",
+      "category": "Google Play",
+      "region": "Global",
+      "summary": "Every auto-renewing subscription is charged a flat 10% service fee under the new structure, regardless of install age or annual earnings, plus the 5% billing fee if Play Billing processes the payment.",
+      "key_value": "Subscriptions: 10% service fee + 5% billing fee",
+      "period": "Checked 2026-12-23",
+      "details": "Applies to both new installs and existing installs, and whether the purchase goes through in-app billing or an external web link (service fee 10%; billing fee only with Play Billing). The first $1M annual earnings rate also sits at 10% for subscriptions.",
+      "source_url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+      "verified_at": "2026-12-23",
+      "store": "Google Play",
+      "program": "Auto-renewing subscriptions",
+      "rate": "10% service fee",
+      "billing_fee": "+5% billing fee if using Google Play Billing",
+      "applies_to": "Auto-renewing subscriptions (new and existing installs)",
+      "effective": "New fee structure markets (from 2026-06-30 US/UK/EEA)"
+    },
+    {
+      "id": "gplay-new-installs",
+      "title": "Google Play — other transactions, new installs: 20% service fee",
+      "category": "Google Play",
+      "region": "Global",
+      "summary": "For non-subscription transactions from 'new install' users (first install or update on or after the regional rollout date) Google Play's standard service fee is 20%, plus the 5% billing fee with Play Billing.",
+      "key_value": "New installs: 20% service fee + 5% billing fee",
+      "period": "Checked 2026-12-23",
+      "details": "New installs are users whose first-time install or first update of the app from Google Play occurred on or after the date the new fee structure launched in their region. Paid app and in-game purchases through Play Store follow the same 20% standard rate.",
+      "source_url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+      "verified_at": "2026-12-23",
+      "store": "Google Play",
+      "program": "Other transactions — new installs (standard)",
+      "rate": "20% service fee",
+      "billing_fee": "+5% billing fee if using Google Play Billing",
+      "applies_to": "In-app purchases other than auto-renewing subscriptions, from users whose first install/update occurred on or after the regional rollout date",
+      "effective": "Rollout dates by region (2026-06-30 US/UK/EEA)"
+    },
+    {
+      "id": "gplay-existing-installs",
+      "title": "Google Play — other transactions, existing installs: 25% (or 20% via external web link)",
+      "category": "Google Play",
+      "region": "Global",
+      "summary": "Transactions from existing-install users carry a 25% standard service fee (plus 5% billing fee with Play Billing), or 20% if the purchase is completed through an external web link (no billing fee).",
+      "key_value": "Existing installs: 25% + 5% billing · or 20% via external web link",
+      "period": "Checked 2026-12-23",
+      "details": "Existing installs are users whose first-time install or first update from Google Play happened before the regional rollout date for their market. An alternative billing system in the EEA carries the same service fee tiers as Play billing.",
+      "source_url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+      "verified_at": "2026-12-23",
+      "store": "Google Play",
+      "program": "Other transactions — existing installs (standard)",
+      "rate": "25% service fee · 20% for external web links",
+      "billing_fee": "+5% billing fee only when using Google Play Billing",
+      "applies_to": "Non-subscription transactions from users whose first install/update occurred before the regional rollout date",
+      "effective": "Rollout dates by region (2026-06-30 US/UK/EEA)"
+    },
+    {
+      "id": "gplay-programs",
+      "title": "Google Play — Games Level Up / Apps Experience programs: 15% on new installs",
+      "category": "Google Play",
+      "region": "Global",
+      "summary": "Developers in the Games Level Up or Apps Experience programs get a lower service fee: 15% for new-install transactions and 20% for existing-install transactions (15% via external web link), plus the 5% billing fee where Play Billing is used.",
+      "key_value": "Programs: 15% new installs / 20% existing installs (+5% billing); 15% via web link",
+      "period": "Checked 2026-12-23",
+      "details": "Programs are designed to ensure best-in-class Android app experiences through specific integration and functionality requirements. Availability follows the rollout: AU, EEA, JP, UK and US from 2026-09-30; KR, TR and ZA from 2026-12-31; rest of world 2027-09-30.",
+      "source_url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en",
+      "verified_at": "2026-12-23",
+      "store": "Google Play",
+      "program": "Games Level Up / Apps Experience",
+      "rate": "New installs 15% · existing installs 20% (15% via external web link)",
+      "billing_fee": "+5% billing fee if using Google Play Billing",
+      "applies_to": "Developers enrolled in the Games Level Up or Apps Experience programs",
+      "effective": "Programs from 2026-09-30 (AU, EEA, JP, UK, US); KR/TR/ZA 2026-12-31"
+    },
+    {
+      "id": "gplay-legacy-markets",
+      "title": "Google Play — markets not yet on the new fee structure: 15% / 30%",
+      "category": "Google Play",
+      "region": "Global",
+      "summary": "In markets where the new structure has not launched, Google Play still charges the previous model: 15% on the first $1M of yearly revenue and 30% above for developers in the 15% tier, 15% for auto-renewing subscriptions, and 15% or lower for eligible programs.",
+      "key_value": "Legacy: 15% first $1M / 30% above · subscriptions 15%",
+      "period": "Checked 2026-12-23",
+      "details": "Also: developers offering an alternative billing system in addition to Google Play billing for users in India pay the applicable service fee reduced by 4%. The new structure launches in Korea, Türkiye and South Africa on 2026-12-31 and in the rest of the world on 2027-09-30.",
+      "source_url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+      "verified_at": "2026-12-23",
+      "store": "Google Play",
+      "program": "Legacy service fee structure",
+      "rate": "15% on first $1M/year, 30% above (enrolled in the 15% tier) · subscriptions 15% · other 15% or lower",
+      "billing_fee": "Included (single service fee)",
+      "applies_to": "All markets until the updated service fees roll out globally (rest of world 2027-09-30)",
+      "effective": "Until each region's rollout date"
+    },
+    {
+      "id": "gplay-rollout-timeline",
+      "title": "Google Play — new fee structure rollout timeline",
+      "category": "Google Play",
+      "region": "Global",
+      "summary": "The new fee structure rolled out in the US, UK and EEA on June 30, 2026; Australia and Japan on September 30, 2026; Korea, Türkiye and South Africa on December 31, 2026; and the rest of the world on September 30, 2027.",
+      "key_value": "US/UK/EEA 2026-06-30 · AU/JP 2026-09-30 · KR/TR/ZA 2026-12-31 · rest of world 2027-09-30",
+      "period": "Checked 2026-12-23",
+      "details": "The rollout date for each region is also the threshold for whether a user counts as a 'new install' (first install or update on/after the date) or an 'existing install' (before the date). Program availability (Apps Experience, Games Level Up): AU, EEA, JP, UK, US from 2026-09-30.",
+      "source_url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en",
+      "verified_at": "2026-12-23",
+      "store": "Google Play",
+      "program": "Regional rollout dates",
+      "rate": "—",
+      "billing_fee": "5% billing fee in launched markets",
+      "applies_to": "New install vs existing install cutoff per region",
+      "effective": "2026-06-30 to 2027-09-30"
+    },
+    {
+      "id": "gplay-general-notes",
+      "title": "Google Play — how many developers pay a service fee",
+      "category": "Google Play",
+      "region": "Global",
+      "summary": "Google Play says 97% of developers distribute their apps at no charge, and of those subject to a service fee, 99% are eligible for a fee of 15% or less through its programs.",
+      "key_value": "97% of developers distribute free of charge · 99% of fee-paying developers eligible for ≤15%",
+      "period": "Checked 2026-12-23",
+      "details": "The service fee applies to apps and in-app products sold through Google Play's billing system or an Alternative Billing System, and under the new structure also to external web links (service fee only, no billing fee).",
+      "source_url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+      "verified_at": "2026-12-23",
+      "store": "Google Play",
+      "program": "Service fee overview",
+      "rate": "97% of developers pay no service fee; 99% of those subject to a fee qualify for 15% or less",
+      "billing_fee": "—",
+      "applies_to": "All Play developers",
+      "effective": "Current (read 2026-12-23)"
+    }
+  ]
+}

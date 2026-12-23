@@ -9,7 +9,7 @@ OUTDIR = pathlib.Path(__file__).resolve().parent.parent / "datasets"
 COMMON = ["id", "title", "category", "region", "summary", "key_value", "period", "details", "source_url", "verified_at"]
 
 
-def write_dataset(slug, title, short_title, description, category_group, keywords, sources, faqs, columns, items):
+def write_dataset(slug, title, short_title, description, category_group, keywords, sources, faqs, columns, items, verified=None, updated_at=None):
     rows = []
     for it in items:
         row = {
@@ -19,10 +19,10 @@ def write_dataset(slug, title, short_title, description, category_group, keyword
             "region": it.get("region", "Global"),
             "summary": it.get("summary", ""),
             "key_value": it.get("key_value", ""),
-            "period": it.get("period", "Checked 2026-12-22"),
+            "period": it.get("period", "Checked 2026-12-22" if not verified else "Checked " + verified),
             "details": it.get("details", ""),
             "source_url": it.get("source_url", ""),
-            "verified_at": it.get("verified_at", V),
+            "verified_at": it.get("verified_at", verified or V),
         }
         for c in columns:
             k = c[0] if isinstance(c, (tuple, list)) else c["key"]
@@ -38,7 +38,7 @@ def write_dataset(slug, title, short_title, description, category_group, keyword
         "short_title": short_title,
         "description": description,
         "category_group": category_group,
-        "updated_at": UPDATED,
+        "updated_at": updated_at or UPDATED,
         "schema_version": "1.0",
         "keywords": keywords,
         "sources": [{"name": n, "url": u} for n, u in sources],

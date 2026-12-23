@@ -11,7 +11,7 @@ What it does
      SHA-256 hash + HTTP status in data/state/watch_state.json. A changed hash is
      only reported (for a human/agent to review) — it never edits other datasets.
   4. Rebuilds the whole static site with scripts/build_site.py (all datasets under
-     data/datasets/, currently 20) and verifies that every dataset has its API JSON,
+     data/datasets/, currently 30) and verifies that every dataset has its API JSON,
      CSV, HTML page and manifest entry.
   5. git add / commit / push ONLY when something changed.
 

@@ -1,0 +1,373 @@
+{
+  "dataset": "email-sender-requirements",
+  "title": "Email Authentication & Bulk Sender Requirements — SPF, DKIM, DMARC, Gmail 5,000/Day Rules & One-Click Unsubscribe (2026)",
+  "short_title": "Email Sender Requirements",
+  "description": "What a domain has to publish to reach Gmail and other major inboxes: Gmail's sender guidelines (in force since February 1, 2024 for all senders, with stricter rules above 5,000 messages per day — SPF + DKIM + DMARC, From: alignment, one-click unsubscribe, spam rate under 0.30%, PTR records, TLS, RFC 5322), plus the underlying standards: SPF (RFC 7208), DKIM (RFC 6376), DMARC (RFC 7489), List-Unsubscribe (RFC 2369) and one-click unsubscribe (RFC 8058), and Yahoo's Sender Hub. Read from Google Support, the RFC Editor and senders.yahooinc.com on 2026-12-23.",
+  "category_group": "AI & Developer Infrastructure",
+  "updated_at": "2026-12-23T23:59:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "Gmail sender requirements",
+    "Gmail 5000 messages per day",
+    "SPF DKIM DMARC",
+    "one-click unsubscribe",
+    "List-Unsubscribe-Post",
+    "email deliverability 2026",
+    "DMARC policy none quarantine reject",
+    "Gmail spam rate 0.3%",
+    "bulk email sender guidelines",
+    "RFC 7489"
+  ],
+  "sources": [
+    {
+      "name": "Gmail Help — Email sender guidelines",
+      "url": "https://support.google.com/a/answer/81126?hl=en"
+    },
+    {
+      "name": "RFC 7208 — Sender Policy Framework (SPF)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7208.html"
+    },
+    {
+      "name": "RFC 6376 — DomainKeys Identified Mail (DKIM)",
+      "url": "https://www.rfc-editor.org/rfc/rfc6376.html"
+    },
+    {
+      "name": "RFC 7489 — DMARC",
+      "url": "https://www.rfc-editor.org/rfc/rfc7489.html"
+    },
+    {
+      "name": "RFC 8058 — Signaling One-Click Functionality for List Email Headers",
+      "url": "https://www.rfc-editor.org/rfc/rfc8058.html"
+    },
+    {
+      "name": "RFC 2369 — List-Unsubscribe header",
+      "url": "https://www.rfc-editor.org/rfc/rfc2369.html"
+    },
+    {
+      "name": "dmarc.org — DMARC Overview",
+      "url": "https://dmarc.org/overview/"
+    },
+    {
+      "name": "Yahoo Mail — Sender Hub",
+      "url": "https://senders.yahooinc.com/"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does Gmail require from a sender in 2026?",
+      "a": "Since February 1, 2024 all senders to Gmail accounts must: set up SPF or DKIM; have valid forward and reverse DNS (PTR) records; use TLS; keep Postmaster Tools spam rates below 0.3%; format messages per RFC 5322; and not impersonate Gmail From: headers. Senders sending more than 5,000 messages per day must also set up both SPF and DKIM plus DMARC, align the From: domain with the SPF or DKIM domain, support one-click unsubscribe with a visible link in the message body, and keep spam rates below 0.30%."
+    },
+    {
+      "q": "How do I implement one-click unsubscribe for Gmail?",
+      "a": "Include both headers — List-Unsubscribe-Post: List-Unsubscribe=One-Click and List-Unsubscribe: <https://example.com/unsubscribe> — and put a clearly visible unsubscribe link in the message body. When a recipient unsubscribes from the mail client, Gmail sends an HTTPS POST to the List-Unsubscribe URL with Content-Type: application/x-www-form-urlencoded and body List-Unsubscribe=One-Click (RFC 8058)."
+    },
+    {
+      "q": "What is the difference between SPF, DKIM and DMARC?",
+      "a": "SPF (RFC 7208) publishes a DNS record listing the IPs authorized to send for a domain and is checked on the envelope sender. DKIM (RFC 6376) adds a cryptographic signature to the message and publishes the public key in DNS. DMARC (RFC 7489) ties them to the visible From: domain via alignment and tells receivers what to do when both fail (p=none, quarantine or reject), with aggregate reports to the rua address."
+    },
+    {
+      "q": "What DKIM key length does Gmail require?",
+      "a": "Sending to personal Gmail accounts requires a DKIM key of 1024 bits or longer; Google recommends 2048 bits if the domain provider supports it."
+    },
+    {
+      "q": "What is a good Gmail spam rate?",
+      "a": "Gmail says keep the spam rate reported in Postmaster Tools below 0.3%; for senders of 5,000+ messages per day the threshold is 0.30% as a stated requirement."
+    }
+  ],
+  "columns": [
+    {
+      "key": "scope",
+      "label": "Scope"
+    },
+    {
+      "key": "requirement",
+      "label": "Requirement"
+    },
+    {
+      "key": "value",
+      "label": "Value / setting"
+    },
+    {
+      "key": "mechanism",
+      "label": "Header / record / mechanism"
+    },
+    {
+      "key": "notes",
+      "label": "Notes"
+    }
+  ],
+  "items": [
+    {
+      "id": "gmail-all-senders",
+      "title": "Gmail — requirements for all senders",
+      "category": "Gmail (Google Workspace)",
+      "region": "Global",
+      "summary": "Since February 1, 2024 every sender emailing Gmail accounts must set up SPF or DKIM, publish valid forward and reverse DNS (PTR) records, use TLS, keep Postmaster Tools spam rates below 0.3%, follow RFC 5322 formatting and not impersonate Gmail From: headers.",
+      "key_value": "SPF or DKIM · PTR records · TLS · spam rate <0.3% · RFC 5322 · no Gmail From: impersonation",
+      "period": "Checked 2026-12-23",
+      "details": "Gmail sender guidelines: 'Starting February 1, 2024, all email senders who send email to Gmail accounts must meet the requirements in this section.' Items listed: set up SPF or DKIM for sending domains; ensure sending domains or IPs have valid forward and reverse DNS records (PTR); use a TLS connection for transmitting email; keep spam rates reported in Postmaster Tools below 0.3%; format messages according to RFC 5322; don't impersonate Gmail From: headers.",
+      "source_url": "https://support.google.com/a/answer/81126?hl=en",
+      "verified_at": "2026-12-23",
+      "scope": "All senders to Gmail accounts",
+      "requirement": "Authenticate with SPF or DKIM; valid forward/reverse DNS (PTR); TLS; spam rate below 0.3%; RFC 5322 formatting; no Gmail From: impersonation",
+      "value": "Since 2024-02-01",
+      "mechanism": "SPF or DKIM · PTR · TLS · Postmaster Tools",
+      "notes": ""
+    },
+    {
+      "id": "gmail-bulk-senders",
+      "title": "Gmail — requirements for sending 5,000+ messages per day",
+      "category": "Gmail (Google Workspace)",
+      "region": "Global",
+      "summary": "Senders sending more than 5,000 messages a day to Gmail must also set up both SPF and DKIM plus DMARC, align the From: domain with the SPF or DKIM domain, support one-click unsubscribe with a visible link in the body, and keep spam rates below 0.30%.",
+      "key_value": "5,000+/day: SPF + DKIM + DMARC · From aligned · one-click unsubscribe · spam <0.30%",
+      "period": "Checked 2026-12-23",
+      "details": "Requirements for 5,000+ messages/day (in force since 2024-02-01): set up SPF and DKIM; set up DMARC (enforcement policy can be none); valid PTR records; TLS; keep spam rates in Postmaster Tools below 0.30%; format per RFC 5322; don't impersonate Gmail From: headers; for direct email the domain in the sender's From: header must be aligned with either the SPF domain or the DKIM domain to pass DMARC alignment; marketing and subscribed messages must support one-click unsubscribe and include a clearly visible unsubscribe link in the body.",
+      "source_url": "https://support.google.com/a/answer/81126?hl=en",
+      "verified_at": "2026-12-23",
+      "scope": "Senders sending more than 5,000 messages/day to Gmail accounts",
+      "requirement": "SPF AND DKIM; DMARC; From: alignment with SPF or DKIM domain; one-click unsubscribe with visible body link; spam rate below 0.30%",
+      "value": "More than 5,000 messages/day",
+      "mechanism": "SPF + DKIM + DMARC · List-Unsubscribe / List-Unsubscribe-Post",
+      "notes": ""
+    },
+    {
+      "id": "gmail-dkim-key-length",
+      "title": "Gmail — DKIM key length requirement for personal Gmail accounts",
+      "category": "Gmail (Google Workspace)",
+      "region": "Global",
+      "summary": "Sending to personal Gmail accounts requires a DKIM key of 1024 bits or longer; Google recommends using a 2048-bit key if the domain provider supports it.",
+      "key_value": "DKIM key ≥1024 bits; 2048 bits recommended",
+      "period": "Checked 2026-12-23",
+      "details": "Gmail guidelines, DKIM section: 'Important: Sending to personal Gmail accounts requires a DKIM key of 1024 bits or longer. For security reasons, we recommend using a 2048-bit key if your domain provider supports this.'",
+      "source_url": "https://support.google.com/a/answer/81126?hl=en",
+      "verified_at": "2026-12-23",
+      "scope": "Senders to personal Gmail accounts",
+      "requirement": "DKIM key of 1024 bits or longer",
+      "value": "≥ 1024 bits (2048 recommended)",
+      "mechanism": "DKIM public key in DNS",
+      "notes": ""
+    },
+    {
+      "id": "gmail-one-click-unsubscribe",
+      "title": "Gmail — one-click unsubscribe headers (List-Unsubscribe / List-Unsubscribe-Post)",
+      "category": "Gmail (Google Workspace)",
+      "region": "Global",
+      "summary": "Gmail requires marketing and subscribed messages from 5,000+/day senders to support one-click unsubscribe by including both the List-Unsubscribe and List-Unsubscribe-Post headers, plus a clearly visible unsubscribe link in the message body.",
+      "key_value": "List-Unsubscribe-Post: List-Unsubscribe=One-Click + List-Unsubscribe: <https://...>",
+      "period": "Checked 2026-12-23",
+      "details": "Gmail guidelines: include both headers in outgoing messages — List-Unsubscribe-Post: List-Unsubscribe=One-Click and List-Unsubscribe: <https://example.com/unsubscribe>. When a recipient unsubscribes, the sender receives a POST request with Content-Type: application/x-www-form-urlencoded and body List-Unsubscribe=One-Click. Headers are defined in RFC 2369 and RFC 8058. Other options (list self-service, auto-unsubscribing recipients with multiple bounces) should not replace one-click unsubscribe.",
+      "source_url": "https://support.google.com/a/answer/81126?hl=en",
+      "verified_at": "2026-12-23",
+      "scope": "Bulk senders (5,000+/day) — marketing and subscribed messages",
+      "requirement": "Include both headers; the unsubscribe URL must accept a POST with List-Unsubscribe=One-Click",
+      "value": "List-Unsubscribe-Post: List-Unsubscribe=One-Click · List-Unsubscribe: <https://...>",
+      "mechanism": "HTTP POST (RFC 8058)",
+      "notes": ""
+    },
+    {
+      "id": "gmail-spam-rate",
+      "title": "Gmail — Postmaster Tools spam rate threshold",
+      "category": "Gmail (Google Workspace)",
+      "region": "Global",
+      "summary": "Gmail asks all senders to keep the spam rate reported in Postmaster Tools below 0.3%; bulk senders have the same 0.30% threshold as a hard requirement.",
+      "key_value": "Spam rate must stay below 0.3%",
+      "period": "Checked 2026-12-23",
+      "details": "Gmail guidelines list 'Keep spam rates reported in Postmaster Tools below 0.3%' for all senders and 'below 0.30%' for senders of 5,000+ messages/day. Postmaster Tools shows spam rate, IP reputation, domain reputation and feedback loop data.",
+      "source_url": "https://support.google.com/a/answer/81126?hl=en",
+      "verified_at": "2026-12-23",
+      "scope": "All senders",
+      "requirement": "Keep the spam rate reported in Postmaster Tools below 0.3% (0.30% for bulk senders)",
+      "value": "< 0.3%",
+      "mechanism": "Postmaster Tools dashboards",
+      "notes": ""
+    },
+    {
+      "id": "gmail-ptr-records",
+      "title": "Gmail — forward and reverse DNS (PTR) record rule",
+      "category": "Gmail (Google Workspace)",
+      "region": "Global",
+      "summary": "Gmail requires valid forward and reverse DNS: the sending IP's PTR record must resolve to a hostname, and that hostname must have an A (IPv4) or AAAA (IPv6) record resolving to the same public IP.",
+      "key_value": "Sending IP must match PTR hostname, which must resolve back to the same IP",
+      "period": "Checked 2026-12-23",
+      "details": "Gmail guidelines: 'The sending IP address must match the IP address of the hostname specified in the Pointer (PTR) record.' The public IP of a sending SMTP server must have a PTR record resolving to a hostname, and the same hostname must have an A or AAAA record resolving to the same public IP. Check with the Google Admin Toolbox Dig tool. Shared IP addresses should not be on internet blocklists and their reputation should be checked in Postmaster Tools.",
+      "source_url": "https://support.google.com/a/answer/81126?hl=en",
+      "verified_at": "2026-12-23",
+      "scope": "All senders",
+      "requirement": "Sending domains or IPs must have valid forward and reverse DNS records (PTR); the sending IP must match the hostname in the PTR record",
+      "value": "PTR → hostname → A/AAAA resolving to the same IP",
+      "mechanism": "DNS PTR / A / AAAA records",
+      "notes": ""
+    },
+    {
+      "id": "gmail-message-format",
+      "title": "Gmail — message formatting requirements",
+      "category": "Gmail (Google Workspace)",
+      "region": "Global",
+      "summary": "Gmail asks senders to format messages per RFC 5322, put only one email address in From:, include a valid Message-ID, include single-instance headers (From, To, Subject, Date) only once and keep headers and subjects accurate and not misleading.",
+      "key_value": "RFC 5322 · one From address · valid Message-ID · headers accurate, not misleading",
+      "period": "Checked 2026-12-23",
+      "details": "Gmail guidelines: HTML messages should follow HTML standards; From: headers should include only one email address; avoid excessively large message headers; format per RFC 5322; include a valid Message-ID; include single-instance headers only once; headers and content should be accurate and not misleading (for example do not start subject lines with Re: or Fwd: unless it is a reply or forward).",
+      "source_url": "https://support.google.com/a/answer/81126?hl=en",
+      "verified_at": "2026-12-23",
+      "scope": "All senders",
+      "requirement": "RFC 5322 format; From: header with a single email address; valid Message-ID; single-instance headers only once; no misleading subjects or headers",
+      "value": "RFC 5322",
+      "mechanism": "Message headers",
+      "notes": ""
+    },
+    {
+      "id": "gmail-dmarc-impersonation",
+      "title": "Gmail — DMARC enforcement on From: header impersonation",
+      "category": "Gmail (Google Workspace)",
+      "region": "Global",
+      "summary": "Gmail says it will use a DMARC quarantine enforcement policy for messages impersonating its own From: headers, so spoofing a Gmail address will hurt deliverability.",
+      "key_value": "Impersonating Gmail From: headers can be quarantined",
+      "period": "Checked 2026-12-23",
+      "details": "Gmail guidelines (all senders and bulk senders sections): 'Don't impersonate Gmail From: headers. Gmail will begin using a DMARC quarantine enforcement policy, and impersonating Gmail From: headers might impact your email delivery.'",
+      "source_url": "https://support.google.com/a/answer/81126?hl=en",
+      "verified_at": "2026-12-23",
+      "scope": "All senders",
+      "requirement": "Do not impersonate Gmail From: headers; Gmail uses a DMARC quarantine enforcement policy",
+      "value": "DMARC quarantine",
+      "mechanism": "DMARC",
+      "notes": ""
+    },
+    {
+      "id": "gmail-subscription-practices",
+      "title": "Gmail — subscription and opt-in practice guidelines",
+      "category": "Gmail (Google Workspace)",
+      "region": "Global",
+      "summary": "Gmail recommends sending only to people who opted in: confirm each address before subscribing, periodically reconfirm that recipients want to stay, consider removing non-openers, and automatically unsubscribe recipients with multiple bounced messages.",
+      "key_value": "Opt-in · confirm · reconfirm · auto-unsubscribe hard bounces",
+      "period": "Checked 2026-12-23",
+      "details": "Gmail subscription guidelines: make sure recipients opt in; confirm each recipient's email address before subscribing; periodically send messages to confirm recipients want to stay subscribed; consider unsubscribing recipients who don't open or read; let recipients review individual mailing lists; automatically unsubscribe recipients who have multiple bounced messages.",
+      "source_url": "https://support.google.com/a/answer/81126?hl=en",
+      "verified_at": "2026-12-23",
+      "scope": "Mailing list and subscription senders",
+      "requirement": "Opt-in, confirm addresses, periodically reconfirm, unsubscribe inactive readers, handle multiple bounces",
+      "value": "—",
+      "mechanism": "List management process",
+      "notes": ""
+    },
+    {
+      "id": "rfc-7208-spf",
+      "title": "SPF — Sender Policy Framework (RFC 7208)",
+      "category": "Standards (IETF)",
+      "region": "Global",
+      "summary": "SPF (RFC 7208, April 2014) lets a domain publish a DNS record listing which IP addresses are authorized to send email for that domain; receivers check the envelope sender against it.",
+      "key_value": "SPF = RFC 7208 (April 2014), DNS TXT 'v=spf1' authorizes sending IPs",
+      "period": "Checked 2026-12-23",
+      "details": "RFC 7208 'Sender Policy Framework (SPF) for Authorizing Use of Domains in Email, Version 1' (April 2014, Standards Track) obsoletes RFC 4408. Gmail: set up SPF by publishing an SPF record at your domain; the record should include all email senders for your domain. Gmail requires SPF or DKIM for all senders and both SPF and DKIM for senders of 5,000+ messages/day.",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7208.html",
+      "verified_at": "2026-12-23",
+      "scope": "Domain owners",
+      "requirement": "Publish an SPF record listing all servers authorized to send mail for the domain",
+      "value": "RFC 7208, April 2014 (Standards Track; obsoletes RFC 4408)",
+      "mechanism": "DNS TXT record with v=spf1",
+      "notes": ""
+    },
+    {
+      "id": "rfc-6376-dkim",
+      "title": "DKIM — DomainKeys Identified Mail Signatures (RFC 6376)",
+      "category": "Standards (IETF)",
+      "region": "Global",
+      "summary": "DKIM (RFC 6376, September 2011) adds a domain-level digital signature to messages, letting receiving servers verify that the domain owner sent the message using a public key published in DNS.",
+      "key_value": "DKIM = RFC 6376 (Sept 2011), signature + DNS key",
+      "period": "Checked 2026-12-23",
+      "details": "RFC 6376 'DomainKeys Identified Mail (DKIM) Signatures' (September 2011, Standards Track). Gmail: turn on DKIM for the domain that sends your email; a receiving server uses DKIM to verify the domain owner sent the message. DKIM key must be 1024 bits or longer for personal Gmail accounts (2048 recommended).",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc6376.html",
+      "verified_at": "2026-12-23",
+      "scope": "Domain owners",
+      "requirement": "Sign outgoing messages with DKIM and publish the public key in DNS",
+      "value": "RFC 6376, September 2011 (Standards Track; obsoletes RFC 4871, 5672)",
+      "mechanism": "DKIM-Signature header + DNS public key",
+      "notes": ""
+    },
+    {
+      "id": "rfc-7489-dmarc",
+      "title": "DMARC — Domain-based Message Authentication, Reporting and Conformance (RFC 7489)",
+      "category": "Standards (IETF)",
+      "region": "Global",
+      "summary": "DMARC (RFC 7489, March 2015) tells receivers what to do with mail that fails SPF/DKIM alignment for the From: domain — none, quarantine or reject — and carries aggregate (rua) and forensic (ruf) reporting addresses.",
+      "key_value": "DMARC = RFC 7489 (March 2015) · TXT v=DMARC1; p=none|quarantine|reject · alignment · rua/ruf",
+      "period": "Checked 2026-12-23",
+      "details": "Example record from dmarc.org: 'v=DMARC1;p=reject;pct=100;rua=mailto:postmaster@dmarcdomain.com'. DMARC builds on SPF and DKIM; alignment is checked against the From: domain. dmarc.org advises moving policy flags from none to quarantine to reject as experience is gained. Gmail requires DMARC for senders of 5,000+ messages/day (policy may be none), and requires From: alignment with the SPF or DKIM domain.",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc7489.html",
+      "verified_at": "2026-12-23",
+      "scope": "Domain owners",
+      "requirement": "Publish a DMARC policy in DNS and align From: with SPF or DKIM",
+      "value": "RFC 7489, March 2015 (Informational); policies p=none / p=quarantine / p=reject",
+      "mechanism": "DNS TXT record starting v=DMARC1",
+      "notes": ""
+    },
+    {
+      "id": "rfc-8058-one-click",
+      "title": "One-click unsubscribe — List-Unsubscribe-Post (RFC 8058)",
+      "category": "Standards (IETF)",
+      "region": "Global",
+      "summary": "RFC 8058 (January 2017) defines the List-Unsubscribe-Post header that signals one-click unsubscribe support; the receiver sends an HTTPS POST with body 'List-Unsubscribe=One-Click' to the List-Unsubscribe URL.",
+      "key_value": "RFC 8058 (Jan 2017): List-Unsubscribe-Post: List-Unsubscribe=One-Click",
+      "period": "Checked 2026-12-23",
+      "details": "RFC 8058 'Signaling One-Click Functionality for List Email Headers' (January 2017, Standards Track). Gmail requires marketing and subscribed messages from bulk senders to support one-click unsubscribe with both List-Unsubscribe and List-Unsubscribe-Post headers plus a visible unsubscribe link in the body.",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc8058.html",
+      "verified_at": "2026-12-23",
+      "scope": "List and bulk senders",
+      "requirement": "Support a one-click unsubscribe via HTTPS POST from List-Unsubscribe-Post",
+      "value": "RFC 8058, January 2017 (Standards Track)",
+      "mechanism": "List-Unsubscribe-Post: List-Unsubscribe=One-Click + List-Unsubscribe URL",
+      "notes": ""
+    },
+    {
+      "id": "rfc-2369-list-unsubscribe",
+      "title": "List-Unsubscribe header (RFC 2369)",
+      "category": "Standards (IETF)",
+      "region": "Global",
+      "summary": "RFC 2369 (July 1998) defines the List-Unsubscribe header (and other list command headers) allowing a sender to tell the mail client how to unsubscribe the user, by mailto or URL.",
+      "key_value": "RFC 2369 (July 1998) defines List-Unsubscribe",
+      "period": "Checked 2026-12-23",
+      "details": "RFC 2369 'The Use of URLs as Meta-Syntax for Core Mail List Commands and their Transport through Message Header Fields' (July 1998). Gmail pairs List-Unsubscribe with List-Unsubscribe-Post for one-click unsubscribe, and points to RFC 2369 and RFC 8058 for the header definitions.",
+      "source_url": "https://www.rfc-editor.org/rfc/rfc2369.html",
+      "verified_at": "2026-12-23",
+      "scope": "Mailing list senders",
+      "requirement": "Add a List-Unsubscribe header with a mailto or URL target",
+      "value": "RFC 2369, July 1998 (Standards Track)",
+      "mechanism": "List-Unsubscribe header",
+      "notes": ""
+    },
+    {
+      "id": "dmarc-org-overview",
+      "title": "dmarc.org — how a DMARC DNS record works",
+      "category": "Reference",
+      "region": "Global",
+      "summary": "dmarc.org explains that DMARC policies are published as DNS TXT records announcing what an email receiver should do with non-aligned mail; typical tags are p (policy), pct (percentage), rua (aggregate reports) and ruf (forensic reports).",
+      "key_value": "DMARC record example: v=DMARC1;p=reject;pct=100;rua=mailto:...",
+      "period": "Checked 2026-12-23",
+      "details": "dmarc.org overview: DMARC builds on DKIM and SPF, adds wildcard/subdomain policies, slow rollout (percent experiments) and reporting. The example record 'v=DMARC1;p=reject;pct=100;rua=mailto:postmaster@dmarcdomain.com' asks receivers to reject all non-aligned messages and send aggregate reports to the listed address. Tests for alignment are applied where ADSP would be applied.",
+      "source_url": "https://dmarc.org/overview/",
+      "verified_at": "2026-12-23",
+      "scope": "Domain owners",
+      "requirement": "Publish a DMARC TXT record and collect reports",
+      "value": "Example: v=DMARC1;p=reject;pct=100;rua=mailto:postmaster@dmarcdomain.com",
+      "mechanism": "DNS TXT record",
+      "notes": ""
+    },
+    {
+      "id": "yahoo-sender-hub",
+      "title": "Yahoo Mail — Sender Hub requirements and recommendations",
+      "category": "Yahoo Mail",
+      "region": "Global",
+      "summary": "Yahoo Mail publishes its sender requirements and recommendations on Sender Hub, along with a complaint feedback loop, BIMI logo display, a Subscription Hub and performance feeds.",
+      "key_value": "Yahoo Sender Hub: sender requirements, complaint feedback loop, BIMI",
+      "period": "Checked 2026-12-23",
+      "details": "senders.yahooinc.com (read 2026-12-23) lists Deliverability (Sender Requirements & Recommendations, FAQs, Error Codes, Outbound Mail Servers, Mail Proxy Servers), Sender Features (Complaint Feedback Loop, AMP, Promotions & Schema, BIMI, Subscription Hub, Performance, Feeds), and Developer API Access. Use Yahoo's requirements page alongside Gmail's for any bulk sending program.",
+      "source_url": "https://senders.yahooinc.com/",
+      "verified_at": "2026-12-23",
+      "scope": "Senders to Yahoo Mail users",
+      "requirement": "Follow Yahoo sender requirements & recommendations; use Complaint Feedback Loop, BIMI and Subscription Hub where relevant",
+      "value": "Sender Hub (senders.yahooinc.com)",
+      "mechanism": "Sender Hub · Complaint Feedback Loop · BIMI",
+      "notes": ""
+    }
+  ]
+}

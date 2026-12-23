@@ -51,6 +51,16 @@ ORDER = [
     "credit-card-lounge-access",
     "oss-licenses-summary",
     "global-trade-shows-2027",
+    "cloud-storage-pricing",
+    "developer-api-rate-limits",
+    "http-status-codes",
+    "cloud-regions-az",
+    "app-store-commission-fees",
+    "global-vat-rates",
+    "us-state-minimum-wages",
+    "corporate-income-tax-rates",
+    "shipping-carrier-limits",
+    "email-sender-requirements",
 ]
 
 COMMON_FIELDS = [

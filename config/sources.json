@@ -106,6 +106,54 @@
     {
       "dataset": "global-trade-shows-2027",
       "url": "https://www.hannovermesse.de/en/"
+    },
+    {
+      "dataset": "cloud-storage-pricing",
+      "url": "https://aws.amazon.com/s3/pricing/"
+    },
+    {
+      "dataset": "cloud-storage-pricing",
+      "url": "https://developers.cloudflare.com/r2/pricing/"
+    },
+    {
+      "dataset": "cloud-storage-pricing",
+      "url": "https://www.backblaze.com/cloud-storage/pricing"
+    },
+    {
+      "dataset": "cloud-storage-pricing",
+      "url": "https://cloud.google.com/storage/pricing"
+    },
+    {
+      "dataset": "developer-api-rate-limits",
+      "url": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api"
+    },
+    {
+      "dataset": "developer-api-rate-limits",
+      "url": "https://platform.openai.com/docs/guides/rate-limits"
+    },
+    {
+      "dataset": "app-store-commission-fees",
+      "url": "https://developer.apple.com/programs/whats-included/"
+    },
+    {
+      "dataset": "app-store-commission-fees",
+      "url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en"
+    },
+    {
+      "dataset": "shipping-carrier-limits",
+      "url": "https://www.usps.com/ship/ground-advantage.htm"
+    },
+    {
+      "dataset": "global-vat-rates",
+      "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm"
+    },
+    {
+      "dataset": "global-vat-rates",
+      "url": "https://www.gov.uk/vat-rates"
+    },
+    {
+      "dataset": "email-sender-requirements",
+      "url": "https://support.google.com/a/answer/81126?hl=en"
     }
   ],
   "max_feed_items": 80,

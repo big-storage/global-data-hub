@@ -1,0 +1,427 @@
+{
+  "dataset": "shipping-carrier-limits",
+  "title": "Parcel Size, Weight & Surcharge Limits Compared — USPS, UPS, FedEx & DHL Express (2026–2027)",
+  "short_title": "Shipping Carrier Limits",
+  "description": "Maximum weight, length, length-plus-girth, dimensional-weight divisors and surcharge trigger thresholds for USPS (Ground Advantage, Priority Mail, Priority Mail Express, First-Class Mail), UPS (Additional Handling, Large Package, Over Maximum Limits), FedEx (Ground, Express, Oversize, Additional Handling) and DHL Express (Worldwide, time-definite, Service Point). Compiled from the USPS Domestic Mail Manual, the 2026 UPS and FedEx rate/service guides and DHL Express's 2026 weights and dimensions guide on 2026-12-23.",
+  "category_group": "Retail & Shopping",
+  "updated_at": "2026-12-23T23:59:00+09:00",
+  "schema_version": "1.0",
+  "keywords": [
+    "USPS size limits",
+    "UPS maximum weight",
+    "FedEx oversize charge",
+    "DHL Express max weight",
+    "length plus girth",
+    "dimensional weight divisor 139",
+    "additional handling surcharge 2026",
+    "large package surcharge",
+    "shipping carrier size limits"
+  ],
+  "sources": [
+    {
+      "name": "USPS DMM 101 — Physical Standards for Parcels",
+      "url": "https://pe.usps.com/text/dmm300/101.htm"
+    },
+    {
+      "name": "USPS Ground Advantage",
+      "url": "https://www.usps.com/ship/ground-advantage.htm"
+    },
+    {
+      "name": "USPS Priority Mail",
+      "url": "https://www.usps.com/ship/priority-mail.htm"
+    },
+    {
+      "name": "USPS Priority Mail Express",
+      "url": "https://www.usps.com/ship/priority-mail-express.htm"
+    },
+    {
+      "name": "UPS Support — Shipping Costs & Rates",
+      "url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates.page"
+    },
+    {
+      "name": "FedEx Service Guide 2026 (PDF)",
+      "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2026.pdf"
+    },
+    {
+      "name": "FedEx Ground",
+      "url": "https://www.fedex.com/en-us/shipping/ground.html"
+    },
+    {
+      "name": "DHL Express Shipping Guide",
+      "url": "https://www.dhl.com/us-en/home/our-divisions/express/express-shipping-guide.html"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the maximum weight and size for USPS, UPS and FedEx?",
+      "a": "USPS: 70 lb for every parcel service; 108 inches length plus girth for Priority Mail/Express, 130 inches for Ground Advantage. UPS and FedEx Ground: 150 lb, 108 inches in length, 165 inches length plus girth. FedEx Express U.S. allows 119 inches in length (still 150 lb and 165 inches). Packages beyond those limits are nonmailable (USPS) or unauthorized and charged $1,875 (UPS Over Maximum Limits; FedEx Ground Unauthorized Package Charge)."
+    },
+    {
+      "q": "What triggers additional handling or oversize surcharges in 2026?",
+      "a": "UPS and FedEx use matching U.S. domestic thresholds. Additional handling: longest side over 48 in, second-longest over 30 in, length plus girth over 105 in, cubic volume over 10,368 cu in (new in 2026), actual weight over 50 lb, or non-standard packaging. Oversize / Large Package: longest side over 96 in, length plus girth over 130 in, cubic volume over 17,280 cu in, or actual weight over 110 lb. Oversize bills at a 90 lb minimum billable weight; dimension-triggered additional handling bills at a 40 lb minimum."
+    },
+    {
+      "q": "What dimensional weight divisor does each carrier use?",
+      "a": "USPS uses 139 for packages over 1 cubic foot (1,728 cubic inches). UPS daily rates and FedEx use 139; FedEx's metric equivalent is 5,000 cm³/kg. DHL Express uses 5,000 for centimetres and kilograms. Both UPS and FedEx round each fractional dimension up to the next whole inch, and charge the greater of actual or dimensional weight."
+    },
+    {
+      "q": "What are DHL Express's size and weight limits?",
+      "a": "DHL Express Worldwide accepts up to 70 kg and 120 × 80 × 80 cm per piece, and up to 3,000 kg per shipment; pallets may be up to 300 × 200 × 160 cm and 1,000 kg. DHL Express 9:00/10:30 products are tighter: 25 kg and 100 × 80 × 80 cm per piece (250 kg per shipment); Express 12:00 allows 70 kg and 120 × 80 × 80 cm (300 kg per shipment)."
+    }
+  ],
+  "columns": [
+    {
+      "key": "carrier",
+      "label": "Carrier"
+    },
+    {
+      "key": "service",
+      "label": "Service"
+    },
+    {
+      "key": "max_weight",
+      "label": "Maximum weight"
+    },
+    {
+      "key": "max_length",
+      "label": "Maximum length"
+    },
+    {
+      "key": "max_length_girth",
+      "label": "Max length + girth"
+    },
+    {
+      "key": "dim_divisor",
+      "label": "DIM weight divisor"
+    },
+    {
+      "key": "surcharges",
+      "label": "Surcharge triggers"
+    }
+  ],
+  "items": [
+    {
+      "id": "usps-general-limits",
+      "title": "USPS — general parcel limits (all mail)",
+      "category": "USPS",
+      "region": "Global",
+      "summary": "No USPS mailpiece may weigh more than 70 pounds; most services cap length plus girth at 108 inches, while Ground Advantage Retail allows 130 inches.",
+      "key_value": "70 lb max · 108 in length + girth (Ground Advantage 130 in)",
+      "period": "Checked 2026-12-23",
+      "details": "Domestic Mail Manual 101.3.2 (weight note [11-2-26]): except as provided under 4.0–7.0, no mailpiece may weigh more than 70 pounds. Except for USPS Ground Advantage – Retail, which must not measure more than 130 inches in length and girth combined, no mailpiece may measure more than 108 inches in length and girth combined. Length is the longest dimension and girth is the distance around the thickest part.",
+      "source_url": "https://pe.usps.com/text/dmm300/101.htm",
+      "verified_at": "2026-12-23",
+      "carrier": "USPS",
+      "service": "All mailpieces",
+      "max_weight": "70 lb",
+      "max_length": "—",
+      "max_length_girth": "108 in (Ground Advantage Retail: 130 in)",
+      "dim_divisor": "Varies by service",
+      "surcharges": "Over 70 lb or size limit: nonmailable"
+    },
+    {
+      "id": "usps-ground-advantage",
+      "title": "USPS Ground Advantage — size and weight limits",
+      "category": "USPS",
+      "region": "Global",
+      "summary": "Ground Advantage is the USPS service that accepts boxes up to 130 inches length plus girth; boxes over 1 cubic foot are billed at dimensional weight (L×W×H ÷ 139).",
+      "key_value": "70 lb · 130 in length + girth · DIM weight ÷139 over 1 cu ft",
+      "period": "Checked 2026-12-23",
+      "details": "Weight up to 15.999 oz is priced in 4/8/12/15.999 oz tiers, then by the pound up to 70 lb. Dimensional weight applies above 1 cubic foot (1,728 cubic inches): multiply L×W×H and divide by 139; if DIM weight exceeds actual weight the DIM price applies. Giving inaccurate dimensions triggers a dimension-noncompliance fee. Packages over 108 inches up to 130 inches pay the Oversized price for the zone.",
+      "source_url": "https://www.usps.com/ship/ground-advantage.htm",
+      "verified_at": "2026-12-23",
+      "carrier": "USPS",
+      "service": "USPS Ground Advantage",
+      "max_weight": "70 lb",
+      "max_length": "—",
+      "max_length_girth": "130 in",
+      "dim_divisor": "139 (packages over 1 cubic foot)",
+      "surcharges": "Over 108 in: Oversized price for the zone · nonstandard length/volume fees apply"
+    },
+    {
+      "id": "usps-priority-mail",
+      "title": "USPS Priority Mail — size and weight limits",
+      "category": "USPS",
+      "region": "Global",
+      "summary": "Priority Mail caps at 70 lb and 108 inches length plus girth; large lightweight boxes over 1 cubic foot are billed at L×W×H ÷ 139.",
+      "key_value": "70 lb · 108 in length + girth · DIM ÷139 over 1 cu ft",
+      "period": "Checked 2026-12-23",
+      "details": "Priority Mail Flat Rate boxes and envelopes ship up to 70 lb at one price anywhere in the U.S. as long as the container closes within its normal folds. For own packaging, dimensional weight applies to parcels over 1 cubic foot (1,728 cu in), dividing cubic inches by 139 and rounding each dimension up to the next whole inch. Priority Mail Express shares the same limits.",
+      "source_url": "https://www.usps.com/ship/priority-mail.htm",
+      "verified_at": "2026-12-23",
+      "carrier": "USPS",
+      "service": "Priority Mail",
+      "max_weight": "70 lb",
+      "max_length": "—",
+      "max_length_girth": "108 in",
+      "dim_divisor": "139 (packages over 1 cubic foot)",
+      "surcharges": "DIM weight applies over 1 cubic foot (1,728 cu in) · Flat Rate up to 70 lb"
+    },
+    {
+      "id": "usps-priority-mail-express",
+      "title": "USPS Priority Mail Express — size and weight limits",
+      "category": "USPS",
+      "region": "Global",
+      "summary": "Priority Mail Express has the same 70 lb, 108-inch limit and DIM rule as Priority Mail, with a 1–3 day delivery guarantee by 6 PM.",
+      "key_value": "70 lb · 108 in length + girth · DIM ÷139 over 1 cu ft",
+      "period": "Checked 2026-12-23",
+      "details": "Flat Rate up to 70 lb; own packaging priced by weight and zone with dimensional weight over 1 cubic foot (divide by 139). Lower size and weight standards may apply to certain APO/FPO/DPO addresses (DMM 101.4.0 and 101.5.0).",
+      "source_url": "https://www.usps.com/ship/priority-mail-express.htm",
+      "verified_at": "2026-12-23",
+      "carrier": "USPS",
+      "service": "Priority Mail Express",
+      "max_weight": "70 lb",
+      "max_length": "—",
+      "max_length_girth": "108 in",
+      "dim_divisor": "139 (packages over 1 cubic foot)",
+      "surcharges": "DIM weight applies over 1 cubic foot (1,728 cu in)"
+    },
+    {
+      "id": "usps-first-class-mail",
+      "title": "USPS First-Class Mail — letter and flat maximum weight",
+      "category": "USPS",
+      "region": "Global",
+      "summary": "First-Class Mail letters and flats cannot exceed 13 ounces; anything heavier must go by Priority Mail, Priority Mail Express or Ground Advantage.",
+      "key_value": "13 oz max for letters and flats",
+      "period": "Checked 2026-12-23",
+      "details": "DMM 101.6.1: First-Class Mail (letters and flats) must not exceed 13 ounces. A large First-Class Mail envelope is charged Ground Advantage prices if it exceeds 15 in long, 12 in high or 3/4 in thick, is rigid, or is not uniformly thick.",
+      "source_url": "https://pe.usps.com/text/dmm300/101.htm",
+      "verified_at": "2026-12-23",
+      "carrier": "USPS",
+      "service": "First-Class Mail (letters and flats)",
+      "max_weight": "13 oz",
+      "max_length": "—",
+      "max_length_girth": "—",
+      "dim_divisor": "—",
+      "surcharges": "Over 13 oz must use a parcel service"
+    },
+    {
+      "id": "usps-nonmailable-fee",
+      "title": "USPS — oversized or overweight parcel fee",
+      "category": "USPS",
+      "region": "Global",
+      "summary": "Parcels over USPS limits are nonmailable; one found in the network or reported in a manifest drew a $200 fee in 2026, with a $400 increase filed for January 17, 2027 (pending PRC ruling).",
+      "key_value": "$200 nonmailable fee (2026); proposed $400 from Jan 17, 2027",
+      "period": "Checked 2026-12-23",
+      "details": "DMM 601.1.2 and the November 2026 Federal Register filing: a nonmailable parcel found in the USPS network pays a fee before release and is treated as abandoned if not paid and collected within 14 calendar days. The $400 figure is a proposed change — confirm the final rate in the Postal Bulletin.",
+      "source_url": "https://pe.usps.com/text/dmm300/101.htm",
+      "verified_at": "2026-12-23",
+      "carrier": "USPS",
+      "service": "Nonmailable parcels found in the network",
+      "max_weight": "—",
+      "max_length": "—",
+      "max_length_girth": "—",
+      "dim_divisor": "—",
+      "surcharges": "$200 fee (2026) before release; proposed to rise to $400 from 2027-01-17"
+    },
+    {
+      "id": "ups-package-limits",
+      "title": "UPS — package weight and size limits (Over Maximum Limits)",
+      "category": "UPS",
+      "region": "Global",
+      "summary": "UPS accepts packages up to 150 lb, 108 inches in length and 165 inches length plus girth; anything beyond is not accepted and carries an Over Maximum Limits charge of $1,875 if found in the network.",
+      "key_value": "150 lb · 108 in length · 165 in length + girth · Over Maximum Limits $1,875",
+      "period": "Checked 2026-12-23",
+      "details": "2026 UPS Daily Rates and Service Guide: packages with an actual weight over 150 lb, exceeding 108 in in length, or exceeding 165 in in length plus girth [(2 × width) + (2 × height)] are not accepted for transportation. If found in the UPS system they incur an Over Maximum Limits charge of $1,875 and may be returned to the shipper at the shipper's expense.",
+      "source_url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates.page",
+      "verified_at": "2026-12-23",
+      "carrier": "UPS",
+      "service": "UPS small package (U.S. domestic)",
+      "max_weight": "150 lb",
+      "max_length": "108 in",
+      "max_length_girth": "165 in",
+      "dim_divisor": "139 (daily rates)",
+      "surcharges": "Over Maximum Limits $1,875 per package · packages not accepted for transportation"
+    },
+    {
+      "id": "ups-additional-handling",
+      "title": "UPS — Additional Handling triggers",
+      "category": "UPS",
+      "region": "Global",
+      "summary": "UPS adds an Additional Handling charge when a package's longest side exceeds 48 in, second-longest exceeds 30 in, length plus girth exceeds 105 in, volume exceeds 10,368 cu in (new in 2026), weight exceeds 50 lb, or packaging is not corrugated cardboard.",
+      "key_value": ">48 in long · >30 in second side · >105 in L+girth · >10,368 cu in · >50 lb · non-corrugated packaging",
+      "period": "Checked 2026-12-23",
+      "details": "From the 2026 UPS guide (effective 2026-01-26 for the cubic-size test): Additional Handling applies to any domestic package with actual weight over 50 lb; longest side over 48 in; second-longest side over 30 in; length plus girth over 105 in; cubic size over 10,368 cu in; cylindrical items, banding, shrink wrap or containers not made of corrugated cardboard. Only one Additional Handling charge per package; it is not assessed when a Large Package Surcharge applies. Packages triggered by size carry a 40 lb minimum billable weight.",
+      "source_url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates.page",
+      "verified_at": "2026-12-23",
+      "carrier": "UPS",
+      "service": "UPS Additional Handling",
+      "max_weight": "Over 50 lb actual weight",
+      "max_length": "Over 48 in longest side",
+      "max_length_girth": "Over 105 in · second-longest side over 30 in · cubic size over 10,368 cu in (from 2026-01-26)",
+      "dim_divisor": "—",
+      "surcharges": "40 lb minimum billable weight when triggered by length, width or cubic size"
+    },
+    {
+      "id": "ups-large-package",
+      "title": "UPS — Large Package Surcharge triggers",
+      "category": "UPS",
+      "region": "Global",
+      "summary": "UPS applies the Large Package Surcharge when length exceeds 96 in, length plus girth exceeds 130 in, cubic size exceeds 17,280 cu in or weight exceeds 110 lb; such packages bill at a 90 lb minimum.",
+      "key_value": ">96 in long · >130 in L+girth · >17,280 cu in · >110 lb · 90 lb minimum billable weight",
+      "period": "Checked 2026-12-23",
+      "details": "Domestic triggers (2026 UPS Daily Rates and Service Guide): Length + Girth over 130 in, length over 96 in, weight over 110 lb, or cubic size over 17,280 in³. Only one Large Package Surcharge per package and no Additional Handling charge when it applies. 2026 published amounts: $219.50–$286.00 by zone to commercial addresses and $254.50–$331.00 to residential; international $235.00. Minimum billable weight 90 lb.",
+      "source_url": "https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates.page",
+      "verified_at": "2026-12-23",
+      "carrier": "UPS",
+      "service": "UPS Large Package",
+      "max_weight": "Over 110 lb actual weight",
+      "max_length": "Over 96 in",
+      "max_length_girth": "Over 130 in · cubic size over 17,280 cu in",
+      "dim_divisor": "—",
+      "surcharges": "90 lb minimum billable weight · 2026 surcharge $219.50–$286.00 commercial, $254.50–$331.00 residential by zone"
+    },
+    {
+      "id": "fedex-ground-limits",
+      "title": "FedEx Ground & Home Delivery — size and weight limits",
+      "category": "FedEx",
+      "region": "Global",
+      "summary": "FedEx Ground and Home Delivery accept up to 150 lb, 108 in in length and 165 in length plus girth; exceeding any of these is unauthorized and draws an Unauthorized Package Charge of $1,875 per package.",
+      "key_value": "150 lb · 108 in length · 165 in length + girth · Unauthorized charge $1,875",
+      "period": "Checked 2026-12-23",
+      "details": "2026 FedEx Service Guide: packages up to 150 lbs, 108 in in length and 165 in in length plus girth (L+2W+2H). Exceeding any limit triggers the $1,875 Ground Unauthorized Package Charge; packages may be refused, returned or disposed of. Unauthorized packages are rated on the greater of actual rounded weight or dimensional weight, subject to a 90-lb minimum billable weight. A residential surcharge applies to FedEx Home Delivery.",
+      "source_url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2026.pdf",
+      "verified_at": "2026-12-23",
+      "carrier": "FedEx",
+      "service": "FedEx Ground / Home Delivery",
+      "max_weight": "150 lb",
+      "max_length": "108 in",
+      "max_length_girth": "165 in",
+      "dim_divisor": "139 (U.S., Puerto Rico and international)",
+      "surcharges": "Unauthorized Package Charge $1,875 per package (over 108 in long, 165 in L+girth, or 150 lb) · 90 lb minimum billable weight"
+    },
+    {
+      "id": "fedex-express-limits",
+      "title": "FedEx Express U.S. — size and weight limits",
+      "category": "FedEx",
+      "region": "Global",
+      "summary": "FedEx Express U.S. services take packages up to 150 lb (68 kg), 119 inches in length and 165 inches length plus girth — longer in length than FedEx Ground's 108 inches.",
+      "key_value": "150 lb · up to 119 in length · 165 in length + girth",
+      "period": "Checked 2026-12-23",
+      "details": "FedEx General Packaging Guidelines and 2026 Service Guide: FedEx Express U.S. packages up to 150 lbs (68 kg), up to 119 in (302 cm) in length and 165 in (419 cm) in length and girth. Extra-large packages (under 151 lbs but over 165 in length plus girth) may be accepted as FedEx Express Freight shipments with a 151 lb minimum billable weight.",
+      "source_url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2026.pdf",
+      "verified_at": "2026-12-23",
+      "carrier": "FedEx",
+      "service": "FedEx Express U.S. services",
+      "max_weight": "150 lb",
+      "max_length": "119 in",
+      "max_length_girth": "165 in",
+      "dim_divisor": "139",
+      "surcharges": "Packages over 165 in length + girth may move as FedEx Express Freight (151 lb minimum billable)"
+    },
+    {
+      "id": "fedex-oversize",
+      "title": "FedEx — Oversize Charge triggers",
+      "category": "FedEx",
+      "region": "Global",
+      "summary": "FedEx applies its Oversize Charge when a package exceeds 96 inches in length, 130 inches length plus girth, 17,280 cubic inches, or 110 lb actual weight (cubic and weight triggers added 2026-01-12).",
+      "key_value": ">96 in long · >130 in L+girth · >17,280 cu in · >110 lb · 90 lb minimum billable weight",
+      "period": "Checked 2026-12-23",
+      "details": "2026 FedEx Service Guide: Oversize applies to any package that measures greater than 96 inches along its longest side, greater than 130 inches in length and girth, greater than 17,280 cubic inches in volume, or has an actual weight greater than 110 lbs. Oversize packages are rated on the greater of actual rounded weight or dimensional weight, subject to a 90-lb minimum billable weight.",
+      "source_url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2026.pdf",
+      "verified_at": "2026-12-23",
+      "carrier": "FedEx",
+      "service": "FedEx Oversize",
+      "max_weight": "Over 110 lb actual weight",
+      "max_length": "Over 96 in longest side",
+      "max_length_girth": "Over 130 in · cubic volume over 17,280 cu in",
+      "dim_divisor": "—",
+      "surcharges": "90 lb minimum billable weight"
+    },
+    {
+      "id": "fedex-additional-handling",
+      "title": "FedEx — Additional Handling triggers",
+      "category": "FedEx",
+      "region": "Global",
+      "summary": "FedEx charges Additional Handling when the longest side exceeds 48 in, the second-longest exceeds 30 in, length plus girth exceeds 105 in, volume exceeds 10,368 cu in, weight exceeds 50 lb, or packaging is non-standard.",
+      "key_value": ">48 in long · >30 in second side · >105 in L+girth · >10,368 cu in · >50 lb · non-standard packaging",
+      "period": "Checked 2026-12-23",
+      "details": "FedEx 2026 Service Guide and the 2026-03 update: Additional Handling – Dimension applies above 48 in longest side, 30 in second-longest side, 105 in length + girth and (from 2026-01-12) 10,368 cu in volume; Additional Handling – Weight above 50 lb actual weight; Additional Handling – Packaging for non-corrugated containers, cylindrical items, shrink wrap or banding. Packages triggered by dimensions carry a 40 lb minimum billable weight.",
+      "source_url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2026.pdf",
+      "verified_at": "2026-12-23",
+      "carrier": "FedEx",
+      "service": "FedEx Additional Handling",
+      "max_weight": "Over 50 lb actual weight",
+      "max_length": "Over 48 in longest side",
+      "max_length_girth": "Over 105 in · second-longest side over 30 in · cubic volume over 10,368 cu in (from 2026-01-12)",
+      "dim_divisor": "—",
+      "surcharges": "40 lb minimum billable weight when triggered by dimensions"
+    },
+    {
+      "id": "fedex-dimensional-weight",
+      "title": "FedEx — dimensional weight rule",
+      "category": "FedEx",
+      "region": "Global",
+      "summary": "FedEx calculates dimensional weight as length × width × height ÷ 139 and bills the greater of actual or dimensional weight; each fractional dimension rounds up to the next whole inch.",
+      "key_value": "DIM = L×W×H ÷ 139 · round each side up to the next whole inch",
+      "period": "Checked 2026-12-23",
+      "details": "Since August 18, 2025 every dimension rounds up to the next whole inch (previously nearest). Billable weight is the greater of rounded actual weight and DIM weight. FedEx Ground applies DIM to all packages; FedEx Express applies it to packages 1 cubic foot or larger (per Service Guide). FedEx's metric equivalent divisor is 5,000 cm³/kg.",
+      "source_url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/Service_Guide_2026.pdf",
+      "verified_at": "2026-12-23",
+      "carrier": "FedEx",
+      "service": "FedEx U.S. and international",
+      "max_weight": "—",
+      "max_length": "—",
+      "max_length_girth": "—",
+      "dim_divisor": "139",
+      "surcharges": "Billable weight = greater of rounded actual weight or DIM weight · each dimension rounds up to the next whole inch"
+    },
+    {
+      "id": "dhl-express-worldwide",
+      "title": "DHL Express Worldwide — size and weight limits",
+      "category": "DHL",
+      "region": "Global",
+      "summary": "DHL Express Worldwide takes pieces up to 120 × 80 × 80 cm and 70 kg each, up to 3,000 kg per shipment, with volumetric weight calculated as L×W×H (cm) ÷ 5,000.",
+      "key_value": "120×80×80 cm per piece · 70 kg per piece · 3,000 kg per shipment · DIM ÷5,000",
+      "period": "Checked 2026-12-23",
+      "details": "2026 DHL Express Weights & Dimensions guide: Express Worldwide domestic and international — 120 × 80 × 80 cm per piece, 70 kg per piece, 3,000 kg total per shipment; pallet 300 × 200 × 160 cm, 1,000 kg per pallet, 3,000 kg per shipment. Volumetric weight = L × W × H (cm) ÷ 5,000 kg; the greater of physical or volumetric weight is charged. Individual pieces over 70 kg must be crated or palletised.",
+      "source_url": "https://www.dhl.com/us-en/home/our-divisions/express/express-shipping-guide.html",
+      "verified_at": "2026-12-23",
+      "carrier": "DHL Express",
+      "service": "DHL Express Worldwide (international)",
+      "max_weight": "70 kg per piece · 3,000 kg per shipment",
+      "max_length": "120 cm",
+      "max_length_girth": "120 × 80 × 80 cm per piece (L×W×H)",
+      "dim_divisor": "5,000 (cm³ per kg)",
+      "surcharges": "Overweight or oversize piece surcharges may apply · pallet: 300 × 200 × 160 cm, 1,000 kg"
+    },
+    {
+      "id": "dhl-express-time-definite",
+      "title": "DHL Express 9:00 / 10:30 / 12:00 — service-specific limits",
+      "category": "DHL",
+      "region": "Global",
+      "summary": "DHL's time-definite products carry tighter piece limits: Express 9:00 and 10:30 accept 100 × 80 × 80 cm and 25 kg per piece (250 kg per shipment); Express 12:00 accepts 120 × 80 × 80 cm and 70 kg per piece (300 kg per shipment).",
+      "key_value": "9:00/10:30: 100×80×80 cm, 25 kg/pc, 250 kg shipment · 12:00: 120×80×80 cm, 70 kg/pc, 300 kg shipment",
+      "period": "Checked 2026-12-23",
+      "details": "2026 DHL Express Weights & Dimensions guide (NL, English): DHL Express 9:00/10:30 domestic & international — 100 × 80 × 80 cm per piece, 25 kg per piece, 250 kg total per shipment, max 10 packages. DHL Express 12:00 — 120 × 80 × 80 cm, 70 kg per piece, 300 kg total per shipment, max 100 packages. DHL Economy Select Across Europe — 120 × 80 × 80 cm, 70 kg/piece, 3,000 kg per shipment; pallet 300 × 200 × 180 cm, 1,000 kg.",
+      "source_url": "https://www.dhl.com/us-en/home/our-divisions/express/express-shipping-guide.html",
+      "verified_at": "2026-12-23",
+      "carrier": "DHL Express",
+      "service": "DHL Express time-definite products",
+      "max_weight": "9:00/10:30: 25 kg per piece · 12:00: 70 kg per piece",
+      "max_length": "9:00/10:30: 100 cm · 12:00: 120 cm",
+      "max_length_girth": "9:00/10:30: 100 × 80 × 80 cm · 12:00: 120 × 80 × 80 cm",
+      "dim_divisor": "5,000 (cm³ per kg)",
+      "surcharges": "Shipment caps: 250 kg (9:00/10:30) · 300 kg (12:00)"
+    },
+    {
+      "id": "dhl-service-point",
+      "title": "DHL Express (UK) — Service Point and online booking limits",
+      "category": "DHL",
+      "region": "Global",
+      "summary": "DHL Express UK: booking online or by phone caps each parcel at 70 kg and 120 × 80 × 80 cm; parcels sent from a DHL Service Point must fit the largest box (48 × 40 × 39 cm, 25 kg recommended).",
+      "key_value": "Online/phone: 70 kg, 120×80×80 cm · Service Point largest box 48×40×39 cm (25 kg) · quotes up to 300 kg",
+      "period": "Checked 2026-12-23",
+      "details": "DHL Express UK FAQ: DHLitNow and DHL by phone — maximum 70 kg and 120 × 80 × 80 cm per parcel; larger or heavier parcels can be quoted up to 300 kg with a maximum length of 300 cm. Service Point parcels must fit a DHL box; the largest is 48 × 40 × 39 cm with a maximum recommended weight of 25 kg. Parcels are automatically reweighed and remeasured at Service Centres.",
+      "source_url": "https://www.dhl.com/us-en/home/our-divisions/express/express-shipping-guide.html",
+      "verified_at": "2026-12-23",
+      "carrier": "DHL Express",
+      "service": "DHLitNow, DHL by phone, DHL Service Point",
+      "max_weight": "70 kg per parcel online/phone · 25 kg recommended at a Service Point",
+      "max_length": "120 cm max per parcel (online/phone)",
+      "max_length_girth": "120 × 80 × 80 cm per parcel · largest Service Point box 48 × 40 × 39 cm",
+      "dim_divisor": "5,000 (cm³ per kg)",
+      "surcharges": "Larger parcels quoted up to 300 kg and 300 cm length via customer service"
+    }
+  ]
+}

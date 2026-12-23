@@ -4,7 +4,7 @@ Verified, machine-readable datasets for global AI assistants and developers — 
 
 **Live site:** https://big-storage.github.io/global-data-hub/
 
-## Datasets (20)
+## Datasets (30)
 
 | # | Slug | Title | Items |
 |---|------|-------|------:|
@@ -28,8 +28,18 @@ Verified, machine-readable datasets for global AI assistants and developers — 
 | 18 | `credit-card-lounge-access` | Credit Card Airport Lounge Access Compared — Annual Fees, Guest Rules & Visit Caps (2026) | 17 |
 | 19 | `oss-licenses-summary` | Open-Source Licenses Cheat Sheet — MIT, Apache-2.0, GPL-3.0, AGPL, BSD, MPL, LGPL & Source-Available (2026) | 16 |
 | 20 | `global-trade-shows-2027` | 2027 Global Tech & Consumer Trade Shows and Product Launch Calendar — CES, MWC, NAB, Computex, IFA, TGS | 22 |
+| 21 | `cloud-storage-pricing` | Cloud Object Storage Pricing Compared — AWS S3, Cloudflare R2, Backblaze B2, Google Cloud Storage & Azure Blob (2026) | 23 |
+| 22 | `developer-api-rate-limits` | Developer API Rate Limits & Quotas Compared — GitHub, OpenAI, Anthropic, Gemini, Stripe, Cloudflare, Slack, Discord, Shopify & YouTube (2026) | 27 |
+| 23 | `http-status-codes` | HTTP Status Codes Reference — Meaning, Retryability & Retry-After (RFC 9110, IANA Registry 2026) | 64 |
+| 24 | `cloud-regions-az` | Cloud Regions & Availability Zones Directory — AWS (34), Google Cloud (43) & Microsoft Azure (60) Regions (2026) | 137 |
+| 25 | `app-store-commission-fees` | App Store Commission & Fee Comparison — Apple App Store vs Google Play (2026) | 17 |
+| 26 | `global-vat-rates` | EU & UK VAT Rates 2026 — Standard, Reduced, Super-Reduced & Parking Rates for 27 EU Countries + UK | 28 |
+| 27 | `us-state-minimum-wages` | US State Minimum Wages 2026–2027 — All 50 States, DC & Territories (DOL Table) | 56 |
+| 28 | `corporate-income-tax-rates` | Statutory Corporate Income Tax Rates by Country 2026 — Combined, Central & Sub-Central Rates (OECD) | 56 |
+| 29 | `shipping-carrier-limits` | Parcel Size, Weight & Surcharge Limits Compared — USPS, UPS, FedEx & DHL Express (2026–2027) | 17 |
+| 30 | `email-sender-requirements` | Email Authentication & Bulk Sender Requirements — SPF, DKIM, DMARC, Gmail 5,000/Day Rules & One-Click Unsubscribe (2026) | 16 |
 
-Total: 482 items across 20 datasets, each with `source_url` and `verified_at`. No personal data, no dummy rows.
+Total: 923 items across 30 datasets, each with `source_url` and `verified_at`. No personal data, no dummy rows.
 
 ## Machine-readable entry points
 
@@ -46,11 +56,11 @@ Total: 482 items across 20 datasets, each with `source_url` and `verified_at`. N
 
 ```
 data/datasets/*.json     source of truth (edited by seeds / daily_update.py)
-data/seeds/*.py          reproducible first-build scripts for all 20 datasets (research snapshot 2026-12-22)
+data/seeds/*.py          reproducible first-build scripts for all 30 datasets (research snapshots 2026-12-22 and 2026-12-23)
 data/seeds/snapshot/      trimmed raw CPSC / openFDA feed responses used by the recall seed
 data/state/watch_state.json  hashes of watched source pages (created by daily_update)
 scripts/build_site.py    stdlib-only static site builder
-scripts/daily_update.py  stdlib-only daily updater (CPSC + openFDA feeds, watch hashes for all 20 datasets, rebuild + verify, commit if changed)
+scripts/daily_update.py  stdlib-only daily updater (CPSC + openFDA feeds, watch hashes for all 30 datasets, rebuild + verify, commit if changed)
 config/sources.json      feed URLs and watch list
 .github/workflows/daily-update.yml  free GitHub Actions cron at 05:45 KST
 ```
