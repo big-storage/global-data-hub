@@ -2,7 +2,7 @@
   "name": "Global Data Hub",
   "description": "Verified, machine-readable data for global AI assistants and developers",
   "homepage": "https://big-storage.github.io/global-data-hub/",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "schema_version": "1.0",
   "dataset_count": 30,
   "item_count_total": 923,

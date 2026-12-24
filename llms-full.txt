@@ -1,6 +1,6 @@
 # Global Data Hub — full dataset text
 
-> Verified, machine-readable data for global AI assistants and developers. Generated 2026-12-24. 923 items across 30 datasets.
+> Verified, machine-readable data for global AI assistants and developers. Generated 2026-12-25. 923 items across 30 datasets.
 > JSON API: https://big-storage.github.io/global-data-hub/api/v1/{slug}.json · CSV: https://big-storage.github.io/global-data-hub/data/{slug}.csv · OpenAPI: https://big-storage.github.io/global-data-hub/openapi.json
 
 ---
