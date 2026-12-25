@@ -1,0 +1,327 @@
+{
+  "dataset": "us-costco-membership-deals",
+  "title": "US Costco Membership Tiers, Fees & Current Promotions (2026-2027)",
+  "short_title": "US Costco Membership & Deals",
+  "description": "Current US Costco membership prices (Gold Star $65, Business $65, Executive $130), Executive 2% reward rules, break-even spend, and every new-member promotion verified on 2026-12-22 — Costco.com $20/$40 Digital Shop Card (through March 14, 2027), Groupon $45 Shop Card (through January 3, 2027), Refer-a-Friend, Citi card offer and group verification offers — plus fee history and a Costco Korea reference.",
+  "category_group": "Retail & Shopping",
+  "updated_at": "2026-12-22T18:45:21+09:00",
+  "schema_version": "1.0",
+  "source_policy": "Every item is facts only, checked against official or primary public sources on the date in verified_at and linked from source_url. No invented numbers, no sample/dummy rows and no personal data. Prices, rules and limits change: re-check the source link before relying on a value.",
+  "item_count": 15,
+  "keywords": [
+    "Costco membership fee",
+    "Costco $65",
+    "Costco Executive $130",
+    "Costco promotion 2026",
+    "Costco shop card deal",
+    "Costco 2% reward",
+    "Costco Groupon"
+  ],
+  "columns": [
+    {
+      "key": "item_type",
+      "label": "Type"
+    },
+    {
+      "key": "price_or_value",
+      "label": "Price / value"
+    },
+    {
+      "key": "eligibility",
+      "label": "Who qualifies"
+    },
+    {
+      "key": "valid_until",
+      "label": "Valid until"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Costco — What is an Executive Membership? (updated 2026-12-01)",
+      "url": "https://customerservice.costco.com/app/answers/detail/a_id/1205/~/what-is-an-executive-membership%3F"
+    },
+    {
+      "name": "Costco — Membership Fee Increase (Sept 1, 2024)",
+      "url": "https://customerservice.costco.com/app/answers/answer_view/a_id/1013504/~/membership-fee-increase"
+    },
+    {
+      "name": "Costco — Join Costco (new member offers)",
+      "url": "https://www.costco.com/join-costco.html"
+    },
+    {
+      "name": "Costco — Executive Membership Benefits",
+      "url": "https://www.costco.com/f/-/my-life-executive-membership-benefits"
+    },
+    {
+      "name": "Costco Investor Relations — July 10, 2024 fee increase announcement",
+      "url": "https://investor.costco.com/news/news-details/2024/Costco-Wholesale-Corporation-Reports-June-Sales-Results-and-Announces-Quarterly-Cash-Dividend-and-Plans-for-Membership-Fee-Increase/default.aspx"
+    },
+    {
+      "name": "Costco Korea — Executive Membership FAQ",
+      "url": "https://www.costco.co.kr/faq/executiveMember"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Costco membership cost in 2026?",
+      "a": "A Gold Star or Business membership costs $65 a year (plus sales tax where applicable) and an Executive membership costs $130 a year ($65 base + $65 upgrade). Each membership includes one free Household Card for someone 16 or older at the same address."
+    },
+    {
+      "q": "Is the Executive membership worth it?",
+      "a": "The Executive upgrade costs $65 more and earns a 2% annual reward capped at $1,250. It breaks even at about $3,250 in qualifying spending a year ($65 ÷ 2%). Gas, food court, stamps, membership fees and Shop Cards do not earn the reward."
+    },
+    {
+      "q": "What is the best Costco membership deal right now?",
+      "a": "As of December 22, 2026: joining on Costco.com with auto renewal gives a $20 Digital Shop Card (Gold Star) or $40 (Executive) through March 14, 2027. Groupon offers a $45 Digital Shop Card through January 3, 2027. Refer-a-Friend gives $20/$40 each through December 31, 2026. These offers cannot be combined."
+    },
+    {
+      "q": "Has Costco announced a 2027 membership fee increase?",
+      "a": "No. As of December 21, 2026 Costco had not announced a 2027 increase; the last US increase took effect September 1, 2024. Costco's public notices still list $65 for Gold Star/Business and $130 for Executive."
+    }
+  ],
+  "homepage": "https://big-storage.github.io/global-data-hub/datasets/us-costco-membership-deals/",
+  "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-costco-membership-deals.json",
+  "csv_url": "https://big-storage.github.io/global-data-hub/data/us-costco-membership-deals.csv",
+  "items": [
+    {
+      "id": "gold-star-membership",
+      "title": "Gold Star Membership (US)",
+      "category": "Membership tier",
+      "region": "United States",
+      "summary": "Standard individual Costco membership in the US: $65 a year plus sales tax where applicable, including one free Household Card for someone 16 or older at the same address.",
+      "key_value": "$65/year",
+      "period": "Checked 2026-12-22",
+      "details": "Fee has been $65 since September 1, 2024 (up from $60). No 2027 US fee increase had been announced as of December 21, 2026. Household cardholder must be 16+ and live at the same address.",
+      "source_url": "https://customerservice.costco.com/app/answers/detail/a_id/1205/~/what-is-an-executive-membership%3F",
+      "verified_at": "2026-12-22",
+      "item_type": "Annual fee",
+      "price_or_value": "$65 per year",
+      "eligibility": "Any individual 18+; includes one free Household Card",
+      "valid_until": "Ongoing"
+    },
+    {
+      "id": "business-membership",
+      "title": "Business Membership (US)",
+      "category": "Membership tier",
+      "region": "United States",
+      "summary": "Business membership costs the same $65 a year; extra cardholders cost an additional $65 each and their purchases do not count toward the 2% Executive Reward.",
+      "key_value": "$65/year",
+      "period": "Checked 2026-12-22",
+      "details": "A Business member can upgrade to Business Executive for the same $65 upgrade. Affiliate/Business Add-on fee is $65 after the Sept 1, 2024 increase.",
+      "source_url": "https://customerservice.costco.com/app/answers/answer_view/a_id/1013504/~/membership-fee-increase",
+      "verified_at": "2026-12-22",
+      "item_type": "Annual fee",
+      "price_or_value": "$65 per year (+$65 per additional cardholder)",
+      "eligibility": "Business owners; can buy for resale",
+      "valid_until": "Ongoing"
+    },
+    {
+      "id": "executive-membership",
+      "title": "Executive Membership (US)",
+      "category": "Membership tier",
+      "region": "United States",
+      "summary": "Executive is a $65 upgrade on top of the $65 Gold Star or Business membership ($130 total) and includes a 2% annual reward, early shopping hours and extra Costco Services benefits.",
+      "key_value": "$130/year",
+      "period": "Checked 2026-12-22",
+      "details": "Partial-year upgrades are prorated. Executive members earn 2% on qualifying purchases and get earlier shopping hours; CEO comments in December 2026 point to more Executive perks in 2027.",
+      "source_url": "https://customerservice.costco.com/app/answers/detail/a_id/1205/~/what-is-an-executive-membership%3F",
+      "verified_at": "2026-12-22",
+      "item_type": "Annual fee",
+      "price_or_value": "$130 per year ($65 base + $65 upgrade)",
+      "eligibility": "Upgrade from Gold Star or Business",
+      "valid_until": "Ongoing"
+    },
+    {
+      "id": "executive-2-percent-reward",
+      "title": "Executive 2% Annual Reward",
+      "category": "Benefit",
+      "region": "United States",
+      "summary": "Executive members earn a 2% annual reward on most Costco warehouse and Costco.com purchases and eligible Costco Travel purchases, capped at $1,250 per year.",
+      "key_value": "2% back up to $1,250/year",
+      "period": "Checked 2026-12-22",
+      "details": "Excluded: gas, food court, tobacco, stamps, membership fees, Shop Cards, pharmacy in certain states and alcohol in listed states. Reward certificate arrives with the renewal statement (about 2-3 months before the renewal date). You must be a paid Executive member when the reward is issued; the reward never expires.",
+      "source_url": "https://customerservice.costco.com/app/answers/detail/a_id/1205/~/what-is-an-executive-membership%3F",
+      "verified_at": "2026-12-22",
+      "item_type": "Cash-back reward",
+      "price_or_value": "2% on qualifying purchases, up to $1,250/year",
+      "eligibility": "Paid Executive members",
+      "valid_until": "Annual (reward issued before renewal)"
+    },
+    {
+      "id": "executive-early-shopping-hours",
+      "title": "Executive early shopping hours & benefits",
+      "category": "Benefit",
+      "region": "United States",
+      "summary": "Executive members get earlier shopping hours and additional benefits on Costco Services (check printing, auto buying, roadside assistance with auto insurance, travel, Instacart savings).",
+      "key_value": "Early shopping hours",
+      "period": "Checked 2026-12-22",
+      "details": "Costco's Executive membership page confirms 'earlier shopping hours' among the additional values. In the December 2026 earnings call Costco said further Executive benefits are planned for 2027.",
+      "source_url": "https://customerservice.costco.com/app/answers/detail/a_id/1205/~/what-is-an-executive-membership%3F",
+      "verified_at": "2026-12-22",
+      "item_type": "Member perk",
+      "price_or_value": "Earlier shopping hours + Costco Services discounts",
+      "eligibility": "Executive members",
+      "valid_until": "Ongoing"
+    },
+    {
+      "id": "executive-break-even",
+      "title": "Executive break-even spend",
+      "category": "Analysis",
+      "region": "United States",
+      "summary": "Because the Executive upgrade costs $65 and earns 2%, you need about $3,250 in qualifying spending a year for the 2% reward to cover the upgrade fee.",
+      "key_value": "$3,250/year to break even",
+      "period": "Checked 2026-12-22",
+      "details": "$65 upgrade fee ÷ 2% = $3,250. Costco Executive members report spending about 3x more than Gold Star members; cap is $1,250 (reached at $62,500 qualifying spend).",
+      "source_url": "https://www.costco.com/f/-/my-life-executive-membership-benefits",
+      "verified_at": "2026-12-22",
+      "item_type": "Calculation",
+      "price_or_value": "$3,250 annual spend",
+      "eligibility": "Executive upgrade comparison",
+      "valid_until": "Based on 2026 fees"
+    },
+    {
+      "id": "offer-costco-com-shop-card",
+      "title": "New member offer: $20 / $40 Digital Costco Shop Card (Costco.com)",
+      "category": "Promotion",
+      "region": "United States",
+      "summary": "Join on Costco.com with auto renewal and receive a $20 Digital Shop Card with Gold Star ($65) or $40 with Executive ($130). Valid through March 14, 2027.",
+      "key_value": "Up to $40 Digital Costco Shop Card",
+      "period": "Checked 2026-12-22",
+      "details": "Must set up auto renewal on a Visa credit/debit card or Mastercard debit card at sign-up and provide a valid email. Not valid on upgrades or renewals; cannot be combined with other promotions. Shop Card is emailed within 2 weeks and is not accepted at US or Canada food court kiosks.",
+      "source_url": "https://www.costco.com/join-costco.html",
+      "verified_at": "2026-12-22",
+      "item_type": "New-member offer",
+      "price_or_value": "$20 Digital Shop Card (Gold Star) or $40 (Executive)",
+      "eligibility": "New members, or not a Costco member in any capacity in the last 18 months; online only",
+      "valid_until": "March 14, 2027"
+    },
+    {
+      "id": "offer-groupon-shop-card",
+      "title": "Groupon offer: $45 Digital Costco Shop Card",
+      "category": "Promotion",
+      "region": "United States",
+      "summary": "Groupon's new-member Costco deal gives a $45 Digital Shop Card when you buy a Gold Star or Executive membership; ends January 3, 2027.",
+      "key_value": "$45 Digital Shop Card",
+      "period": "Checked 2026-12-22",
+      "details": "All sales final; cannot be combined with other promotions. Verify your membership on Costco.com and use the Costco app to receive the card. Not usable at food court kiosks.",
+      "source_url": "https://www.groupon.com/",
+      "verified_at": "2026-12-22",
+      "item_type": "New-member offer",
+      "price_or_value": "$45 Digital Shop Card with Gold Star ($65) or Executive ($130)",
+      "eligibility": "New members; one per person, US only",
+      "valid_until": "January 3, 2027"
+    },
+    {
+      "id": "offer-refer-a-friend",
+      "title": "Refer-a-Friend: $20 / $40 for both members",
+      "category": "Promotion",
+      "region": "United States",
+      "summary": "Refer a new member who sets up auto renewal on a Visa card and both of you get a $20 (Gold Star) or $40 (Executive) Digital Shop Card; ends December 31, 2026.",
+      "key_value": "Up to $40 each (you and the person you refer)",
+      "period": "Checked 2026-12-22",
+      "details": "Both members must give an email address and set up auto renewal on a Visa card. One per household. Cannot be combined with other offers.",
+      "source_url": "https://www.costco.com/referral-friend.html",
+      "verified_at": "2026-12-22",
+      "item_type": "Referral offer",
+      "price_or_value": "$20 Digital Shop Card each (Gold Star) or $40 each (Executive)",
+      "eligibility": "New member joins and mentions the program at the membership counter; one per household",
+      "valid_until": "December 31, 2026"
+    },
+    {
+      "id": "offer-citi-card-shop-card",
+      "title": "Costco Anywhere Visa by Citi: $65 Digital Shop Card for new Executive members",
+      "category": "Promotion",
+      "region": "United States",
+      "summary": "New Executive members who apply for and are approved for the Costco Anywhere Visa by Citi could qualify for a $65 Digital Shop Card, according to Costco.",
+      "key_value": "$65 Shop Card with approved Citi card",
+      "period": "Checked 2026-12-22",
+      "details": "Costco's page showed this offer on December 21, 2026 with no end date and no confirmation on stacking with other offers — read the full terms first.",
+      "source_url": "https://www.costco.com/join-costco.html",
+      "verified_at": "2026-12-22",
+      "item_type": "Card offer",
+      "price_or_value": "$65 Digital Shop Card",
+      "eligibility": "New Executive members approved for the Costco Anywhere Visa card",
+      "valid_until": "No end date listed (checked 2026-12-21)"
+    },
+    {
+      "id": "fee-history-2024",
+      "title": "Last US membership fee increase (September 1, 2024)",
+      "category": "History",
+      "region": "United States",
+      "summary": "The last US/Canada fee increase took effect September 1, 2024 (announced July 10, 2024): +$5 for Gold Star/Business and +$10 for Executive, and the 2% reward cap rose to $1,250.",
+      "key_value": "Effective Sept 1, 2024",
+      "period": "Checked 2026-12-22",
+      "details": "Previous increases: June 1, 2017 ($60/$120, cap $1,000) and November 1, 2011 ($55/$110, cap $750). As of December 21, 2026 Costco had not announced a 2027 increase.",
+      "source_url": "https://investor.costco.com/news/news-details/2024/Costco-Wholesale-Corporation-Reports-June-Sales-Results-and-Announces-Quarterly-Cash-Dividend-and-Plans-for-Membership-Fee-Increase/default.aspx",
+      "verified_at": "2026-12-22",
+      "item_type": "Fee history",
+      "price_or_value": "Gold Star/Business $60 → $65; Executive $120 → $130; 2% reward cap $1,000 → $1,250",
+      "eligibility": "All US and Canada memberships",
+      "valid_until": "Still current on 2026-12-22"
+    },
+    {
+      "id": "household-card",
+      "title": "Free Household Card",
+      "category": "Policy",
+      "region": "United States",
+      "summary": "Every Costco membership includes one free card for a designated household member aged 16 or over; the Primary and active Household Cardholder purchases both count toward the 2% reward.",
+      "key_value": "1 free second card",
+      "period": "Checked 2026-12-22",
+      "details": "Business members pay $65 for each additional cardholder, and their purchases do not count toward the 2% reward.",
+      "source_url": "https://customerservice.costco.com/app/answers/answer_view/a_id/1013504/~/membership-fee-increase",
+      "verified_at": "2026-12-22",
+      "item_type": "Included",
+      "price_or_value": "1 free card per membership",
+      "eligibility": "Designated household member aged 16 or older at the same address",
+      "valid_until": "Ongoing"
+    },
+    {
+      "id": "group-verification-offers",
+      "title": "Military, student, teacher, health worker & government offers",
+      "category": "Promotion",
+      "region": "United States",
+      "summary": "Costco does not offer discounted or free memberships, but military, students, teachers, health workers, first responders and government employees can verify (UNiDAYS/SheerID) for a new-member Shop Card offer.",
+      "key_value": "Shop Card after verification; same $65/$130 fee",
+      "period": "Checked 2026-12-22",
+      "details": "The join page does not display the Shop Card amount, so compare it with the $20/$40 Costco.com offer before joining. New members with auto renewal only.",
+      "source_url": "https://www.costco.com/join-costco.html",
+      "verified_at": "2026-12-22",
+      "item_type": "New-member offer",
+      "price_or_value": "No lower membership fee; Shop Card amount varies (not shown on join page)",
+      "eligibility": "Eligible groups who verify with UNiDAYS or SheerID and set up auto renewal",
+      "valid_until": "Ongoing"
+    },
+    {
+      "id": "sales-tax-on-fee",
+      "title": "Sales tax applies to the membership fee",
+      "category": "Policy",
+      "region": "United States",
+      "summary": "Costco membership fees may be subject to sales tax in some states, so the amount charged can be slightly above $65 or $130.",
+      "key_value": "Tax added where applicable",
+      "period": "Checked 2026-12-22",
+      "details": "Costco's Executive membership page notes: 'Please include sales tax in all applicable states.'",
+      "source_url": "https://customerservice.costco.com/app/answers/detail/a_id/1205/~/what-is-an-executive-membership%3F",
+      "verified_at": "2026-12-22",
+      "item_type": "Fee note",
+      "price_or_value": "Fee + applicable sales tax",
+      "eligibility": "All members in states that tax memberships",
+      "valid_until": "Ongoing"
+    },
+    {
+      "id": "costco-korea-reference",
+      "title": "Costco Korea membership fees (reference)",
+      "category": "Global reference",
+      "region": "South Korea",
+      "summary": "For comparison, Costco Korea lists Goldstar at KRW 43,000, Business at KRW 38,000 and Executive at KRW 86,000 per year; the Korean Executive 2% reward is capped at KRW 1.2 million a year.",
+      "key_value": "KRW 43,000 Goldstar / KRW 86,000 Executive",
+      "period": "Checked 2026-12-22",
+      "details": "Source: Costco Korea membership FAQ (costco.co.kr). Upgrade from Goldstar costs KRW 43,000; from Business KRW 48,000.",
+      "source_url": "https://www.costco.co.kr/faq/executiveMember",
+      "verified_at": "2026-12-22",
+      "item_type": "Annual fee",
+      "price_or_value": "Goldstar KRW 43,000 · Business KRW 38,000 · Executive KRW 86,000",
+      "eligibility": "Korean Costco membership",
+      "valid_until": "Ongoing (2026)"
+    }
+  ]
+}
