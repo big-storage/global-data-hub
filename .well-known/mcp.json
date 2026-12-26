@@ -4,7 +4,7 @@
   "display_name": "Global Data Hub — Verified, machine-readable data for global AI assistants and developers",
   "description": "Free, key-less JSON dataset hub with verified global reference data: 30 datasets, 923 items. Every item carries source_url and verified_at; no personal data, no dummy rows.",
   "version": "1.0",
-  "generated_at": "2026-12-26T10:52:35+09:00",
+  "generated_at": "2026-12-27T05:54:34+09:00",
   "homepage": "https://big-storage.github.io/global-data-hub/",
   "language": "en",
   "protocols": [

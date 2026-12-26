@@ -87,7 +87,7 @@ curl -s "https://kr-global-data-hub-api3.p.rapidapi.com/v1/datasets/http-status-
 | 29 | `shipping-carrier-limits` | Parcel Size, Weight & Surcharge Limits Compared — USPS, UPS, FedEx & DHL Express (2026–2027) | 17 | 2026-12-23 |
 | 30 | `email-sender-requirements` | Email Authentication & Bulk Sender Requirements — SPF, DKIM, DMARC, Gmail 5,000/Day Rules & One-Click Unsubscribe (2026) | 16 | 2026-12-23 |
 
-**Total: 30 datasets · 923 items** (built 2026-12-26T10:52:35+09:00).
+**Total: 30 datasets · 923 items** (built 2026-12-27T05:54:34+09:00).
 <!-- DATASETS-TABLE:END -->
 
 Every row in every dataset carries `source_url` and `verified_at`. No personal data, no dummy rows.
