@@ -58,6 +58,8 @@ pre code{background:none;padding:0}
 .btn{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:7px 12px;font-size:13px;font-weight:600}
 .btn.alt{background:var(--panel);color:var(--accent);border:1px solid var(--line)}
 .btn:hover{text-decoration:none;opacity:.92}
+.calc-list{margin:6px 0 0;padding-left:20px;display:grid;gap:6px;font-size:14px;line-height:1.45}
+.calc-list li a{font-weight:600}
 .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
 .toolbar input[type=search]{flex:1 1 260px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
 .toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
@@ -473,7 +475,20 @@ curl -s https://big-storage.github.io/global-data-hub/api/v1/history/2026-12-22/
 <details class="faq"><summary>How fresh is the data?</summary><p>Each dataset shows its updated_at timestamp and every item has its own verified_at date. A light daily script checks official public feeds (FDA openFDA, CPSC) and records snapshot history under /api/v1/history/{YYYY-MM-DD}/{slug}.json. Re-check the linked source before relying on a specific price or rule.</p></details>
 <details class="faq"><summary>Is there any personal data or made-up sample data?</summary><p>No. The hub contains only public facts from official or primary sources. There are no dummy rows, no invented figures and no personal information.</p></details>
 
-<p style="margin-top:22px;color:var(--sub);font-size:13.5px">Looking for calculators and how-to guides (mortgage, 401(k), tax brackets, unit converters)? See <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a>.</p>
+<section id="calculators" class="panel">
+  <h2 style="margin:0 0 4px;font-size:20px">Free Interactive Calculators</h2>
+  <p style="margin:0 0 6px;color:var(--sub);font-size:13.5px">From our sister site <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a> — free, no sign-up. The 2027 tax, 401(k), IRA, HSA/FSA, Social Security and Medicare limits match the verified figures in the <a href="https://big-storage.github.io/global-data-hub/datasets/us-irs-tax-retirement-limits/">US IRS Tax Brackets, 401(k)/IRA Limits &amp; Standard Deduction</a> dataset.</p>
+  <ul class="calc-list">
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-tax-brackets-take-home-calculator.html" rel="noopener" target="_blank">2027 Tax Brackets &amp; Take-Home Pay Calculator</a> — 2027 federal tax brackets, standard deduction, FICA and estimated take-home pay.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-401k-contribution-limit-calculator.html" rel="noopener" target="_blank">2027 401(k) Contribution Limit Calculator</a> — 401(k)/403(b) employee and catch-up limits and employer match math for 2027.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-ira-roth-phase-out-calculator.html" rel="noopener" target="_blank">2027 IRA &amp; Roth IRA Phase-Out Calculator</a> — IRA and Roth IRA contribution limits and MAGI phase-out ranges for 2027.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-social-security-cola-calculator.html" rel="noopener" target="_blank">2027 Social Security COLA Calculator</a> — Cost-of-living adjustment and estimated benefit increase for 2027.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-hsa-fsa-contribution-limit-calculator.html" rel="noopener" target="_blank">2027 HSA &amp; FSA Contribution Limit Calculator</a> — HSA and FSA contribution limits, catch-up amounts and high-deductible plan thresholds.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-medicare-part-b-irmaa-calculator.html" rel="noopener" target="_blank">2027 Medicare Part B &amp; IRMAA Calculator</a> — Medicare Part B premium and IRMAA income-related surcharges for 2027.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-standard-vs-itemized-deduction-calculator.html" rel="noopener" target="_blank">2027 Standard vs Itemized Deduction Calculator</a> — Compare the 2027 standard deduction with itemizing your deductions.</li>
+  </ul>
+  <p style="margin:8px 0 0;font-size:13px"><a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">All free calculators &amp; guides on Quick Utility Tools →</a></p>
+</section>
 </div></main>
 <footer><div class="wrap">
   <p><strong>Global Data Hub</strong> — facts verified against official sources; every item carries <code>source_url</code> and <code>verified_at</code>. No personal data. Re-check the linked source before acting on a price or rule.</p>

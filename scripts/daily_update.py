@@ -294,12 +294,62 @@ def git(*args):
     return subprocess.run(["git", *args], cwd=str(ROOT), capture_output=True, text=True)
 
 
+INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
+SITE_BASE = "https://big-storage.github.io/global-data-hub"
+SITE_HOST = "big-storage.github.io"
+INDEXNOW_CORE_PATHS = [
+    "", "llms.txt", "llms-full.txt", "openapi.json", "sitemap.xml", "robots.txt",
+    "api/v1/manifest.json", ".well-known/ai-plugin.json", ".well-known/mcp.json",
+]
+
+
+def submit_indexnow(changed_slugs=()):
+    """Submit changed URLs to IndexNow (Bing, ChatGPT Search, Copilot, etc.). Never raises.
+
+    GitHub Pages project sites cannot host a file at the host root, so send keyLocation (= {SITE_BASE}/{key}.txt).
+    """
+    cfg_path = ROOT / "config" / "indexnow.json"
+    if not cfg_path.exists():
+        return {"status": "skipped", "reason": "config/indexnow.json missing"}
+    try:
+        cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        return {"status": "skipped", "reason": f"config error: {e}"}
+    key = str(cfg.get("key", "")).strip()
+    if cfg.get("enabled") is False or not re.fullmatch(r"[A-Za-z0-9-]{8,128}", key):
+        return {"status": "skipped", "reason": "key missing/disabled"}
+    key_location = str(cfg.get("key_location") or f"{SITE_BASE}/{key}.txt")
+    paths = list(INDEXNOW_CORE_PATHS)
+    for slug in changed_slugs:
+        paths += [f"datasets/{slug}/", f"api/v1/{slug}.json", f"data/{slug}.csv"]
+    urls = [f"{SITE_BASE}/{p}" for p in paths]
+    payload = {"host": SITE_HOST, "key": key, "keyLocation": key_location, "urlList": urls}
+    req = urllib.request.Request(
+        INDEXNOW_ENDPOINT,
+        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": UA},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return {"submitted": len(urls), "status": r.status, "key_location": key_location}
+    except urllib.error.HTTPError as e:
+        try:
+            body = e.read().decode("utf-8", "replace")[:300]
+        except Exception:  # noqa: BLE001
+            body = ""
+        return {"submitted": len(urls), "status": e.code, "error": body, "key_location": key_location}
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        return {"submitted": len(urls), "status": "error", "error": str(e)[:200], "key_location": key_location}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="fetch and rebuild but do not commit/push")
     ap.add_argument("--no-push", action="store_true")
     ap.add_argument("--date", default=now_kst().strftime("%Y-%m-%d"))
     ap.add_argument("--skip-watch", action="store_true")
+    ap.add_argument("--no-indexnow", action="store_true", help="skip the IndexNow submission")
     args = ap.parse_args()
 
     cfg = json.loads(CFG_PATH.read_text(encoding="utf-8"))
@@ -341,6 +391,10 @@ def main():
         print("push failed:", p.stderr.strip()[:400], file=sys.stderr)
         return 1
     print("pushed")
+    if not args.no_indexnow:
+        changed_slugs = ["fda-cpsc-recalls"] if added else []
+        res = submit_indexnow(changed_slugs)
+        print("indexnow:", json.dumps(res, ensure_ascii=False))
     return 0
 
 

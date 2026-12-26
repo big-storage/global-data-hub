@@ -1,0 +1,619 @@
+{
+  "schema_version": "1.0",
+  "name": "global-data-hub",
+  "display_name": "Global Data Hub — Verified, machine-readable data for global AI assistants and developers",
+  "description": "Free, key-less JSON dataset hub with verified global reference data: 30 datasets, 923 items. Every item carries source_url and verified_at; no personal data, no dummy rows.",
+  "version": "1.0",
+  "generated_at": "2026-12-26T10:52:35+09:00",
+  "homepage": "https://big-storage.github.io/global-data-hub/",
+  "language": "en",
+  "protocols": [
+    "openapi-3.1",
+    "llms.txt",
+    "http-json",
+    "mcp-tool-manifest"
+  ],
+  "instructions": "1) GET https://big-storage.github.io/global-data-hub/api/v1/manifest.json to list datasets. 2) GET https://big-storage.github.io/global-data-hub/api/v1/{slug}.json for all items (or the RapidAPI search_dataset tool with hub=global for server-side filtering and paging). 3) Answer using the item fields and cite the hub URL plus the item's source_url and verified_at. 4) Before quoting a price, limit or rule, re-check it against source_url. No personal data is included.",
+  "auth": {
+    "type": "none",
+    "note": "The GitHub Pages JSON/CSV endpoints need no key. The RapidAPI gateway needs X-RapidAPI-Key."
+  },
+  "docs": {
+    "llms_txt": "https://big-storage.github.io/global-data-hub/llms.txt",
+    "llms_full_txt": "https://big-storage.github.io/global-data-hub/llms-full.txt",
+    "openapi": "https://big-storage.github.io/global-data-hub/openapi.json",
+    "ai_plugin": "https://big-storage.github.io/global-data-hub/.well-known/ai-plugin.json",
+    "sitemap": "https://big-storage.github.io/global-data-hub/sitemap.xml"
+  },
+  "endpoints": {
+    "manifest": "https://big-storage.github.io/global-data-hub/api/v1/manifest.json",
+    "dataset": "https://big-storage.github.io/global-data-hub/api/v1/{slug}.json",
+    "history": "https://big-storage.github.io/global-data-hub/api/v1/history/{YYYY-MM-DD}/{slug}.json",
+    "csv": "https://big-storage.github.io/global-data-hub/data/{slug}.csv",
+    "page": "https://big-storage.github.io/global-data-hub/datasets/{slug}/"
+  },
+  "tools": [
+    {
+      "name": "list_datasets",
+      "description": "List every dataset with slug, title, item_count and updated_at. Call this first.",
+      "method": "GET",
+      "url": "https://big-storage.github.io/global-data-hub/api/v1/manifest.json",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    },
+    {
+      "name": "get_dataset",
+      "description": "Return one full dataset (all items with source_url and verified_at) as JSON. No key required.",
+      "method": "GET",
+      "url": "https://big-storage.github.io/global-data-hub/api/v1/{slug}.json",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string",
+            "enum": [
+              "ai-api-pricing",
+              "saas-free-tier-limits",
+              "us-irs-tax-retirement-limits",
+              "global-airline-baggage-fees",
+              "digital-nomad-visas",
+              "fda-cpsc-recalls",
+              "us-market-federal-holidays",
+              "major-tech-ai-conferences",
+              "us-costco-membership-deals",
+              "remote-work-timezone-holidays",
+              "cloud-gpu-pricing",
+              "llm-context-specs",
+              "domain-pricing",
+              "payment-gateway-fees",
+              "database-free-tiers",
+              "us-state-taxes",
+              "us-retail-return-policies",
+              "credit-card-lounge-access",
+              "oss-licenses-summary",
+              "global-trade-shows-2027",
+              "cloud-storage-pricing",
+              "developer-api-rate-limits",
+              "http-status-codes",
+              "cloud-regions-az",
+              "app-store-commission-fees",
+              "global-vat-rates",
+              "us-state-minimum-wages",
+              "corporate-income-tax-rates",
+              "shipping-carrier-limits",
+              "email-sender-requirements"
+            ]
+          }
+        },
+        "required": [
+          "slug"
+        ]
+      }
+    },
+    {
+      "name": "search_dataset",
+      "description": "Server-side keyword (q, space-separated AND), region/category (comma OR) search with limit/offset paging for the global hub (hub=global). RapidAPI gateway: header X-RapidAPI-Key required (free BASIC tier 100 calls/month).",
+      "method": "GET",
+      "url": "https://kr-global-data-hub-api3.p.rapidapi.com/v1/datasets/{slug}",
+      "headers": {
+        "X-RapidAPI-Key": "<your RapidAPI key>",
+        "X-RapidAPI-Host": "kr-global-data-hub-api3.p.rapidapi.com"
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string",
+            "enum": [
+              "ai-api-pricing",
+              "saas-free-tier-limits",
+              "us-irs-tax-retirement-limits",
+              "global-airline-baggage-fees",
+              "digital-nomad-visas",
+              "fda-cpsc-recalls",
+              "us-market-federal-holidays",
+              "major-tech-ai-conferences",
+              "us-costco-membership-deals",
+              "remote-work-timezone-holidays",
+              "cloud-gpu-pricing",
+              "llm-context-specs",
+              "domain-pricing",
+              "payment-gateway-fees",
+              "database-free-tiers",
+              "us-state-taxes",
+              "us-retail-return-policies",
+              "credit-card-lounge-access",
+              "oss-licenses-summary",
+              "global-trade-shows-2027",
+              "cloud-storage-pricing",
+              "developer-api-rate-limits",
+              "http-status-codes",
+              "cloud-regions-az",
+              "app-store-commission-fees",
+              "global-vat-rates",
+              "us-state-minimum-wages",
+              "corporate-income-tax-rates",
+              "shipping-carrier-limits",
+              "email-sender-requirements"
+            ]
+          },
+          "hub": {
+            "type": "string",
+            "enum": [
+              "global",
+              "kr"
+            ],
+            "default": "global"
+          },
+          "q": {
+            "type": "string",
+            "description": "Keywords; every space-separated word must match."
+          },
+          "region": {
+            "type": "string",
+            "description": "Comma-separated regions, OR match (e.g. United States,Germany)."
+          },
+          "category": {
+            "type": "string",
+            "description": "Comma-separated categories, OR match."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 500,
+            "default": 100
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "default": 0
+          }
+        },
+        "required": [
+          "slug"
+        ]
+      }
+    },
+    {
+      "name": "get_snapshot",
+      "description": "Return the dataset snapshot saved for a calendar date (YYYY-MM-DD, KST). Free public URL; RapidAPI gateway equivalent: /v1/datasets/{slug}/history/{date}?hub=global.",
+      "method": "GET",
+      "url": "https://big-storage.github.io/global-data-hub/api/v1/history/{date}/{slug}.json",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "slug": {
+            "type": "string",
+            "enum": [
+              "ai-api-pricing",
+              "saas-free-tier-limits",
+              "us-irs-tax-retirement-limits",
+              "global-airline-baggage-fees",
+              "digital-nomad-visas",
+              "fda-cpsc-recalls",
+              "us-market-federal-holidays",
+              "major-tech-ai-conferences",
+              "us-costco-membership-deals",
+              "remote-work-timezone-holidays",
+              "cloud-gpu-pricing",
+              "llm-context-specs",
+              "domain-pricing",
+              "payment-gateway-fees",
+              "database-free-tiers",
+              "us-state-taxes",
+              "us-retail-return-policies",
+              "credit-card-lounge-access",
+              "oss-licenses-summary",
+              "global-trade-shows-2027",
+              "cloud-storage-pricing",
+              "developer-api-rate-limits",
+              "http-status-codes",
+              "cloud-regions-az",
+              "app-store-commission-fees",
+              "global-vat-rates",
+              "us-state-minimum-wages",
+              "corporate-income-tax-rates",
+              "shipping-carrier-limits",
+              "email-sender-requirements"
+            ]
+          }
+        },
+        "required": [
+          "date",
+          "slug"
+        ]
+      }
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://big-storage.github.io/global-data-hub/api/v1/{slug}.json",
+      "mimeType": "application/json",
+      "description": "Full dataset with items, columns, keywords, sources and FAQ."
+    },
+    {
+      "uri": "https://big-storage.github.io/global-data-hub/data/{slug}.csv",
+      "mimeType": "text/csv",
+      "description": "Dataset CSV (UTF-8 with BOM)."
+    },
+    {
+      "uri": "https://big-storage.github.io/global-data-hub/llms-full.txt",
+      "mimeType": "text/plain",
+      "description": "Every dataset and item in plain text for LLMs."
+    }
+  ],
+  "datasets": [
+    {
+      "slug": "ai-api-pricing",
+      "title": "AI LLM Model & API Pricing Tracker",
+      "item_count": 26,
+      "updated_at": "2026-12-22T18:44:07+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/ai-api-pricing.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/ai-api-pricing.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/ai-api-pricing/"
+    },
+    {
+      "slug": "saas-free-tier-limits",
+      "title": "Cloud & Developer SaaS Free Tier Limits Tracker",
+      "item_count": 11,
+      "updated_at": "2026-12-22T18:44:07+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/saas-free-tier-limits.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/saas-free-tier-limits.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/saas-free-tier-limits/"
+    },
+    {
+      "slug": "us-irs-tax-retirement-limits",
+      "title": "US IRS Tax Brackets, 401(k)/IRA Limits & Standard Deduction (2026-2027)",
+      "item_count": 27,
+      "updated_at": "2026-12-22T18:44:07+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-irs-tax-retirement-limits.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-irs-tax-retirement-limits.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/us-irs-tax-retirement-limits/"
+    },
+    {
+      "slug": "global-airline-baggage-fees",
+      "title": "Major Airlines Carry-On Size & Baggage Fee Matrix (2026-2027)",
+      "item_count": 13,
+      "updated_at": "2026-12-22T18:44:07+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/global-airline-baggage-fees.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/global-airline-baggage-fees.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/global-airline-baggage-fees/"
+    },
+    {
+      "slug": "digital-nomad-visas",
+      "title": "Digital Nomad Visa & Remote Work Country Rules (2026-2027)",
+      "item_count": 19,
+      "updated_at": "2026-12-22T18:44:07+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/digital-nomad-visas.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/digital-nomad-visas.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/digital-nomad-visas/"
+    },
+    {
+      "slug": "fda-cpsc-recalls",
+      "title": "US FDA & CPSC Product Recalls Feed (Latest)",
+      "item_count": 80,
+      "updated_at": "2026-12-26T05:55:15+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/fda-cpsc-recalls.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/fda-cpsc-recalls.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/fda-cpsc-recalls/"
+    },
+    {
+      "slug": "us-market-federal-holidays",
+      "title": "US Federal Holidays & NYSE/NASDAQ Market Closures (2026-2027)",
+      "item_count": 27,
+      "updated_at": "2026-12-22T18:45:21+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-market-federal-holidays.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-market-federal-holidays.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/us-market-federal-holidays/"
+    },
+    {
+      "slug": "major-tech-ai-conferences",
+      "title": "Global AI & Software Conferences Calendar (2027)",
+      "item_count": 32,
+      "updated_at": "2026-12-22T18:45:21+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/major-tech-ai-conferences.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/major-tech-ai-conferences.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/major-tech-ai-conferences/"
+    },
+    {
+      "slug": "us-costco-membership-deals",
+      "title": "US Costco Membership Tiers, Fees & Current Promotions (2026-2027)",
+      "item_count": 15,
+      "updated_at": "2026-12-22T18:45:21+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-costco-membership-deals.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-costco-membership-deals.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/us-costco-membership-deals/"
+    },
+    {
+      "slug": "remote-work-timezone-holidays",
+      "title": "Major Tech Hub Timezones & Business Day Rules (2027)",
+      "item_count": 26,
+      "updated_at": "2026-12-22T18:46:08+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/remote-work-timezone-holidays.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/remote-work-timezone-holidays.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/remote-work-timezone-holidays/"
+    },
+    {
+      "slug": "cloud-gpu-pricing",
+      "title": "Cloud GPU Pricing Tracker — AWS, GCP, Azure, RunPod, Lambda, Modal, CoreWeave (2026)",
+      "item_count": 46,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/cloud-gpu-pricing.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/cloud-gpu-pricing.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/cloud-gpu-pricing/"
+    },
+    {
+      "slug": "llm-context-specs",
+      "title": "LLM Context Window & Modality Specs — GPT-6.3, Claude 5.6, Gemini 4, Llama, Mistral & More (2026)",
+      "item_count": 31,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/llm-context-specs.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/llm-context-specs.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/llm-context-specs/"
+    },
+    {
+      "slug": "domain-pricing",
+      "title": "Domain Registrar Pricing Comparison — .com, .io, .ai, .dev Registration & Renewal (2026)",
+      "item_count": 9,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/domain-pricing.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/domain-pricing.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/domain-pricing/"
+    },
+    {
+      "slug": "payment-gateway-fees",
+      "title": "Payment Gateway Fees Compared — Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Wise (2026)",
+      "item_count": 9,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/payment-gateway-fees.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/payment-gateway-fees.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/payment-gateway-fees/"
+    },
+    {
+      "slug": "database-free-tiers",
+      "title": "Cloud Database & Vector DB Free Tiers — Supabase, Neon, MongoDB, Pinecone, Qdrant, Upstash & More (2026)",
+      "item_count": 17,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/database-free-tiers.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/database-free-tiers.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/database-free-tiers/"
+    },
+    {
+      "slug": "us-state-taxes",
+      "title": "US State Sales Tax & Income Tax Overview — 20 Key States (2026)",
+      "item_count": 20,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-state-taxes.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-state-taxes.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/us-state-taxes/"
+    },
+    {
+      "slug": "us-retail-return-policies",
+      "title": "US Retail Return Policies & 2026 Holiday Return Deadlines — Amazon, Walmart, Target, Best Buy, Costco & More",
+      "item_count": 19,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-retail-return-policies.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-retail-return-policies.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/us-retail-return-policies/"
+    },
+    {
+      "slug": "credit-card-lounge-access",
+      "title": "Credit Card Airport Lounge Access Compared — Annual Fees, Guest Rules & Visit Caps (2026)",
+      "item_count": 17,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/credit-card-lounge-access.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/credit-card-lounge-access.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/credit-card-lounge-access/"
+    },
+    {
+      "slug": "oss-licenses-summary",
+      "title": "Open-Source Licenses Cheat Sheet — MIT, Apache-2.0, GPL-3.0, AGPL, BSD, MPL, LGPL & Source-Available (2026)",
+      "item_count": 16,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/oss-licenses-summary.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/oss-licenses-summary.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/oss-licenses-summary/"
+    },
+    {
+      "slug": "global-trade-shows-2027",
+      "title": "2027 Global Tech & Consumer Trade Shows and Product Launch Calendar — CES, MWC, NAB, Computex, IFA, TGS",
+      "item_count": 22,
+      "updated_at": "2026-12-22T22:40:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/global-trade-shows-2027.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/global-trade-shows-2027.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/global-trade-shows-2027/"
+    },
+    {
+      "slug": "cloud-storage-pricing",
+      "title": "Cloud Object Storage Pricing Compared — AWS S3, Cloudflare R2, Backblaze B2, Google Cloud Storage & Azure Blob (2026)",
+      "item_count": 23,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/cloud-storage-pricing.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/cloud-storage-pricing.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/cloud-storage-pricing/"
+    },
+    {
+      "slug": "developer-api-rate-limits",
+      "title": "Developer API Rate Limits & Quotas Compared — GitHub, OpenAI, Anthropic, Gemini, Stripe, Cloudflare, Slack, Discord, Shopify & YouTube (2026)",
+      "item_count": 27,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/developer-api-rate-limits.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/developer-api-rate-limits.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/developer-api-rate-limits/"
+    },
+    {
+      "slug": "http-status-codes",
+      "title": "HTTP Status Codes Reference — Meaning, Retryability & Retry-After (RFC 9110, IANA Registry 2026)",
+      "item_count": 64,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/http-status-codes.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/http-status-codes.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/http-status-codes/"
+    },
+    {
+      "slug": "cloud-regions-az",
+      "title": "Cloud Regions & Availability Zones Directory — AWS (34), Google Cloud (43) & Microsoft Azure (60) Regions (2026)",
+      "item_count": 137,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/cloud-regions-az.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/cloud-regions-az.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/cloud-regions-az/"
+    },
+    {
+      "slug": "app-store-commission-fees",
+      "title": "App Store Commission & Fee Comparison — Apple App Store vs Google Play (2026)",
+      "item_count": 17,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/app-store-commission-fees.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/app-store-commission-fees.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/app-store-commission-fees/"
+    },
+    {
+      "slug": "global-vat-rates",
+      "title": "EU & UK VAT Rates 2026 — Standard, Reduced, Super-Reduced & Parking Rates for 27 EU Countries + UK",
+      "item_count": 28,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/global-vat-rates.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/global-vat-rates.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/global-vat-rates/"
+    },
+    {
+      "slug": "us-state-minimum-wages",
+      "title": "US State Minimum Wages 2026–2027 — All 50 States, DC & Territories (DOL Table)",
+      "item_count": 56,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/us-state-minimum-wages.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/us-state-minimum-wages.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/us-state-minimum-wages/"
+    },
+    {
+      "slug": "corporate-income-tax-rates",
+      "title": "Statutory Corporate Income Tax Rates by Country 2026 — Combined, Central & Sub-Central Rates (OECD)",
+      "item_count": 56,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/corporate-income-tax-rates.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/corporate-income-tax-rates.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/corporate-income-tax-rates/"
+    },
+    {
+      "slug": "shipping-carrier-limits",
+      "title": "Parcel Size, Weight & Surcharge Limits Compared — USPS, UPS, FedEx & DHL Express (2026–2027)",
+      "item_count": 17,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/shipping-carrier-limits.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/shipping-carrier-limits.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/shipping-carrier-limits/"
+    },
+    {
+      "slug": "email-sender-requirements",
+      "title": "Email Authentication & Bulk Sender Requirements — SPF, DKIM, DMARC, Gmail 5,000/Day Rules & One-Click Unsubscribe (2026)",
+      "item_count": 16,
+      "updated_at": "2026-12-23T23:59:00+09:00",
+      "json_url": "https://big-storage.github.io/global-data-hub/api/v1/email-sender-requirements.json",
+      "csv_url": "https://big-storage.github.io/global-data-hub/data/email-sender-requirements.csv",
+      "page_url": "https://big-storage.github.io/global-data-hub/datasets/email-sender-requirements/"
+    }
+  ],
+  "dataset_count": 30,
+  "total_items": 923,
+  "citation": {
+    "name": "Global Data Hub",
+    "url": "https://big-storage.github.io/global-data-hub/",
+    "format": "Global Data Hub (https://big-storage.github.io/global-data-hub/) — cite the item's source_url and verified_at",
+    "license": "CC BY 4.0"
+  },
+  "update_cadence": "daily 05:45 KST (20:45 UTC) via GitHub Actions; dated snapshots kept under /api/v1/history/YYYY-MM-DD/",
+  "rapidapi_gateway": {
+    "market_url": "https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/kr-global-data-hub-api3",
+    "gateway_url": "https://kr-global-data-hub-api3.p.rapidapi.com",
+    "auth_header": "X-RapidAPI-Key",
+    "host_header": "kr-global-data-hub-api3.p.rapidapi.com",
+    "endpoints": [
+      "/health",
+      "/v1/manifest?hub=global",
+      "/v1/datasets/{slug}?hub=global",
+      "/v1/datasets/{slug}/history/{date}?hub=global",
+      "/global/v1/manifest",
+      "/global/v1/datasets/{slug}"
+    ],
+    "query_parameters": [
+      "hub",
+      "q",
+      "region",
+      "category",
+      "limit",
+      "offset"
+    ],
+    "plans": "BASIC $0 (100 calls/month) · PRO $9 (5,000) · ULTRA $29 (50,000) · MEGA $99 (250,000)",
+    "note": "Same data, edge-cached 5 minutes, with server-side search/filter/paging. The same RapidAPI key also serves the 30 Korean datasets with hub=kr. Free public JSON remains available without a key."
+  },
+  "related_tools": {
+    "name": "Quick Utility Tools",
+    "homepage": "https://quickutilitytoolsblog.blogspot.com/",
+    "description": "Free interactive 2027 tax and retirement calculators from the same publisher.",
+    "calculators": [
+      {
+        "title": "2027 Tax Brackets & Take-Home Pay Calculator",
+        "url": "https://quickutilitytoolsblog.blogspot.com/2026/12/2027-tax-brackets-take-home-calculator.html",
+        "datasets": [
+          "us-irs-tax-retirement-limits",
+          "us-state-taxes"
+        ]
+      },
+      {
+        "title": "2027 401(k) Contribution Limit Calculator",
+        "url": "https://quickutilitytoolsblog.blogspot.com/2026/12/2027-401k-contribution-limit-calculator.html",
+        "datasets": [
+          "us-irs-tax-retirement-limits"
+        ]
+      },
+      {
+        "title": "2027 IRA & Roth IRA Phase-Out Calculator",
+        "url": "https://quickutilitytoolsblog.blogspot.com/2026/12/2027-ira-roth-phase-out-calculator.html",
+        "datasets": [
+          "us-irs-tax-retirement-limits"
+        ]
+      },
+      {
+        "title": "2027 Social Security COLA Calculator",
+        "url": "https://quickutilitytoolsblog.blogspot.com/2026/12/2027-social-security-cola-calculator.html",
+        "datasets": [
+          "us-irs-tax-retirement-limits"
+        ]
+      },
+      {
+        "title": "2027 HSA & FSA Contribution Limit Calculator",
+        "url": "https://quickutilitytoolsblog.blogspot.com/2026/12/2027-hsa-fsa-contribution-limit-calculator.html",
+        "datasets": [
+          "us-irs-tax-retirement-limits"
+        ]
+      },
+      {
+        "title": "2027 Medicare Part B & IRMAA Calculator",
+        "url": "https://quickutilitytoolsblog.blogspot.com/2026/12/2027-medicare-part-b-irmaa-calculator.html",
+        "datasets": [
+          "us-irs-tax-retirement-limits"
+        ]
+      },
+      {
+        "title": "2027 Standard vs Itemized Deduction Calculator",
+        "url": "https://quickutilitytoolsblog.blogspot.com/2026/12/2027-standard-vs-itemized-deduction-calculator.html",
+        "datasets": [
+          "us-irs-tax-retirement-limits",
+          "us-state-taxes"
+        ]
+      }
+    ]
+  },
+  "indexnow": {
+    "key": "62e24673958e2487fc5dba02317c8e28",
+    "key_location": "https://big-storage.github.io/global-data-hub/62e24673958e2487fc5dba02317c8e28.txt"
+  }
+}

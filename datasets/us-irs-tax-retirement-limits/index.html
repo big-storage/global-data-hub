@@ -58,6 +58,8 @@ pre code{background:none;padding:0}
 .btn{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:7px 12px;font-size:13px;font-weight:600}
 .btn.alt{background:var(--panel);color:var(--accent);border:1px solid var(--line)}
 .btn:hover{text-decoration:none;opacity:.92}
+.calc-list{margin:6px 0 0;padding-left:20px;display:grid;gap:6px;font-size:14px;line-height:1.45}
+.calc-list li a{font-weight:600}
 .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
 .toolbar input[type=search]{flex:1 1 260px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
 .toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
@@ -209,7 +211,20 @@ console.log(data.item_count, data.items.map(i =&gt; i.title).slice(0, 5));</code
 <details class="faq"><summary>What is the standard deduction for 2027?</summary><p>For tax year 2027 the standard deduction is $33,200 for married couples filing jointly, $16,600 for single filers and married individuals filing separately, and $24,925 for heads of household. Tax year 2026 amounts are $32,200, $16,100 and $24,150 respectively.</p></details>
 <details class="faq"><summary>When do the 2027 tax brackets start?</summary><p>The 2027 brackets apply to income earned from January 1, 2027 and are used when filing the 2027 return in 2028. For single filers, the 37% top rate starts above $661,375; for married filing jointly, above $793,650. 2026 income still uses the 2026 tables ($640,600 single / $768,700 joint for the 37% bracket).</p></details>
 <details class="faq"><summary>What are the 2027 HSA limits?</summary><p>For calendar year 2027, the HSA contribution limit is $4,500 for self-only HDHP coverage and $9,000 for family coverage, plus a $1,000 catch-up for those 55+. HDHP minimum deductibles are $1,750 self-only and $3,500 family; out-of-pocket maximums are $8,700 and $17,400.</p></details>
-<p style="margin-top:22px;color:var(--sub);font-size:13.5px">Related free calculators (mortgage, 401(k), tax, unit conversion): <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a></p>
+<section id="calculators" class="panel">
+  <h2 style="margin:0 0 4px;font-size:20px">Free Interactive Calculators</h2>
+  <p style="margin:0 0 6px;color:var(--sub);font-size:13.5px">From our sister site <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a> — free, no sign-up. The 2027 tax, 401(k), IRA, HSA/FSA, Social Security and Medicare limits match the verified figures in the <a href="https://big-storage.github.io/global-data-hub/datasets/us-irs-tax-retirement-limits/">US IRS Tax Brackets, 401(k)/IRA Limits &amp; Standard Deduction</a> dataset.</p>
+  <ul class="calc-list">
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-tax-brackets-take-home-calculator.html" rel="noopener" target="_blank">2027 Tax Brackets &amp; Take-Home Pay Calculator</a> — 2027 federal tax brackets, standard deduction, FICA and estimated take-home pay.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-401k-contribution-limit-calculator.html" rel="noopener" target="_blank">2027 401(k) Contribution Limit Calculator</a> — 401(k)/403(b) employee and catch-up limits and employer match math for 2027.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-ira-roth-phase-out-calculator.html" rel="noopener" target="_blank">2027 IRA &amp; Roth IRA Phase-Out Calculator</a> — IRA and Roth IRA contribution limits and MAGI phase-out ranges for 2027.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-social-security-cola-calculator.html" rel="noopener" target="_blank">2027 Social Security COLA Calculator</a> — Cost-of-living adjustment and estimated benefit increase for 2027.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-hsa-fsa-contribution-limit-calculator.html" rel="noopener" target="_blank">2027 HSA &amp; FSA Contribution Limit Calculator</a> — HSA and FSA contribution limits, catch-up amounts and high-deductible plan thresholds.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-medicare-part-b-irmaa-calculator.html" rel="noopener" target="_blank">2027 Medicare Part B &amp; IRMAA Calculator</a> — Medicare Part B premium and IRMAA income-related surcharges for 2027.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-standard-vs-itemized-deduction-calculator.html" rel="noopener" target="_blank">2027 Standard vs Itemized Deduction Calculator</a> — Compare the 2027 standard deduction with itemizing your deductions.</li>
+  </ul>
+  <p style="margin:8px 0 0;font-size:13px"><a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">All free calculators &amp; guides on Quick Utility Tools →</a></p>
+</section>
 </div></main>
 <script>
 (function(){

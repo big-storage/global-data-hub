@@ -1,45 +1,111 @@
 # Global Data Hub
 
-Verified, machine-readable datasets for global AI assistants and developers — 100% English, static HTML with pure-HTML tables, JSON API, CSV, OpenAPI 3.1, `llms.txt` and dated snapshots.
+Verified, machine-readable datasets for global AI assistants and developers — 100% English, static HTML with plain-HTML tables, JSON API, CSV, OpenAPI 3.1, `llms.txt` and dated snapshots. **30 datasets · 923 items**, refreshed daily at 05:45 KST (20:45 UTC).
 
 **Live site:** https://big-storage.github.io/global-data-hub/
+**AI / LLM index:** [llms.txt](https://big-storage.github.io/global-data-hub/llms.txt) · [llms-full.txt](https://big-storage.github.io/global-data-hub/llms-full.txt) · [.well-known/ai-plugin.json](https://big-storage.github.io/global-data-hub/.well-known/ai-plugin.json) · [.well-known/mcp.json](https://big-storage.github.io/global-data-hub/.well-known/mcp.json)
+**API spec:** [openapi.json](https://big-storage.github.io/global-data-hub/openapi.json) (OpenAPI 3.1) · [api/v1/manifest.json](https://big-storage.github.io/global-data-hub/api/v1/manifest.json)
+**RapidAPI (managed, $0 tier + paid plans):** [KR & Global Data Hub API](https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/kr-global-data-hub-api3) — the same data with server-side search, filters, pagination and dated history; pass `hub=global` for this hub. BASIC $0 (100 calls/month) · PRO $9 (5,000) · ULTRA $29 (50,000) · MEGA $99 (250,000).
+
+**Keywords:** `global data api` `json api` `datasets` `open data` `ai agent data` `llm ready` `llms-txt` `mcp` `openapi` `csv` `developer tools` `public data` `automation` `ai api pricing` `llm context window` `cloud gpu pricing` `saas free tier limits` `api rate limits` `http status codes` `us tax brackets` `401k limits` `vat rates` `minimum wage` `corporate tax` `airline baggage fees` `digital nomad visas` `product recalls` `public holidays` `공공데이터` `데이터 API` `해외 데이터` `영문 데이터`
+
+## Quick start (curl / Python)
+
+The free JSON and CSV endpoints need no key. Replace `{slug}` with any slug from the table below.
+
+```bash
+# 1) List all datasets (30 datasets / 923 items)
+curl -s https://big-storage.github.io/global-data-hub/api/v1/manifest.json
+
+# 2) Full dataset JSON
+curl -s https://big-storage.github.io/global-data-hub/api/v1/ai-api-pricing.json
+
+# 3) CSV download
+curl -s -o http-status-codes.csv https://big-storage.github.io/global-data-hub/data/http-status-codes.csv
+
+# 4) Dated snapshot
+curl -s https://big-storage.github.io/global-data-hub/api/v1/history/2026-12-26/fda-cpsc-recalls.json
+```
+
+```python
+import json, urllib.request
+
+BASE = "https://big-storage.github.io/global-data-hub"
+
+def get(path):
+    with urllib.request.urlopen(f"{BASE}{path}", timeout=20) as r:
+        return json.load(r)
+
+manifest = get("/api/v1/manifest.json")        # 30 datasets / 923 items
+ds = get("/api/v1/ai-api-pricing.json")         # any slug from manifest["datasets"]
+for item in ds["items"][:3]:
+    print(item["title"], "|", item["key_value"], "|", item["source_url"], item["verified_at"])
+```
+
+RapidAPI subscription key (`X-RapidAPI-Key`) adds server-side search (`q`), region/category filters and paging:
+
+```bash
+curl -s "https://kr-global-data-hub-api3.p.rapidapi.com/v1/datasets/http-status-codes?hub=global&q=retry&limit=5" \
+  -H "X-RapidAPI-Key: $RAPIDAPI_KEY" -H "X-RapidAPI-Host: kr-global-data-hub-api3.p.rapidapi.com"
+```
 
 ## Datasets (30)
 
-| # | Slug | Title | Items |
-|---|------|-------|------:|
-| 1 | `ai-api-pricing` | AI LLM Model & API Pricing Tracker | 26 |
-| 2 | `saas-free-tier-limits` | Cloud & Developer SaaS Free Tier Limits Tracker | 11 |
-| 3 | `us-irs-tax-retirement-limits` | US IRS Tax Brackets, 401(k)/IRA Limits & Standard Deduction (2026-2027) | 27 |
-| 4 | `global-airline-baggage-fees` | Major Airlines Carry-On Size & Baggage Fee Matrix (2026-2027) | 13 |
-| 5 | `digital-nomad-visas` | Digital Nomad Visa & Remote Work Country Rules (2026-2027) | 19 |
-| 6 | `fda-cpsc-recalls` | US FDA & CPSC Product Recalls Feed (Latest) | 80 |
-| 7 | `us-market-federal-holidays` | US Federal Holidays & NYSE/NASDAQ Market Closures (2026-2027) | 27 |
-| 8 | `major-tech-ai-conferences` | Global AI & Software Conferences Calendar (2027) | 32 |
-| 9 | `us-costco-membership-deals` | US Costco Membership Tiers, Fees & Current Promotions (2026-2027) | 15 |
-| 10 | `remote-work-timezone-holidays` | Major Tech Hub Timezones & Business Day Rules (2027) | 26 |
-| 11 | `cloud-gpu-pricing` | Cloud GPU Pricing Tracker — AWS, GCP, Azure, RunPod, Lambda, Modal, CoreWeave (2026) | 46 |
-| 12 | `llm-context-specs` | LLM Context Window & Modality Specs — GPT-6.3, Claude 5.6, Gemini 4, Llama, Mistral & More (2026) | 31 |
-| 13 | `domain-pricing` | Domain Registrar Pricing Comparison — .com, .io, .ai, .dev Registration & Renewal (2026) | 9 |
-| 14 | `payment-gateway-fees` | Payment Gateway Fees Compared — Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Wise (2026) | 9 |
-| 15 | `database-free-tiers` | Cloud Database & Vector DB Free Tiers — Supabase, Neon, MongoDB, Pinecone, Qdrant, Upstash & More (2026) | 17 |
-| 16 | `us-state-taxes` | US State Sales Tax & Income Tax Overview — 20 Key States (2026) | 20 |
-| 17 | `us-retail-return-policies` | US Retail Return Policies & 2026 Holiday Return Deadlines — Amazon, Walmart, Target, Best Buy, Costco & More | 19 |
-| 18 | `credit-card-lounge-access` | Credit Card Airport Lounge Access Compared — Annual Fees, Guest Rules & Visit Caps (2026) | 17 |
-| 19 | `oss-licenses-summary` | Open-Source Licenses Cheat Sheet — MIT, Apache-2.0, GPL-3.0, AGPL, BSD, MPL, LGPL & Source-Available (2026) | 16 |
-| 20 | `global-trade-shows-2027` | 2027 Global Tech & Consumer Trade Shows and Product Launch Calendar — CES, MWC, NAB, Computex, IFA, TGS | 22 |
-| 21 | `cloud-storage-pricing` | Cloud Object Storage Pricing Compared — AWS S3, Cloudflare R2, Backblaze B2, Google Cloud Storage & Azure Blob (2026) | 23 |
-| 22 | `developer-api-rate-limits` | Developer API Rate Limits & Quotas Compared — GitHub, OpenAI, Anthropic, Gemini, Stripe, Cloudflare, Slack, Discord, Shopify & YouTube (2026) | 27 |
-| 23 | `http-status-codes` | HTTP Status Codes Reference — Meaning, Retryability & Retry-After (RFC 9110, IANA Registry 2026) | 64 |
-| 24 | `cloud-regions-az` | Cloud Regions & Availability Zones Directory — AWS (34), Google Cloud (43) & Microsoft Azure (60) Regions (2026) | 137 |
-| 25 | `app-store-commission-fees` | App Store Commission & Fee Comparison — Apple App Store vs Google Play (2026) | 17 |
-| 26 | `global-vat-rates` | EU & UK VAT Rates 2026 — Standard, Reduced, Super-Reduced & Parking Rates for 27 EU Countries + UK | 28 |
-| 27 | `us-state-minimum-wages` | US State Minimum Wages 2026–2027 — All 50 States, DC & Territories (DOL Table) | 56 |
-| 28 | `corporate-income-tax-rates` | Statutory Corporate Income Tax Rates by Country 2026 — Combined, Central & Sub-Central Rates (OECD) | 56 |
-| 29 | `shipping-carrier-limits` | Parcel Size, Weight & Surcharge Limits Compared — USPS, UPS, FedEx & DHL Express (2026–2027) | 17 |
-| 30 | `email-sender-requirements` | Email Authentication & Bulk Sender Requirements — SPF, DKIM, DMARC, Gmail 5,000/Day Rules & One-Click Unsubscribe (2026) | 16 |
+<!-- DATASETS-TABLE:START -->
+<!-- This table is regenerated by scripts/build_site.py on every build. Do not edit by hand. -->
 
-Total: 923 items across 30 datasets, each with `source_url` and `verified_at`. No personal data, no dummy rows.
+| # | slug | Dataset | Items | Updated |
+|---:|---|---|---:|---|
+| 1 | `ai-api-pricing` | AI LLM Model & API Pricing Tracker | 26 | 2026-12-22 |
+| 2 | `saas-free-tier-limits` | Cloud & Developer SaaS Free Tier Limits Tracker | 11 | 2026-12-22 |
+| 3 | `us-irs-tax-retirement-limits` | US IRS Tax Brackets, 401(k)/IRA Limits & Standard Deduction (2026-2027) | 27 | 2026-12-22 |
+| 4 | `global-airline-baggage-fees` | Major Airlines Carry-On Size & Baggage Fee Matrix (2026-2027) | 13 | 2026-12-22 |
+| 5 | `digital-nomad-visas` | Digital Nomad Visa & Remote Work Country Rules (2026-2027) | 19 | 2026-12-22 |
+| 6 | `fda-cpsc-recalls` | US FDA & CPSC Product Recalls Feed (Latest) | 80 | 2026-12-26 |
+| 7 | `us-market-federal-holidays` | US Federal Holidays & NYSE/NASDAQ Market Closures (2026-2027) | 27 | 2026-12-22 |
+| 8 | `major-tech-ai-conferences` | Global AI & Software Conferences Calendar (2027) | 32 | 2026-12-22 |
+| 9 | `us-costco-membership-deals` | US Costco Membership Tiers, Fees & Current Promotions (2026-2027) | 15 | 2026-12-22 |
+| 10 | `remote-work-timezone-holidays` | Major Tech Hub Timezones & Business Day Rules (2027) | 26 | 2026-12-22 |
+| 11 | `cloud-gpu-pricing` | Cloud GPU Pricing Tracker — AWS, GCP, Azure, RunPod, Lambda, Modal, CoreWeave (2026) | 46 | 2026-12-22 |
+| 12 | `llm-context-specs` | LLM Context Window & Modality Specs — GPT-6.3, Claude 5.6, Gemini 4, Llama, Mistral & More (2026) | 31 | 2026-12-22 |
+| 13 | `domain-pricing` | Domain Registrar Pricing Comparison — .com, .io, .ai, .dev Registration & Renewal (2026) | 9 | 2026-12-22 |
+| 14 | `payment-gateway-fees` | Payment Gateway Fees Compared — Stripe, PayPal, Paddle, Lemon Squeezy, Gumroad, Square, Wise (2026) | 9 | 2026-12-22 |
+| 15 | `database-free-tiers` | Cloud Database & Vector DB Free Tiers — Supabase, Neon, MongoDB, Pinecone, Qdrant, Upstash & More (2026) | 17 | 2026-12-22 |
+| 16 | `us-state-taxes` | US State Sales Tax & Income Tax Overview — 20 Key States (2026) | 20 | 2026-12-22 |
+| 17 | `us-retail-return-policies` | US Retail Return Policies & 2026 Holiday Return Deadlines — Amazon, Walmart, Target, Best Buy, Costco & More | 19 | 2026-12-22 |
+| 18 | `credit-card-lounge-access` | Credit Card Airport Lounge Access Compared — Annual Fees, Guest Rules & Visit Caps (2026) | 17 | 2026-12-22 |
+| 19 | `oss-licenses-summary` | Open-Source Licenses Cheat Sheet — MIT, Apache-2.0, GPL-3.0, AGPL, BSD, MPL, LGPL & Source-Available (2026) | 16 | 2026-12-22 |
+| 20 | `global-trade-shows-2027` | 2027 Global Tech & Consumer Trade Shows and Product Launch Calendar — CES, MWC, NAB, Computex, IFA, TGS | 22 | 2026-12-22 |
+| 21 | `cloud-storage-pricing` | Cloud Object Storage Pricing Compared — AWS S3, Cloudflare R2, Backblaze B2, Google Cloud Storage & Azure Blob (2026) | 23 | 2026-12-23 |
+| 22 | `developer-api-rate-limits` | Developer API Rate Limits & Quotas Compared — GitHub, OpenAI, Anthropic, Gemini, Stripe, Cloudflare, Slack, Discord, Shopify & YouTube (2026) | 27 | 2026-12-23 |
+| 23 | `http-status-codes` | HTTP Status Codes Reference — Meaning, Retryability & Retry-After (RFC 9110, IANA Registry 2026) | 64 | 2026-12-23 |
+| 24 | `cloud-regions-az` | Cloud Regions & Availability Zones Directory — AWS (34), Google Cloud (43) & Microsoft Azure (60) Regions (2026) | 137 | 2026-12-23 |
+| 25 | `app-store-commission-fees` | App Store Commission & Fee Comparison — Apple App Store vs Google Play (2026) | 17 | 2026-12-23 |
+| 26 | `global-vat-rates` | EU & UK VAT Rates 2026 — Standard, Reduced, Super-Reduced & Parking Rates for 27 EU Countries + UK | 28 | 2026-12-23 |
+| 27 | `us-state-minimum-wages` | US State Minimum Wages 2026–2027 — All 50 States, DC & Territories (DOL Table) | 56 | 2026-12-23 |
+| 28 | `corporate-income-tax-rates` | Statutory Corporate Income Tax Rates by Country 2026 — Combined, Central & Sub-Central Rates (OECD) | 56 | 2026-12-23 |
+| 29 | `shipping-carrier-limits` | Parcel Size, Weight & Surcharge Limits Compared — USPS, UPS, FedEx & DHL Express (2026–2027) | 17 | 2026-12-23 |
+| 30 | `email-sender-requirements` | Email Authentication & Bulk Sender Requirements — SPF, DKIM, DMARC, Gmail 5,000/Day Rules & One-Click Unsubscribe (2026) | 16 | 2026-12-23 |
+
+**Total: 30 datasets · 923 items** (built 2026-12-26T10:52:35+09:00).
+<!-- DATASETS-TABLE:END -->
+
+Every row in every dataset carries `source_url` and `verified_at`. No personal data, no dummy rows.
+
+## Free Interactive Calculators
+
+From our sister site [Quick Utility Tools](https://quickutilitytoolsblog.blogspot.com/) — free, no sign-up. The 2027 tax, 401(k), IRA, HSA/FSA, Social Security and Medicare limits match the verified figures in the [`us-irs-tax-retirement-limits`](https://big-storage.github.io/global-data-hub/datasets/us-irs-tax-retirement-limits/) dataset.
+
+- [2027 Tax Brackets & Take-Home Pay Calculator](https://quickutilitytoolsblog.blogspot.com/2026/12/2027-tax-brackets-take-home-calculator.html) — 2027 federal tax brackets, standard deduction, FICA and estimated take-home pay. (`us-irs-tax-retirement-limits`, `us-state-taxes`)
+- [2027 401(k) Contribution Limit Calculator](https://quickutilitytoolsblog.blogspot.com/2026/12/2027-401k-contribution-limit-calculator.html) — 401(k)/403(b) employee and catch-up limits and employer match math. (`us-irs-tax-retirement-limits`)
+- [2027 IRA & Roth IRA Phase-Out Calculator](https://quickutilitytoolsblog.blogspot.com/2026/12/2027-ira-roth-phase-out-calculator.html) — IRA and Roth IRA contribution limits and MAGI phase-out ranges. (`us-irs-tax-retirement-limits`)
+- [2027 Social Security COLA Calculator](https://quickutilitytoolsblog.blogspot.com/2026/12/2027-social-security-cola-calculator.html) — cost-of-living adjustment and estimated benefit increase. (`us-irs-tax-retirement-limits`)
+- [2027 HSA & FSA Contribution Limit Calculator](https://quickutilitytoolsblog.blogspot.com/2026/12/2027-hsa-fsa-contribution-limit-calculator.html) — HSA and FSA limits, catch-up amounts and high-deductible plan thresholds. (`us-irs-tax-retirement-limits`)
+- [2027 Medicare Part B & IRMAA Calculator](https://quickutilitytoolsblog.blogspot.com/2026/12/2027-medicare-part-b-irmaa-calculator.html) — Part B premium and IRMAA income-related surcharges. (`us-irs-tax-retirement-limits`)
+- [2027 Standard vs Itemized Deduction Calculator](https://quickutilitytoolsblog.blogspot.com/2026/12/2027-standard-vs-itemized-deduction-calculator.html) — compare the standard deduction with itemizing. (`us-irs-tax-retirement-limits`, `us-state-taxes`)
+- [All free calculators and guides on Quick Utility Tools](https://quickutilitytoolsblog.blogspot.com/)
+
+The hub's `index.html`, the `us-irs-tax-retirement-limits` and `us-state-taxes` dataset pages, `llms.txt`, `.well-known/ai-plugin.json` and `.well-known/mcp.json` carry the same calculator links — generated by `scripts/build_site.py` on every build.
 
 ## Machine-readable entry points
 
@@ -48,9 +114,11 @@ Total: 923 items across 30 datasets, each with `source_url` and `verified_at`. N
 - `/api/v1/history/{YYYY-MM-DD}/{slug}.json` — dated snapshot
 - `/data/{slug}.csv` — CSV (UTF-8 with BOM)
 - `/openapi.json` — OpenAPI 3.1.0 spec (RapidAPI / GPT Actions / MCP)
-- `/llms.txt`, `/llms-full.txt` — LLM indexes (summary + full tables)
+- `/llms.txt`, `/llms-full.txt` — LLM indexes (summary + full tables, with AI agent rules and calculator links at the top)
+- `/.well-known/ai-plugin.json` — AI plugin manifest (OpenAPI pointer, RapidAPI gateway info, related calculators)
+- `/.well-known/mcp.json` — MCP / agent metadata (tools, datasets, endpoints, citation rules)
 - `/robots.txt` — explicit Allow for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, etc.
-- `/sitemap.xml`
+- `/sitemap.xml` · `/logo.svg` · `/{indexnow_key}.txt` (IndexNow key; the key value lives in `config/indexnow.json`)
 
 ## Layout
 
@@ -59,17 +127,19 @@ data/datasets/*.json     source of truth (edited by seeds / daily_update.py)
 data/seeds/*.py          reproducible first-build scripts for all 30 datasets (research snapshots 2026-12-22 and 2026-12-23)
 data/seeds/snapshot/      trimmed raw CPSC / openFDA feed responses used by the recall seed
 data/state/watch_state.json  hashes of watched source pages (created by daily_update)
-scripts/build_site.py    stdlib-only static site builder
-scripts/daily_update.py  stdlib-only daily updater (CPSC + openFDA feeds, watch hashes for all 30 datasets, rebuild + verify, commit if changed)
 config/sources.json      feed URLs and watch list
+config/indexnow.json     IndexNow key + key location (build writes {key}.txt, daily_update submits URLs)
+scripts/build_site.py    stdlib-only static site builder (+ .well-known/*, llms rules, calculators section, README table)
+scripts/daily_update.py  stdlib-only daily updater (CPSC + openFDA feeds, watch hashes, rebuild + verify, commit if changed, IndexNow submit)
 .github/workflows/daily-update.yml  free GitHub Actions cron at 05:45 KST
 ```
 
 ## Local commands
 
 ```bash
-python3 scripts/build_site.py --date 2026-12-22
+python3 scripts/build_site.py --date 2026-12-26
 python3 scripts/daily_update.py --dry-run --skip-watch
+python3 scripts/daily_update.py --no-indexnow   # skip the IndexNow ping
 ```
 
 ## Policy

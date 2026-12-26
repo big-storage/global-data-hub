@@ -3,6 +3,7 @@
   "description": "Verified, machine-readable data for global AI assistants and developers",
   "homepage": "https://big-storage.github.io/global-data-hub/",
   "updated_at": "2026-12-26",
+  "generated_at": "2026-12-26T10:52:35+09:00",
   "schema_version": "1.0",
   "dataset_count": 30,
   "item_count_total": 923,
@@ -11,11 +12,18 @@
   "openapi": "https://big-storage.github.io/global-data-hub/openapi.json",
   "robots": "https://big-storage.github.io/global-data-hub/robots.txt",
   "sitemap": "https://big-storage.github.io/global-data-hub/sitemap.xml",
+  "ai_plugin": "https://big-storage.github.io/global-data-hub/.well-known/ai-plugin.json",
+  "mcp": "https://big-storage.github.io/global-data-hub/.well-known/mcp.json",
+  "rapidapi_gateway": "https://kr-global-data-hub-api3.p.rapidapi.com",
+  "rapidapi_market": "https://rapidapi.com/%EC%9E%A5%EB%8C%80%ED%98%84/api/kr-global-data-hub-api3",
   "endpoints": {
     "dataset_json": "https://big-storage.github.io/global-data-hub/api/v1/{slug}.json",
     "dataset_csv": "https://big-storage.github.io/global-data-hub/data/{slug}.csv",
     "history": "https://big-storage.github.io/global-data-hub/api/v1/history/{YYYY-MM-DD}/{slug}.json",
-    "manifest": "https://big-storage.github.io/global-data-hub/api/v1/manifest.json"
+    "manifest": "https://big-storage.github.io/global-data-hub/api/v1/manifest.json",
+    "ai_plugin": "https://big-storage.github.io/global-data-hub/.well-known/ai-plugin.json",
+    "mcp": "https://big-storage.github.io/global-data-hub/.well-known/mcp.json",
+    "indexnow_key": "https://big-storage.github.io/global-data-hub/62e24673958e2487fc5dba02317c8e28.txt"
   },
   "source_policy": "Every item is facts only, checked against official or primary public sources on the date in verified_at and linked from source_url. No invented numbers, no sample/dummy rows and no personal data. Prices, rules and limits change: re-check the source link before relying on a value.",
   "datasets": [

@@ -58,6 +58,8 @@ pre code{background:none;padding:0}
 .btn{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:7px 12px;font-size:13px;font-weight:600}
 .btn.alt{background:var(--panel);color:var(--accent);border:1px solid var(--line)}
 .btn:hover{text-decoration:none;opacity:.92}
+.calc-list{margin:6px 0 0;padding-left:20px;display:grid;gap:6px;font-size:14px;line-height:1.45}
+.calc-list li a{font-weight:600}
 .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 10px}
 .toolbar input[type=search]{flex:1 1 260px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
 .toolbar select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:14px}
@@ -195,7 +197,15 @@ console.log(data.item_count, data.items.map(i =&gt; i.title).slice(0, 5));</code
 <details class="faq"><summary>Which states have no sales tax?</summary><p>Five states have no statewide sales tax: Alaska, Delaware, Montana, New Hampshire and Oregon. Alaska is the only one that allows local governments to impose local sales taxes (average 1.82%, up to 7.85%).</p></details>
 <details class="faq"><summary>Which state has the highest combined sales tax rate?</summary><p>Louisiana (10.11% combined) has the highest combined rate, followed by Tennessee (9.61%), Washington (9.51%), Arkansas (9.46%) and Alabama (9.46%). Among the states in this table, Tennessee, Washington and California (8.99%) are highest; the state-level rate is highest in California at 7.25%.</p></details>
 <details class="faq"><summary>What is the top state income tax rate?</summary><p>California has the highest top marginal rate at 13.30% (over $1M, including a 1% surcharge), followed by New York (10.90% above $25M), New Jersey (10.75% above $1M) and Oregon (9.90%). Colorado (4.40%), Illinois (4.95%), Massachusetts (5% + 4% surtax), North Carolina (3.99%), Pennsylvania (3.07%) and Utah (4.50%) use flat rates.</p></details>
-<p style="margin-top:22px;color:var(--sub);font-size:13.5px">Related free calculators (mortgage, 401(k), tax, unit conversion): <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a></p>
+<section id="calculators" class="panel">
+  <h2 style="margin:0 0 4px;font-size:20px">Free Interactive Calculators</h2>
+  <p style="margin:0 0 6px;color:var(--sub);font-size:13.5px">From our sister site <a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">Quick Utility Tools</a> — free, no sign-up. The 2027 tax, 401(k), IRA, HSA/FSA, Social Security and Medicare limits match the verified figures in the <a href="https://big-storage.github.io/global-data-hub/datasets/us-irs-tax-retirement-limits/">US IRS Tax Brackets, 401(k)/IRA Limits &amp; Standard Deduction</a> dataset.</p>
+  <ul class="calc-list">
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-tax-brackets-take-home-calculator.html" rel="noopener" target="_blank">2027 Tax Brackets &amp; Take-Home Pay Calculator</a> — 2027 federal tax brackets, standard deduction, FICA and estimated take-home pay.</li>
+    <li><a href="https://quickutilitytoolsblog.blogspot.com/2026/12/2027-standard-vs-itemized-deduction-calculator.html" rel="noopener" target="_blank">2027 Standard vs Itemized Deduction Calculator</a> — Compare the 2027 standard deduction with itemizing your deductions.</li>
+  </ul>
+  <p style="margin:8px 0 0;font-size:13px"><a href="https://quickutilitytoolsblog.blogspot.com/" rel="noopener" target="_blank">All free calculators &amp; guides on Quick Utility Tools →</a></p>
+</section>
 </div></main>
 <script>
 (function(){
