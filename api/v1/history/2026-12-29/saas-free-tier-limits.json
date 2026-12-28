@@ -1,0 +1,284 @@
+{
+  "dataset": "saas-free-tier-limits",
+  "title": "Cloud & Developer SaaS Free Tier Limits Tracker",
+  "short_title": "SaaS Free Tier Limits",
+  "description": "What you actually get on the free plans of Vercel, Supabase, Cloudflare, GitHub Actions, Netlify, Render, Railway, Firebase, Neon and Sentry — monthly caps, sleeping rules, credit costs and when paid tiers start. Checked against each provider's official pricing page on 2026-12-22.",
+  "category_group": "AI & Developer Infrastructure",
+  "updated_at": "2026-12-22T18:44:07+09:00",
+  "schema_version": "1.0",
+  "source_policy": "Every item is facts only, checked against official or primary public sources on the date in verified_at and linked from source_url. No invented numbers, no sample/dummy rows and no personal data. Prices, rules and limits change: re-check the source link before relying on a value.",
+  "item_count": 11,
+  "keywords": [
+    "free tier limits",
+    "Vercel hobby limits",
+    "Supabase free plan",
+    "Cloudflare Workers free",
+    "GitHub Actions minutes",
+    "Render free instance hours",
+    "Neon free plan",
+    "SaaS pricing comparison"
+  ],
+  "columns": [
+    {
+      "key": "service",
+      "label": "Service"
+    },
+    {
+      "key": "free_plan",
+      "label": "Free plan"
+    },
+    {
+      "key": "key_value",
+      "label": "Headline limits"
+    },
+    {
+      "key": "paid_from",
+      "label": "Paid starts at"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Vercel Pricing",
+      "url": "https://vercel.com/pricing"
+    },
+    {
+      "name": "Supabase Pricing",
+      "url": "https://supabase.com/pricing"
+    },
+    {
+      "name": "Cloudflare Workers Pricing",
+      "url": "https://developers.cloudflare.com/workers/platform/pricing/"
+    },
+    {
+      "name": "Cloudflare Pages Limits",
+      "url": "https://developers.cloudflare.com/pages/platform/limits/"
+    },
+    {
+      "name": "GitHub Actions billing",
+      "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions"
+    },
+    {
+      "name": "Netlify Pricing",
+      "url": "https://www.netlify.com/pricing/"
+    },
+    {
+      "name": "Render Free docs",
+      "url": "https://render.com/docs/free"
+    },
+    {
+      "name": "Railway Pricing",
+      "url": "https://railway.com/pricing"
+    },
+    {
+      "name": "Firebase Pricing",
+      "url": "https://firebase.google.com/pricing"
+    },
+    {
+      "name": "Neon Pricing",
+      "url": "https://neon.com/pricing"
+    },
+    {
+      "name": "Sentry Pricing",
+      "url": "https://sentry.io/pricing/"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which free tier is best for hosting a static site with unlimited traffic?",
+      "a": "Cloudflare Pages Free has unlimited static requests and bandwidth with 500 builds per month and up to 20,000 files per site. Vercel Hobby includes 100 GB Fast Data Transfer and 1M edge requests per month, and Netlify Free gives 300 credits per month where bandwidth costs 20 credits per GB."
+    },
+    {
+      "q": "Why did GitHub Actions stop showing free minutes?",
+      "a": "GitHub now expresses the monthly allowance as included compute usage in dollars: GitHub Free includes $12 USD per month (about 2,000 standard Linux minutes at $0.006 per minute), 500 MB artifact storage and 10 GB cache storage per repository. Standard runners in public repositories remain free."
+    },
+    {
+      "q": "Which free services sleep or pause when idle?",
+      "a": "Supabase Free pauses projects after 1 week without activity; Render Free spins down web services after 15 minutes idle; Railway Free containers sleep after 5-10 minutes without outbound traffic; Neon Free suspends compute after 5 minutes (cannot be disabled)."
+    },
+    {
+      "q": "Are these free tiers safe for production?",
+      "a": "Most are intended for prototypes and personal projects. Render Free Postgres expires after 30 days; Netlify Free production deploys consume 15 of 300 monthly credits each; Vercel Hobby is for personal, non-commercial use. Confirm the current terms on the linked provider page before relying on them."
+    }
+  ],
+  "homepage": "https://big-storage.github.io/global-data-hub/datasets/saas-free-tier-limits/",
+  "json_url": "https://big-storage.github.io/global-data-hub/api/v1/saas-free-tier-limits.json",
+  "csv_url": "https://big-storage.github.io/global-data-hub/data/saas-free-tier-limits.csv",
+  "items": [
+    {
+      "id": "vercel-hobby",
+      "title": "Vercel — Hobby plan",
+      "category": "Hosting & Edge",
+      "region": "Global",
+      "summary": "Free personal hosting plan with generous edge/CDN request allowances but hard monthly caps on every metered resource.",
+      "key_value": "100 GB Fast Data Transfer + 1M edge requests + 1M function invocations per month",
+      "period": "Checked 2026-12-22",
+      "details": "No-account deploys are supported via `vercel deploy --temporary` or Vercel Drop. Hobby is for personal, non-commercial projects; team use requires Pro.",
+      "source_url": "https://vercel.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Vercel",
+      "free_plan": "Hobby ($0/mo)",
+      "free_limits": "Fast Data Transfer 100 GB/mo; Edge Requests 1M/mo; Function Invocations 1M/mo; ISR Reads 1M, ISR Writes 200K; Image Optimization cache reads 300K / writes 100K; Blob simple ops 10K, advanced 2K; Firewall rate-limit requests 1M; Sandbox creations 5K; Workflow events 50K; API operations 1M; Global Config reads 50K; Microfrontends routing 50K routed requests/mo",
+      "paid_from": "Pro $20/mo"
+    },
+    {
+      "id": "supabase-free",
+      "title": "Supabase — Free plan",
+      "category": "Database & Backend",
+      "region": "Global",
+      "summary": "Full Postgres backend with Auth, Storage and Edge Functions on a free tier; projects pause after one week without activity.",
+      "key_value": "500 MB Postgres database + 1 GB file storage + 50,000 MAU per project",
+      "period": "Checked 2026-12-22",
+      "details": "Free projects are paused after 1 week of inactivity. Paid plans are not paused. Compute is billed separately on paid plans from $10/mo per project (Pro includes $10 compute credit).",
+      "source_url": "https://supabase.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Supabase",
+      "free_plan": "Free ($0/mo)",
+      "free_limits": "500 MB database size per project (shared CPU, 500 MB RAM); 1 GB file storage; 5 GB egress; 5 GB cached egress; 50,000 monthly active users; unlimited API requests; limit of 2 active projects",
+      "paid_from": "Pro from $25/mo"
+    },
+    {
+      "id": "cloudflare-workers-free",
+      "title": "Cloudflare Workers — Free plan",
+      "category": "Hosting & Edge",
+      "region": "Global",
+      "summary": "Serverless compute free tier with a daily request cap and a very short CPU budget per invocation.",
+      "key_value": "100,000 requests/day · 10 ms CPU per invocation",
+      "period": "Checked 2026-12-22",
+      "details": "Daily limits reset at 00:00 UTC. Requests to Workers static assets are free and unlimited. Paid plan starts at $5/month with 10M requests and 30M CPU-ms included.",
+      "source_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "verified_at": "2026-12-22",
+      "service": "Cloudflare",
+      "free_plan": "Workers Free",
+      "free_limits": "100,000 requests per day; 10 ms CPU time per invocation; Workers KV 100,000 reads/day and 1,000 namespaces; Hyperdrive 100,000 queries/day; static asset requests free and unlimited",
+      "paid_from": "Workers Paid $5/mo minimum"
+    },
+    {
+      "id": "cloudflare-pages-free",
+      "title": "Cloudflare Pages — Free plan",
+      "category": "Hosting & Edge",
+      "region": "Global",
+      "summary": "Static site hosting for Git-connected projects with unlimited traffic and a monthly build cap.",
+      "key_value": "500 builds/month · 1 concurrent build · unlimited requests & bandwidth",
+      "period": "Checked 2026-12-22",
+      "details": "Pages Functions requests count toward your Workers plan request quota and CPU limits. Workers static assets is an alternative for sites up to 100,000 static assets on paid plans.",
+      "source_url": "https://developers.cloudflare.com/pages/platform/limits/",
+      "verified_at": "2026-12-22",
+      "service": "Cloudflare Pages",
+      "free_plan": "Pages Free",
+      "free_limits": "500 builds per month; 1 build at a time; up to 20,000 files per site; 100 custom domains per project; unlimited static requests and bandwidth; build timeout 20 minutes",
+      "paid_from": "Pro $20/mo"
+    },
+    {
+      "id": "github-actions-free",
+      "title": "GitHub Actions — GitHub Free plan",
+      "category": "CI/CD",
+      "region": "Global",
+      "summary": "Private-repo CI minutes are now metered as a dollar allowance; public repos run standard GitHub-hosted runners for free.",
+      "key_value": "$12 USD included compute usage/month (≈2,000 standard Linux minutes) + 500 MB artifact storage",
+      "period": "Checked 2026-12-22",
+      "details": "Free on public repositories, GitHub Pages and Dependabot. Cache storage is a separate 10 GB allowance per repository. If no payment method is on file, usage is blocked once the included compute usage is spent.",
+      "source_url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+      "verified_at": "2026-12-22",
+      "service": "GitHub",
+      "free_plan": "GitHub Free",
+      "free_limits": "Included compute usage $12 USD per month (1 standard Linux minute = $0.006); 500 MB artifact/Packages storage; 10 GB Actions cache storage per repository; standard runners in public repositories are free and do not draw the allowance",
+      "paid_from": "GitHub Pro/Team $18/mo included compute"
+    },
+    {
+      "id": "netlify-free",
+      "title": "Netlify — Free plan",
+      "category": "Hosting & Edge",
+      "region": "Global",
+      "summary": "Netlify's free tier is now credit-based: each production deploy uses 15 of your 300 monthly credits before bandwidth is counted.",
+      "key_value": "300 usage credits/month (production deploy = 15 credits; bandwidth = 20 credits per GB)",
+      "period": "Checked 2026-12-22",
+      "details": "Credit packs are available for auto recharge (Personal 500 credits for $5; Pro 1,500 credits for $10). Pro adds 3+ concurrent builds and 3,000 credits for $20/month.",
+      "source_url": "https://www.netlify.com/pricing/",
+      "verified_at": "2026-12-22",
+      "service": "Netlify",
+      "free_plan": "Free ($0 forever)",
+      "free_limits": "300 credit limit per month; production deploys cost 15 credits each; bandwidth 20 credits per GB; unlimited deploy previews; 1 concurrent build; custom domains with SSL; Functions, Blob storage and Netlify Database included within credits",
+      "paid_from": "Personal $9/mo (1,000 credits)"
+    },
+    {
+      "id": "render-free",
+      "title": "Render — Free web services & Hobby workspace",
+      "category": "Hosting & PaaS",
+      "region": "Global",
+      "summary": "Free web services and databases that sleep when idle; good for demos and prototypes, not for always-on APIs.",
+      "key_value": "750 Free instance hours/month · spins down after 15 min idle",
+      "period": "Checked 2026-12-22",
+      "details": "Spun-down free services do not consume instance hours. Exhausting 750 hours suspends all free web services until the next month. Free Postgres databases expire after 30 days and have no backups. Hobby includes 5 GB bandwidth; 500 build pipeline minutes/month.",
+      "source_url": "https://render.com/docs/free",
+      "verified_at": "2026-12-22",
+      "service": "Render",
+      "free_plan": "Free compute / Hobby workspace ($0 + compute)",
+      "free_limits": "750 Free instance hours per workspace per calendar month; Free web service: 512 MB RAM, spins down after 15 minutes without inbound traffic (approx. 1 minute to spin back up); Free Postgres: 1 GB storage, expires 30 days after creation; Hobby workspace includes 5 GB bandwidth and 500 build pipeline minutes/month; deploy up to 25 services",
+      "paid_from": "Pro $25/mo workspace"
+    },
+    {
+      "id": "railway-free",
+      "title": "Railway — Free plan & Free Trial",
+      "category": "Hosting & PaaS",
+      "region": "Global",
+      "summary": "Small always-capped free allowance with serverless sleeping containers; $5 in credits buys a modest always-on app.",
+      "key_value": "$5 of monthly usage credits · 1 vCPU / 0.5 GB per service",
+      "period": "Checked 2026-12-22",
+      "details": "No credit card required. Hobby is $5/month including $5 of usage credits with 48 vCPU / 48 GB per service and always-on containers.",
+      "source_url": "https://railway.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Railway",
+      "free_plan": "Free ($0/mo) / Free Trial",
+      "free_limits": "Free: $5 usage credits per month, up to 1 vCPU / 0.5 GB per service, 1 replica, 3-day log history; services sleep after 5-10 minutes without outbound traffic; Free Trial: $5 one-time credit for 30 days, up to 2 vCPU / 1 GB, 2 replicas",
+      "paid_from": "Hobby $5/mo"
+    },
+    {
+      "id": "firebase-spark",
+      "title": "Firebase — Spark (no-cost) plan",
+      "category": "Database & Backend",
+      "region": "Global",
+      "summary": "Free Google backend for mobile and web apps, with daily Firestore read/write quotas and daily Hosting transfer limits.",
+      "key_value": "Firestore 1 GiB stored · 50K reads/day · 20K writes/day",
+      "period": "Checked 2026-12-22",
+      "details": "No-cost Firestore limits apply to the Standard edition. Blaze adds $300 in Google Cloud credit for eligible new accounts. Some integrations (e.g. App Hosting) require a billing account.",
+      "source_url": "https://firebase.google.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Firebase",
+      "free_plan": "Spark (no-cost)",
+      "free_limits": "Cloud Firestore: 1 GiB stored data, 50K document reads/day, 20K writes/day, 20K deletes/day, 10 GiB/month network egress; Hosting: 10 GB storage, 360 MB/day data transfer; Cloud Storage: 5 GB-months stored, 50K downloads/month, 5K uploads/month; no payment method needed",
+      "paid_from": "Blaze pay-as-you-go"
+    },
+    {
+      "id": "neon-free",
+      "title": "Neon — Free plan",
+      "category": "Database & Backend",
+      "region": "Global",
+      "summary": "Permanent serverless Postgres free tier with per-project compute and storage caps.",
+      "key_value": "100 CU-hours + 1 GB storage per project (20 GB total) + 5 GB egress",
+      "period": "Checked 2026-12-22",
+      "details": "Free compute always suspends after 5 minutes of inactivity and cannot be disabled. Paid plans are pay-as-you-go with no monthly minimum; Launch estimates start around $16/month.",
+      "source_url": "https://neon.com/pricing",
+      "verified_at": "2026-12-22",
+      "service": "Neon",
+      "free_plan": "Free (permanent, no card)",
+      "free_limits": "100 CU-hours per project; 1 GB Postgres storage per project (20 GB total across all projects); 5 GB public egress per project per month; 100 projects; 10 branches per project; scale-to-zero after 5 min (always on for Free); 5 GB object storage per project; Functions 1M invocations per project per month",
+      "paid_from": "Launch $16/mo typical"
+    },
+    {
+      "id": "sentry-developer",
+      "title": "Sentry — Developer (Free) plan",
+      "category": "Monitoring",
+      "region": "Global",
+      "summary": "Free error tracking for small projects, capped at 5,000 errors and 50 replays a month.",
+      "key_value": "5,000 errors + 50 session replays per month",
+      "period": "Checked 2026-12-22",
+      "details": "Additional usage is billed per event on paid plans (from $0.000363/error on Team). The Developer plan is free with 1 user.",
+      "source_url": "https://sentry.io/pricing/",
+      "verified_at": "2026-12-22",
+      "service": "Sentry",
+      "free_plan": "Developer (Free)",
+      "free_limits": "5,000 errors per month; 50 session replays per month; error monitoring and session replay included",
+      "paid_from": "Team plan (50K errors)"
+    }
+  ]
+}
