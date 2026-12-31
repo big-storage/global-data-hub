@@ -46,6 +46,14 @@
     "cpsc-27152",
     "cpsc-27153",
     "cpsc-27154",
+    "cpsc-27159",
+    "cpsc-27161",
+    "cpsc-27162",
+    "cpsc-27163",
+    "cpsc-27164",
+    "cpsc-27165",
+    "cpsc-27166",
+    "cpsc-27167",
     "fda-device-abbott-molecular-inc--2026-12-04",
     "fda-device-abbott-molecular-inc-2026-12-04",
     "fda-device-b-braun-medical-inc-2026-11-13",
@@ -112,5 +120,5 @@
     "fda-food-H-0293-2027",
     "fda-food-H-0294-2027"
   ],
-  "updated_at": "2026-12-26T05:55:15+09:00"
+  "updated_at": "2027-01-01T05:51:45+09:00"
 }

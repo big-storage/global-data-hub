@@ -4,7 +4,7 @@
   "display_name": "Global Data Hub — Verified, machine-readable data for global AI assistants and developers",
   "description": "Free, key-less JSON dataset hub with verified global reference data: 30 datasets, 923 items. Every item carries source_url and verified_at; no personal data, no dummy rows.",
   "version": "1.0",
-  "generated_at": "2026-12-31T17:53:46+09:00",
+  "generated_at": "2027-01-01T05:51:45+09:00",
   "homepage": "https://big-storage.github.io/global-data-hub/",
   "language": "en",
   "protocols": [
@@ -299,7 +299,7 @@
       "slug": "fda-cpsc-recalls",
       "title": "US FDA & CPSC Product Recalls Feed (Latest)",
       "item_count": 80,
-      "updated_at": "2026-12-26T05:55:15+09:00",
+      "updated_at": "2027-01-01T05:51:45+09:00",
       "json_url": "https://big-storage.github.io/global-data-hub/api/v1/fda-cpsc-recalls.json",
       "csv_url": "https://big-storage.github.io/global-data-hub/data/fda-cpsc-recalls.csv",
       "page_url": "https://big-storage.github.io/global-data-hub/datasets/fda-cpsc-recalls/"

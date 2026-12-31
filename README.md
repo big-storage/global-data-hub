@@ -61,7 +61,7 @@ curl -s "https://kr-global-data-hub-api3.p.rapidapi.com/v1/datasets/http-status-
 | 3 | `us-irs-tax-retirement-limits` | US IRS Tax Brackets, 401(k)/IRA Limits & Standard Deduction (2026-2027) | 27 | 2026-12-22 |
 | 4 | `global-airline-baggage-fees` | Major Airlines Carry-On Size & Baggage Fee Matrix (2026-2027) | 13 | 2026-12-22 |
 | 5 | `digital-nomad-visas` | Digital Nomad Visa & Remote Work Country Rules (2026-2027) | 19 | 2026-12-22 |
-| 6 | `fda-cpsc-recalls` | US FDA & CPSC Product Recalls Feed (Latest) | 80 | 2026-12-26 |
+| 6 | `fda-cpsc-recalls` | US FDA & CPSC Product Recalls Feed (Latest) | 80 | 2027-01-01 |
 | 7 | `us-market-federal-holidays` | US Federal Holidays & NYSE/NASDAQ Market Closures (2026-2027) | 27 | 2026-12-22 |
 | 8 | `major-tech-ai-conferences` | Global AI & Software Conferences Calendar (2027) | 32 | 2026-12-22 |
 | 9 | `us-costco-membership-deals` | US Costco Membership Tiers, Fees & Current Promotions (2026-2027) | 15 | 2026-12-22 |
@@ -87,7 +87,7 @@ curl -s "https://kr-global-data-hub-api3.p.rapidapi.com/v1/datasets/http-status-
 | 29 | `shipping-carrier-limits` | Parcel Size, Weight & Surcharge Limits Compared — USPS, UPS, FedEx & DHL Express (2026–2027) | 17 | 2026-12-23 |
 | 30 | `email-sender-requirements` | Email Authentication & Bulk Sender Requirements — SPF, DKIM, DMARC, Gmail 5,000/Day Rules & One-Click Unsubscribe (2026) | 16 | 2026-12-23 |
 
-**Total: 30 datasets · 923 items** (built 2026-12-31T17:53:46+09:00).
+**Total: 30 datasets · 923 items** (built 2027-01-01T05:51:45+09:00).
 <!-- DATASETS-TABLE:END -->
 
 Every row in every dataset carries `source_url` and `verified_at`. No personal data, no dummy rows.
