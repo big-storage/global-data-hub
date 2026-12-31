@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://big-storage.github.io/global-data-hub/alerts/sitemap.xml

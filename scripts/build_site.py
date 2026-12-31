@@ -410,6 +410,7 @@ def page_shell(title, desc, canonical, body, jsonld_blocks=(), home_prefix="", n
   <a class="brand" href="{home_prefix}index.html">{SITE_NAME} <small>verified data · JSON API</small></a>
   <nav class="top">
     <a href="{home_prefix}index.html#datasets">Datasets</a>
+    <a href="{home_prefix}alerts/index.html">Alerts</a>
     <a href="{home_prefix}index.html#api">API &amp; AI</a>
     <a href="{home_prefix}api/v1/manifest.json">manifest.json</a>
     <a href="{home_prefix}llms.txt">llms.txt</a>
@@ -639,7 +640,7 @@ def render_dataset_page(ds):
 # --------------------------------------------------------------------------- #
 # Main index
 # --------------------------------------------------------------------------- #
-def render_index(datasets, manifest, build_date):
+def render_index(datasets, manifest, build_date, alerts_entries=()):
     total = sum(d["item_count"] for d in datasets)
     cards = []
     for ds in datasets:
@@ -675,6 +676,7 @@ def render_index(datasets, manifest, build_date):
         f'<details class="faq"><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>' for f in faqs
     )
     calc_html = render_calculators_html(CALCULATORS)
+    alerts_html = render_alerts_html(alerts_entries)
     body = f"""<main><div class="wrap">
 <div class="hero">
   <h1>Global Data Hub — verified datasets for AI assistants &amp; developers</h1>
@@ -704,6 +706,8 @@ def render_index(datasets, manifest, build_date):
 <tbody>
 {ds_rows}
 </tbody></table></div>
+
+{alerts_html}
 
 <h2 id="api">API &amp; AI agent access</h2>
 <div class="panel">
@@ -759,6 +763,25 @@ curl -s {BASE_URL}/api/v1/history/2026-12-22/fda-cpsc-recalls.json | head -40</c
     return page_shell(f"{SITE_NAME} — Verified Global Datasets (JSON, CSV, OpenAPI)", f"{SITE_TAGLINE}. {len(datasets)} datasets: {short_list}.", BASE_URL + "/", body, ld, home_prefix="")
 
 
+def render_alerts_html(alerts_entries):
+    """Section on the hub index linking to the Data Hub Alerts sub-site (/alerts/)."""
+    if not alerts_entries:
+        return ""
+    n = len(alerts_entries)
+    return (
+        '<h2 id="alerts">Data Hub Alerts — plain-English record summaries</h2>\n'
+        '<div class="panel">\n'
+        '  <p style="margin:0 0 6px;color:var(--sub);font-size:13.5px">Short, sourced pages about individual records from three official U.S. feeds — '
+        'CISA Known Exploited Vulnerabilities, FDA drug shortages and CPSC product recalls — each with key facts, an FAQ, '
+        'a data snapshot date and a link to the official source record.</p>\n'
+        f'  <div class="btnrow"><a class="btn" href="alerts/index.html">All {n} Data Hub Alerts pages</a>'
+        ' <a class="btn alt" href="alerts/cisa-kev/index.html">CISA KEV summaries</a>'
+        ' <a class="btn alt" href="alerts/openfda-drug-shortages/index.html">FDA drug shortage summaries</a>'
+        ' <a class="btn alt" href="alerts/cpsc-recalls/index.html">CPSC recall summaries</a></div>\n'
+        '</div>'
+    )
+
+
 def render_404():
     body = f"""<main><div class="wrap">
 <h1>404 — Page not found</h1>
@@ -787,7 +810,23 @@ def render_robots():
     for b in AI_BOTS:
         lines += [f"User-agent: {b}", "Allow: /", ""]
     lines.append(f"Sitemap: {BASE_URL}/sitemap.xml")
+    lines.append(f"Sitemap: {BASE_URL}/alerts/sitemap.xml")
     return "\n".join(lines) + "\n"
+
+
+def load_alerts_entries(root: Path):
+    """Read the /alerts/ sub-site's sitemap so the hub sitemap lists every Data Hub Alerts page."""
+    sm = root / "alerts" / "sitemap.xml"
+    if not sm.exists():
+        return []
+    txt = sm.read_text(encoding="utf-8")
+    entries = []
+    for m in re.finditer(r"<url>\s*<loc>(.*?)</loc>\s*(?:<lastmod>(.*?)</lastmod>)?", txt, re.S):
+        loc = m.group(1).strip()
+        lastmod = (m.group(2) or "").strip()
+        if loc.startswith(f"{BASE_URL}/alerts/"):
+            entries.append((loc, lastmod))
+    return entries
 
 
 # --------------------------------------------------------------------------- #
@@ -1330,10 +1369,12 @@ def render_openapi(datasets):
     return spec
 
 
-def render_sitemap(datasets, build_date):
+def render_sitemap(datasets, build_date, alerts_entries=()):
     urls = [(f"{BASE_URL}/", build_date, "weekly", "1.0")]
     for ds in datasets:
         urls.append((f"{BASE_URL}/datasets/{ds['dataset']}/", ds["updated_at"][:10], "daily" if ds["dataset"] == "fda-cpsc-recalls" else "weekly", "0.9"))
+    for loc, lastmod in alerts_entries:
+        urls.append((loc, lastmod or build_date, "weekly", "0.7"))
     urls.append((f"{BASE_URL}/llms.txt", build_date, "weekly", "0.5"))
     urls.append((f"{BASE_URL}/llms-full.txt", build_date, "weekly", "0.5"))
     urls.append((f"{BASE_URL}/openapi.json", build_date, "monthly", "0.5"))
@@ -1352,6 +1393,7 @@ def render_sitemap(datasets, build_date):
 def build(root: Path, build_date: str, write_history: bool = True):
     datasets = load_datasets(root)
     total = sum(d["item_count"] for d in datasets)
+    alerts_entries = load_alerts_entries(root)
     generated_at = dt.datetime.now(KST).replace(microsecond=0).isoformat()
     indexnow = load_indexnow(root)
     endpoints = {
@@ -1416,13 +1458,13 @@ def build(root: Path, build_date: str, write_history: bool = True):
             hist = root / "api" / "v1" / "history" / build_date / f"{slug}.json"
             write_json(hist, payload)
 
-    (root / "index.html").write_text(render_index(datasets, manifest, build_date), encoding="utf-8")
+    (root / "index.html").write_text(render_index(datasets, manifest, build_date, alerts_entries), encoding="utf-8")
     (root / "404.html").write_text(render_404(), encoding="utf-8")
     (root / "robots.txt").write_text(render_robots(), encoding="utf-8")
     (root / "llms.txt").write_text(render_llms(datasets, build_date, indexnow), encoding="utf-8")
     (root / "llms-full.txt").write_text(render_llms_full(datasets, build_date, indexnow), encoding="utf-8")
     write_json(root / "openapi.json", render_openapi(datasets))
-    (root / "sitemap.xml").write_text(render_sitemap(datasets, build_date), encoding="utf-8")
+    (root / "sitemap.xml").write_text(render_sitemap(datasets, build_date, alerts_entries), encoding="utf-8")
     (root / ".nojekyll").write_text("", encoding="utf-8")
     # AI agent / crawler metadata (.well-known is served as-is by GitHub Pages)
     write_json(root / ".well-known" / "ai-plugin.json", render_ai_plugin(datasets, generated_at, indexnow))

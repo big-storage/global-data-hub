@@ -31,6 +31,28 @@
   <url><loc>https://big-storage.github.io/global-data-hub/datasets/corporate-income-tax-rates/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://big-storage.github.io/global-data-hub/datasets/shipping-carrier-limits/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://big-storage.github.io/global-data-hub/datasets/email-sender-requirements/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cisa-kev/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/openfda-drug-shortages/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cpsc-recalls/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cisa-kev/cve-2026-52728/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cisa-kev/cve-2026-161211/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cisa-kev/cve-2026-149358/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cisa-kev/cve-2020-15175/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cisa-kev/cve-2026-155261/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/openfda-drug-shortages/pentostatin-injection-0409-0801-01/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/openfda-drug-shortages/dextrose-monohydrate-5-injection-0338-0074-30/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/openfda-drug-shortages/dextrose-monohydrate-70-injection-0338-0719-06/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/openfda-drug-shortages/technetium-tc-99m-pyrophosphate-kit-injection-45567-0060-2/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/openfda-drug-shortages/methylphenidate-hydrochloride-tablet-extended-release-57664-609-88/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cpsc-recalls/27154-propain-recalls-spindrift-5-al-mountain-bicycles-due-to/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cpsc-recalls/27153-clam-outdoors-recalls-rechargeable-hand-warmers-due-to-risk/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cpsc-recalls/27152-igarden-recalls-swim-jets-due-to-entrapment-and-drowning/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cpsc-recalls/27151-zzztli-recalls-imsgvifo-roll-up-bamboo-blinds-due-to-risk/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/cpsc-recalls/27150-vanderhall-expands-recall-of-brawley-gts-electric/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/about/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/privacy/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://big-storage.github.io/global-data-hub/alerts/contact/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://big-storage.github.io/global-data-hub/llms.txt</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://big-storage.github.io/global-data-hub/llms-full.txt</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://big-storage.github.io/global-data-hub/openapi.json</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>

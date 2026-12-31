@@ -58,3 +58,4 @@ User-agent: meta-externalagent
 Allow: /
 
 Sitemap: https://big-storage.github.io/global-data-hub/sitemap.xml
+Sitemap: https://big-storage.github.io/global-data-hub/alerts/sitemap.xml
