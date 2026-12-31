@@ -419,6 +419,7 @@ def page_shell(title, desc, canonical, body, jsonld_blocks=(), home_prefix="", n
 {body}
 <footer><div class="wrap">
   <p><strong>{SITE_NAME}</strong> — facts verified against official sources; every item carries <code>source_url</code> and <code>verified_at</code>. No personal data. Re-check the linked source before acting on a price or rule.</p>
+  <p>Weekly newsletter: <a href="https://buttondown.com/publicdatabrief" rel="noopener" target="_blank">The Public Data Brief</a> — new CISA KEV entries, SEC filings and FDA/CPSC recalls from this hub.</p>
   <p>AI &amp; developer index: <a href="{home_prefix}llms.txt">llms.txt</a> · <a href="{home_prefix}llms-full.txt">llms-full.txt</a> · <a href="{home_prefix}openapi.json">openapi.json</a> · <a href="{home_prefix}api/v1/manifest.json">manifest.json</a> · <a href="{home_prefix}sitemap.xml">sitemap.xml</a> · <a href="{home_prefix}robots.txt">robots.txt</a></p>
   <p>More free tools and calculators: <a href="{BLOG_URL}" rel="noopener" target="_blank">{BLOG_NAME}</a> (mortgage, 401(k), tax and unit calculators).</p>
 </div></footer>
