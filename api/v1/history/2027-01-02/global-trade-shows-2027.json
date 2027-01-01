@@ -1,0 +1,568 @@
+{
+  "dataset": "global-trade-shows-2027",
+  "title": "2027 Global Tech & Consumer Trade Shows and Product Launch Calendar — CES, MWC, NAB, Computex, IFA, TGS",
+  "short_title": "2027 Trade Shows & Launches",
+  "description": "Confirmed 2027 dates and cities for the world's major technology and consumer trade shows — CES, MWC Barcelona, NAB Show, Hannover Messe, Canton Fair, COMPUTEX, MWC Shanghai, ChinaJoy, IFA Berlin, Tokyo Game Show, GITEX Global and Slush — plus the expected windows for 2027 consumer product launches from Samsung, Apple, Google and Meta and the AWS re:Invent finale. Confirmed dates come from organizers; unannounced dates are labeled as expected, not guessed. Checked 2026-12-22.",
+  "category_group": "Events & Calendars",
+  "updated_at": "2026-12-22T22:40:00+09:00",
+  "schema_version": "1.0",
+  "source_policy": "Every item is facts only, checked against official or primary public sources on the date in verified_at and linked from source_url. No invented numbers, no sample/dummy rows and no personal data. Prices, rules and limits change: re-check the source link before relying on a value.",
+  "item_count": 22,
+  "keywords": [
+    "2027 trade shows",
+    "CES 2027 dates",
+    "MWC 2027",
+    "NAB Show 2027",
+    "Computex 2027",
+    "IFA 2027",
+    "Tokyo Game Show 2027",
+    "2027 product launches",
+    "iPhone 18 launch 2027",
+    "Galaxy S27 release"
+  ],
+  "columns": [
+    {
+      "key": "event",
+      "label": "Event"
+    },
+    {
+      "key": "event_type",
+      "label": "Type"
+    },
+    {
+      "key": "date_window_2027",
+      "label": "2027 dates"
+    },
+    {
+      "key": "city",
+      "label": "City"
+    },
+    {
+      "key": "venue",
+      "label": "Venue"
+    },
+    {
+      "key": "status",
+      "label": "Status"
+    },
+    {
+      "key": "what_to_watch",
+      "label": "What to watch"
+    }
+  ],
+  "sources": [
+    {
+      "name": "CES",
+      "url": "https://www.ces.tech/"
+    },
+    {
+      "name": "Samsung Newsroom",
+      "url": "https://www.samsung.com/us/news/"
+    },
+    {
+      "name": "MWC Barcelona",
+      "url": "https://www.mwcbarcelona.com/"
+    },
+    {
+      "name": "NAB Show",
+      "url": "https://www.nabshow.com/"
+    },
+    {
+      "name": "Hannover Messe",
+      "url": "https://www.hannovermesse.de/en/"
+    },
+    {
+      "name": "Canton Fair",
+      "url": "https://www.cantonfair.org.cn/en-US/"
+    },
+    {
+      "name": "COMPUTEX Taipei",
+      "url": "https://www.computextaipei.com.tw/"
+    },
+    {
+      "name": "MWC Shanghai",
+      "url": "https://www.mwcshanghai.com/"
+    },
+    {
+      "name": "ChinaJoy",
+      "url": "https://www.chinajoy.net/"
+    },
+    {
+      "name": "IFA Berlin",
+      "url": "https://www.ifa-berlin.com/"
+    },
+    {
+      "name": "Tokyo Game Show",
+      "url": "https://tgs.cesa.or.jp/en/"
+    },
+    {
+      "name": "GITEX Global",
+      "url": "https://gitex.com/"
+    },
+    {
+      "name": "Slush",
+      "url": "https://slush.org/"
+    },
+    {
+      "name": "Google I/O",
+      "url": "https://io.google/"
+    },
+    {
+      "name": "Apple WWDC",
+      "url": "https://developer.apple.com/wwdc/"
+    },
+    {
+      "name": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/"
+    },
+    {
+      "name": "Meta Connect",
+      "url": "https://about.meta.com/connect/"
+    },
+    {
+      "name": "AWS re:Invent",
+      "url": "https://reinvent.awsevents.com/"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is CES 2027?",
+      "a": "CES 2027 runs January 6–9, 2027 at the Las Vegas Convention Center and Venetian Expo, with media days January 4–5. Samsung's own The First Look event is January 4 in Las Vegas, ahead of CES."
+    },
+    {
+      "q": "Which 2027 trade show dates are confirmed?",
+      "a": "Confirmed by organizers: Samsung The First Look (Jan 4), CES (Jan 6–9), MWC Barcelona (Mar 1–4), NAB Show (Apr 3–7), Hannover Messe (Apr 5–8), the 141st Canton Fair (Apr 15 – May 5), COMPUTEX (Jun 1–4), MWC Shanghai (Jun 23–25), ChinaJoy (Jul 28 – Aug 2), IFA Berlin (Sep 3–7), Tokyo Game Show (Sep 16–20) and AWS re:Invent (Nov 29 – Dec 3)."
+    },
+    {
+      "q": "When will the Galaxy S27 and iPhone 18 launch?",
+      "a": "Neither is announced. Samsung's Galaxy S27 Unpacked is expected in late January or February 2027 (Galaxy S26 launched February 25, 2026); Apple's September event for the next iPhone generation is expected in early-to-mid September 2027 (iPhones were announced September 9 in 2024, 2025 and 2026). Both windows are estimates, not official dates."
+    },
+    {
+      "q": "When are Google I/O and WWDC 2027?",
+      "a": "Not announced as of 2026-12-22. Google I/O is expected in mid-to-late May 2027 (2026 was May 19–20) and Apple WWDC the week of June 7, 2027 (WWDC 2026 was June 8–12). Both companies usually confirm dates months beforehand."
+    }
+  ],
+  "homepage": "https://big-storage.github.io/global-data-hub/datasets/global-trade-shows-2027/",
+  "json_url": "https://big-storage.github.io/global-data-hub/api/v1/global-trade-shows-2027.json",
+  "csv_url": "https://big-storage.github.io/global-data-hub/data/global-trade-shows-2027.csv",
+  "items": [
+    {
+      "id": "ts-samsung-first-look-2027",
+      "title": "Samsung The First Look 2027",
+      "category": "Launch preview",
+      "region": "United States",
+      "summary": "Samsung's own pre-CES showcase of TVs, home appliances and mobile devices — confirmed for Jan 4, 2027 in Las Vegas.",
+      "key_value": "Jan 4, 2027 · Las Vegas · confirmed",
+      "period": "Checked 2026-12-22",
+      "details": "Samsung confirmed The First Look for Monday, January 4, 2027 at 10:00 pm ET in Las Vegas. It is not a Galaxy Unpacked event, so the Galaxy S27 is not expected there.",
+      "source_url": "https://www.samsung.com/us/news/",
+      "verified_at": "2026-12-22",
+      "event": "Samsung The First Look 2027",
+      "event_type": "Launch preview (TV, home, mobile)",
+      "date_window_2027": "Jan 4, 2027",
+      "city": "Las Vegas",
+      "venue": "Las Vegas (ahead of CES)",
+      "status": "Confirmed by Samsung",
+      "what_to_watch": "New TVs, home appliances and mobile devices shown the night before CES opens"
+    },
+    {
+      "id": "ts-ces-2027",
+      "title": "CES 2027",
+      "category": "Consumer tech trade show",
+      "region": "United States",
+      "summary": "The world's largest consumer electronics trade show opens 2027 with AI PCs, TVs, chips and automotive tech.",
+      "key_value": "Jan 6–9, 2027 · Las Vegas · confirmed",
+      "period": "Checked 2026-12-22",
+      "details": "Media days January 4–5. CES 2028 is already set for January 11–14, 2028.",
+      "source_url": "https://www.ces.tech/",
+      "verified_at": "2026-12-22",
+      "event": "CES 2027",
+      "event_type": "Trade show",
+      "date_window_2027": "Jan 6–9, 2027",
+      "city": "Las Vegas",
+      "venue": "Las Vegas Convention Center and Venetian Expo",
+      "status": "Confirmed by CTA",
+      "what_to_watch": "AI PCs, TVs, laptops, chips, smart home, automotive tech"
+    },
+    {
+      "id": "ts-mwc-barcelona-2027",
+      "title": "MWC Barcelona 2027 (MWC27)",
+      "category": "Mobile & connectivity",
+      "region": "Spain",
+      "summary": "GSMA's flagship connectivity show — Android launches, network gear and AI-enabled devices — March 1–4, 2027.",
+      "key_value": "Mar 1–4, 2027 · Barcelona · confirmed",
+      "period": "Checked 2026-12-22",
+      "details": "GSMA announced March 1–4, 2027 with new technology spaces for automotive, health and aviation.",
+      "source_url": "https://www.mwcbarcelona.com/",
+      "verified_at": "2026-12-22",
+      "event": "MWC Barcelona 2027 (MWC27)",
+      "event_type": "Trade show",
+      "date_window_2027": "Mar 1–4, 2027",
+      "city": "Barcelona",
+      "venue": "Fira Gran Via",
+      "status": "Confirmed by GSMA",
+      "what_to_watch": "Android phones, foldables, 5G/6G networks, AI connectivity"
+    },
+    {
+      "id": "ts-nab-show-2027",
+      "title": "NAB Show 2027",
+      "category": "Broadcast & creator trade show",
+      "region": "United States",
+      "summary": "Broadcast, streaming, sports and creator-media technology show; conferences April 3–7 with the show floor open April 4–7.",
+      "key_value": "Apr 3–7, 2027 · Las Vegas Convention Center · confirmed",
+      "period": "Checked 2026-12-22",
+      "details": "Exhibits open April 4–7: Sun 10am–6pm, Mon/Tue 9am–6pm, Wed 9am–2pm. Registration opened December 2, 2026.",
+      "source_url": "https://www.nabshow.com/",
+      "verified_at": "2026-12-22",
+      "event": "NAB Show 2027",
+      "event_type": "Trade show",
+      "date_window_2027": "Apr 3–7, 2027 (exhibits Apr 4–7)",
+      "city": "Las Vegas",
+      "venue": "Las Vegas Convention Center",
+      "status": "Confirmed by NAB",
+      "what_to_watch": "Broadcast, streaming, sports and creator production technology"
+    },
+    {
+      "id": "ts-hannover-messe-2027",
+      "title": "Hannover Messe 2027",
+      "category": "Industrial tech trade show",
+      "region": "Germany",
+      "summary": "The world's leading industrial technology trade show runs Monday–Thursday, April 5–8, 2027 in Hannover.",
+      "key_value": "Apr 5–8, 2027 · Hannover · confirmed",
+      "period": "Checked 2026-12-22",
+      "details": "Open 9:00 am to 6:00 pm daily. The dates page is published by Deutsche Messe AG.",
+      "source_url": "https://www.hannovermesse.de/en/",
+      "verified_at": "2026-12-22",
+      "event": "Hannover Messe 2027",
+      "event_type": "Trade show",
+      "date_window_2027": "Apr 5–8, 2027",
+      "city": "Hannover",
+      "venue": "Messegelände Hannover",
+      "status": "Confirmed by Deutsche Messe",
+      "what_to_watch": "Industrial AI, automation, robotics, energy and hydrogen"
+    },
+    {
+      "id": "ts-canton-fair-141-spring",
+      "title": "141st Canton Fair (Spring 2027)",
+      "category": "Sourcing & consumer goods",
+      "region": "China",
+      "summary": "China's largest export fair: three phases from April 15 to May 5, 2027 covering electronics, appliances and consumer goods.",
+      "key_value": "Apr 15 – May 5, 2027 · Guangzhou · three phases",
+      "period": "Checked 2026-12-22",
+      "details": "Phase 1 April 15–19, Phase 2 April 23–27, Phase 3 May 1–5. Opening hours 9:30–18:00 at the China Import and Export Fair Complex, Yuejiang Zhong Road, Guangzhou.",
+      "source_url": "https://www.cantonfair.org.cn/en-US/",
+      "verified_at": "2026-12-22",
+      "event": "141st Canton Fair — Spring 2027",
+      "event_type": "Trade show (three phases)",
+      "date_window_2027": "Phase 1: Apr 15–19 · Phase 2: Apr 23–27 · Phase 3: May 1–5",
+      "city": "Guangzhou",
+      "venue": "China Import and Export Fair Complex",
+      "status": "Confirmed by the organizer",
+      "what_to_watch": "Consumer electronics, appliances, lighting, hardware, textiles — global sourcing"
+    },
+    {
+      "id": "ts-computex-2027",
+      "title": "COMPUTEX 2027",
+      "category": "Hardware & AI trade show",
+      "region": "Taiwan",
+      "summary": "Taipei's computing trade show with a 'physical AI' focus; June 1–4, 2027 at Nangang.",
+      "key_value": "Jun 1–4, 2027 · Taipei · confirmed",
+      "period": "Checked 2026-12-22",
+      "details": "Exhibitor registration opened in September 2026 with a 'physical AI' focus.",
+      "source_url": "https://www.computextaipei.com.tw/",
+      "verified_at": "2026-12-22",
+      "event": "COMPUTEX 2027",
+      "event_type": "Trade show",
+      "date_window_2027": "Jun 1–4, 2027",
+      "city": "Taipei",
+      "venue": "Taipei Nangang Exhibition Center",
+      "status": "Confirmed by TAITRA",
+      "what_to_watch": "PC chips, laptops, servers and AI hardware"
+    },
+    {
+      "id": "ts-mwc-shanghai-2027",
+      "title": "MWC Shanghai 2027",
+      "category": "Mobile & connectivity",
+      "region": "China",
+      "summary": "GSMA's Asian flagship runs June 23–25, 2027 at the SNIEC in Shanghai.",
+      "key_value": "Jun 23–25, 2027 · SNIEC Shanghai · confirmed",
+      "period": "Checked 2026-12-22",
+      "details": "GSMA describes it as Asia's only global connectivity event, focused on AI-enabled industry and the AI-native connectivity ecosystem.",
+      "source_url": "https://www.mwcshanghai.com/",
+      "verified_at": "2026-12-22",
+      "event": "MWC Shanghai 2027",
+      "event_type": "Trade show",
+      "date_window_2027": "Jun 23–25, 2027",
+      "city": "Shanghai",
+      "venue": "Shanghai New International Expo Centre (SNIEC)",
+      "status": "Confirmed by GSMA",
+      "what_to_watch": "Asia connectivity, AI-native industry, automotive and consumer devices"
+    },
+    {
+      "id": "ts-chinajoy-2027",
+      "title": "ChinaJoy 2027",
+      "category": "Gaming & digital entertainment",
+      "region": "China",
+      "summary": "China's largest gaming and digital entertainment expo, listed for July 28 – August 2, 2027 in Shanghai.",
+      "key_value": "Jul 28 – Aug 2, 2027 · Shanghai",
+      "period": "Checked 2026-12-22",
+      "details": "Runs alongside business meeting programs (MeetToMatch Shanghai, July 30 – August 2, 2027) during ChinaJoy week.",
+      "source_url": "https://www.chinajoy.net/",
+      "verified_at": "2026-12-22",
+      "event": "ChinaJoy 2027",
+      "event_type": "Trade show / consumer expo",
+      "date_window_2027": "Jul 28 – Aug 2, 2027",
+      "city": "Shanghai",
+      "venue": "Shanghai (see organizer)",
+      "status": "Confirmed (listed by games-industry calendar, 2026)",
+      "what_to_watch": "Gaming, esports, ACG and consumer hardware"
+    },
+    {
+      "id": "ts-ifa-berlin-2027",
+      "title": "IFA Berlin 2027",
+      "category": "Consumer electronics trade show",
+      "region": "Germany",
+      "summary": "Europe's big consumer-electronics show runs September 3–7, 2027; media days September 1–2.",
+      "key_value": "Sep 3–7, 2027 · Messe Berlin · confirmed",
+      "period": "Checked 2026-12-22",
+      "details": "Messe Berlin, Germany. Checked against the organizer's official site 2026-12-22.",
+      "source_url": "https://www.ifa-berlin.com/",
+      "verified_at": "2026-12-22",
+      "event": "IFA Berlin 2027",
+      "event_type": "Trade show",
+      "date_window_2027": "Sep 3–7, 2027",
+      "city": "Berlin",
+      "venue": "Messe Berlin",
+      "status": "Confirmed by IFA",
+      "what_to_watch": "Appliances, audio, TVs, laptops and European launches"
+    },
+    {
+      "id": "ts-tokyo-game-show-2027",
+      "title": "Tokyo Game Show 2027",
+      "category": "Gaming trade show",
+      "region": "Japan",
+      "summary": "Japan's flagship gaming show runs five days, September 16–20, 2027, at Makuhari Messe.",
+      "key_value": "Sep 16–20, 2027 · Makuhari Messe, Chiba · five days",
+      "period": "Checked 2026-12-22",
+      "details": "The 2026 show drew 257,642 visitors and 1,138 exhibitors over four days (after one day was cancelled for a typhoon).",
+      "source_url": "https://tgs.cesa.or.jp/en/",
+      "verified_at": "2026-12-22",
+      "event": "Tokyo Game Show 2027",
+      "event_type": "Trade show / public expo",
+      "date_window_2027": "Sep 16–20, 2027",
+      "city": "Chiba",
+      "venue": "Makuhari Messe",
+      "status": "Confirmed by CESA",
+      "what_to_watch": "Console/PC games, indie titles, hardware and esports"
+    },
+    {
+      "id": "ts-gitex-global-2027",
+      "title": "GITEX Global 2027",
+      "category": "Tech & AI trade show",
+      "region": "United Arab Emirates",
+      "summary": "The Middle East's biggest tech show is expected in late November–December 2027; the 2027 dates had not been announced as of 2026-12-22.",
+      "key_value": "Expected late Nov–Dec 2027 · Dubai · not announced",
+      "period": "Checked 2026-12-22",
+      "details": "Dates are an expectation based on recent editions; confirm on the organizer site before booking.",
+      "source_url": "https://gitex.com/",
+      "verified_at": "2026-12-22",
+      "event": "GITEX Global 2027",
+      "event_type": "Trade show",
+      "date_window_2027": "Expected late Nov – Dec 2027 (not announced)",
+      "city": "Dubai",
+      "venue": "Dubai World Trade Centre (expected)",
+      "status": "Date not yet announced",
+      "what_to_watch": "Enterprise AI, cloud, cybersecurity, startups across MEA and South Asia"
+    },
+    {
+      "id": "ts-slush-2027",
+      "title": "Slush 2027",
+      "category": "Startup & venture event",
+      "region": "Finland",
+      "summary": "Helsinki's founder-and-VC conference: 2026 ran November 18–19 at Messukeskus; 2027 dates had not been announced as of 2026-12-22.",
+      "key_value": "Dates TBA (expected mid-Nov 2027) · Helsinki",
+      "period": "Checked 2026-12-22",
+      "details": "The 2026 edition expected 12,000+ attendees and offers a €500,000 equity-free Slush 100 prize.",
+      "source_url": "https://slush.org/",
+      "verified_at": "2026-12-22",
+      "event": "Slush 2027",
+      "event_type": "Startup / VC conference",
+      "date_window_2027": "Dates TBA (held mid-November in recent years)",
+      "city": "Helsinki",
+      "venue": "Messukeskus Helsinki",
+      "status": "Date not yet announced",
+      "what_to_watch": "Startups, venture capital and the €500,000 equity-free Slush 100 prize"
+    },
+    {
+      "id": "ts-samsung-unpacked-s27",
+      "title": "Samsung Galaxy Unpacked — Galaxy S27 series",
+      "category": "Product launch",
+      "region": "Global",
+      "summary": "Samsung's Galaxy S27 launch is expected in late January or February 2027; Samsung had not sent invites as of 2026-12-22.",
+      "key_value": "Expected Jan–Feb 2027 · not announced",
+      "period": "Checked 2026-12-22",
+      "details": "The Galaxy S26 launched on February 25, 2026; the S25 on January 22, 2025. Reports point to four models including a new S27 Pro. FCC filings for all four appeared in early December 2026.",
+      "source_url": "https://www.samsung.com/us/news/",
+      "verified_at": "2026-12-22",
+      "event": "Samsung Galaxy Unpacked (Galaxy S27 series)",
+      "event_type": "Product launch event",
+      "date_window_2027": "Expected late Jan – Feb 2027 (not announced)",
+      "city": "TBA",
+      "venue": "Venue not announced",
+      "status": "Date not yet announced",
+      "what_to_watch": "Galaxy S27, S27+, a new S27 Pro and Galaxy S27 Ultra (reported lineup)"
+    },
+    {
+      "id": "ts-apple-spring-2027",
+      "title": "Apple spring launches 2027",
+      "category": "Product launch",
+      "region": "United States",
+      "summary": "Apple's spring launch window is expected in late February–March 2027 based on its past dates; nothing was announced as of 2026-12-20.",
+      "key_value": "Expected late Feb–Mar 2027 · not announced",
+      "period": "Checked 2026-12-22",
+      "details": "Expected windows are a reading of Apple's past dates (see applescoop 2027 calendar, 2026-12-05); none is an official announcement.",
+      "source_url": "https://www.apple.com/newsroom/",
+      "verified_at": "2026-12-22",
+      "event": "Apple spring launches 2027",
+      "event_type": "Product launch (expected)",
+      "date_window_2027": "Expected late Feb – Mar 2027 (not announced)",
+      "city": "Online / Cupertino",
+      "venue": "Apple Newsroom / online",
+      "status": "Date not yet announced",
+      "what_to_watch": "iPhone e model, iPad and MacBook Air updates"
+    },
+    {
+      "id": "ts-google-io-2027",
+      "title": "Google I/O 2027",
+      "category": "Developer & AI conference",
+      "region": "United States",
+      "summary": "Google I/O was May 19–20 in 2026 and is expected again in the second half of May 2027; Google usually announces the date in February–March.",
+      "key_value": "Expected mid–late May 2027 · not announced",
+      "period": "Checked 2026-12-22",
+      "details": "The 2027 dates had not been announced as of 2026-12-20; the expected window is based on past dates.",
+      "source_url": "https://io.google/",
+      "verified_at": "2026-12-22",
+      "event": "Google I/O 2027",
+      "event_type": "Developer conference / launch event",
+      "date_window_2027": "Expected mid – late May 2027 (not announced)",
+      "city": "Mountain View",
+      "venue": "Shoreline Amphitheatre (expected)",
+      "status": "Date not yet announced",
+      "what_to_watch": "Android, Gemini and Pixel software"
+    },
+    {
+      "id": "ts-wwdc-2027",
+      "title": "Apple WWDC 2027",
+      "category": "Developer & OS launch",
+      "region": "Global",
+      "summary": "Apple's developer conference is expected the week of June 7, 2027; WWDC 2026 was June 8–12.",
+      "key_value": "Expected week of Jun 7, 2027 · not announced",
+      "period": "Checked 2026-12-22",
+      "details": "Every WWDC keynote since 2015 fell on a Monday between June 3 and June 13 (except online-only 2020). Apple had not announced the 2027 date as of 2026-12-20.",
+      "source_url": "https://developer.apple.com/wwdc/",
+      "verified_at": "2026-12-22",
+      "event": "Apple WWDC 2027",
+      "event_type": "Developer conference / OS launch",
+      "date_window_2027": "Expected week of Jun 7, 2027 (not announced)",
+      "city": "Cupertino / online",
+      "venue": "Apple Park and online",
+      "status": "Date not yet announced",
+      "what_to_watch": "iOS 28, macOS 28 and developer tools"
+    },
+    {
+      "id": "ts-samsung-unpacked-foldables-2027",
+      "title": "Samsung Galaxy Unpacked — foldables (Z Fold 9 / Flip 9)",
+      "category": "Product launch",
+      "region": "Global",
+      "summary": "Samsung's summer foldables Unpacked is expected in July 2027; codenames for Fold 9, Fold 9 Ultra and Flip 9 have surfaced.",
+      "key_value": "Expected July 2027 · not announced",
+      "period": "Checked 2026-12-22",
+      "details": "Samsung holds a dedicated foldables Unpacked every recent July–August. Nothing had been confirmed for 2027 as of 2026-12-15.",
+      "source_url": "https://www.samsung.com/us/news/",
+      "verified_at": "2026-12-22",
+      "event": "Samsung Galaxy Unpacked (foldables)",
+      "event_type": "Product launch event",
+      "date_window_2027": "Expected July 2027 (not announced)",
+      "city": "TBA",
+      "venue": "Venue not announced",
+      "status": "Date not yet announced",
+      "what_to_watch": "Galaxy Z Fold 9, Fold 9 Ultra, Flip 9 and possibly a TriFold 2"
+    },
+    {
+      "id": "ts-google-pixel-11-launch",
+      "title": "Google Pixel 11 launch",
+      "category": "Product launch",
+      "region": "United States",
+      "summary": "Google's annual Pixel launch usually falls between July and October; it does not set the date until a few weeks before.",
+      "key_value": "Expected Jul–Oct 2027 · not announced",
+      "period": "Checked 2026-12-22",
+      "details": "Based on past Pixel launch timing; not announced as of 2026-12-22.",
+      "source_url": "https://io.google/",
+      "verified_at": "2026-12-22",
+      "event": "Google Pixel 11 launch",
+      "event_type": "Product launch event (expected)",
+      "date_window_2027": "Expected Jul – Oct 2027 (not announced)",
+      "city": "Mountain View / online",
+      "venue": "Online (expected)",
+      "status": "Date not yet announced",
+      "what_to_watch": "Pixel 11 phones, Tensor chip and Wear OS updates"
+    },
+    {
+      "id": "ts-meta-connect-2027",
+      "title": "Meta Connect 2027",
+      "category": "Product launch",
+      "region": "United States",
+      "summary": "Meta's annual Connect event for smart glasses and Quest headsets is expected in September 2027 at Menlo Park.",
+      "key_value": "Expected September 2027 · not announced",
+      "period": "Checked 2026-12-22",
+      "details": "Meta held Connect in September in recent years (e.g. Sept 27, 2023 and Sept 25, 2024); no 2027 date had been set as of 2026-11-26.",
+      "source_url": "https://about.meta.com/connect/",
+      "verified_at": "2026-12-22",
+      "event": "Meta Connect 2027",
+      "event_type": "Product launch / developer event",
+      "date_window_2027": "Expected Sep 2027 (not announced)",
+      "city": "Menlo Park",
+      "venue": "Meta headquarters (expected)",
+      "status": "Date not yet announced",
+      "what_to_watch": "Smart glasses, Quest headsets and Meta AI"
+    },
+    {
+      "id": "ts-apple-september-2027",
+      "title": "Apple September event — iPhone 18 generation",
+      "category": "Product launch",
+      "region": "United States",
+      "summary": "Apple's fall iPhone event is expected in early-to-mid September 2027; Apple unveiled iPhones on September 9 in 2024, 2025 and 2026.",
+      "key_value": "Expected early–mid Sep 2027 · not announced",
+      "period": "Checked 2026-12-22",
+      "details": "Apple had not dated its 2027 September event as of 2026-12-20.",
+      "source_url": "https://www.apple.com/newsroom/",
+      "verified_at": "2026-12-22",
+      "event": "Apple September event (iPhone 18 generation)",
+      "event_type": "Product launch event (expected)",
+      "date_window_2027": "Expected early – mid Sep 2027 (not announced)",
+      "city": "Cupertino",
+      "venue": "Apple Park / online (expected)",
+      "status": "Date not yet announced",
+      "what_to_watch": "New iPhone line-up, Apple Watch and AirPods"
+    },
+    {
+      "id": "ts-aws-reinvent-2027",
+      "title": "AWS re:Invent 2027",
+      "category": "Cloud & AI conference",
+      "region": "United States",
+      "summary": "AWS's annual cloud and AI conference closes the 2027 tech calendar, November 29 – December 3, in Las Vegas.",
+      "key_value": "Nov 29 – Dec 3, 2027 · Las Vegas · confirmed",
+      "period": "Checked 2026-12-22",
+      "details": "Confirmed by AWS; the event typically hosts the largest AWS product announcements of the year.",
+      "source_url": "https://reinvent.awsevents.com/",
+      "verified_at": "2026-12-22",
+      "event": "AWS re:Invent 2027",
+      "event_type": "Cloud conference / launch event",
+      "date_window_2027": "Nov 29 – Dec 3, 2027",
+      "city": "Las Vegas",
+      "venue": "Las Vegas",
+      "status": "Confirmed by AWS",
+      "what_to_watch": "AWS AI, GPU and cloud service launches"
+    }
+  ]
+}

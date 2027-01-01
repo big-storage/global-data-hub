@@ -1,0 +1,490 @@
+{
+  "dataset": "digital-nomad-visas",
+  "title": "Digital Nomad Visa & Remote Work Country Rules (2026-2027)",
+  "short_title": "Digital Nomad Visas",
+  "description": "Income thresholds, stay lengths, renewal rules and application channels for digital nomad and remote-work visas in 19 countries — Europe (Portugal, Spain, Italy, Estonia, Croatia, Greece, Hungary, Latvia, Czechia), the Middle East (UAE), Asia-Pacific (Thailand, Japan, South Korea, Malaysia, Indonesia), the Americas (Brazil, Colombia, Costa Rica) and Georgia. Checked against official and consular sources on 2026-12-22.",
+  "category_group": "Travel & Mobility",
+  "updated_at": "2026-12-22T18:44:07+09:00",
+  "schema_version": "1.0",
+  "source_policy": "Every item is facts only, checked against official or primary public sources on the date in verified_at and linked from source_url. No invented numbers, no sample/dummy rows and no personal data. Prices, rules and limits change: re-check the source link before relying on a value.",
+  "item_count": 19,
+  "keywords": [
+    "digital nomad visa",
+    "remote work visa",
+    "digital nomad visa income requirements 2026",
+    "DTV Thailand",
+    "Korea F-1-D workation",
+    "Portugal D8",
+    "Spain digital nomad visa",
+    "Estonia digital nomad visa"
+  ],
+  "columns": [
+    {
+      "key": "country",
+      "label": "Country"
+    },
+    {
+      "key": "visa_name",
+      "label": "Visa / route"
+    },
+    {
+      "key": "income_requirement",
+      "label": "Income requirement"
+    },
+    {
+      "key": "stay_duration",
+      "label": "Initial stay"
+    },
+    {
+      "key": "renewal",
+      "label": "Renewal"
+    },
+    {
+      "key": "apply_via",
+      "label": "Where to apply"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Portugal AIMA",
+      "url": "https://aima.gov.pt/en"
+    },
+    {
+      "name": "Spain — Consulate of Spain (international teleworker visa)",
+      "url": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/index.aspx"
+    },
+    {
+      "name": "Italy — Visa for Italy (MAECI)",
+      "url": "https://vistoperitalia.esteri.it/home/en"
+    },
+    {
+      "name": "Estonia — Digital Nomad Visa (Embassy of Estonia in Washington)",
+      "url": "https://washington.mfa.ee/digital-nomad-visa/"
+    },
+    {
+      "name": "Croatia — Ministry of Interior (digital nomads)",
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286941"
+    },
+    {
+      "name": "Greece — Ministry of Migration and Asylum",
+      "url": "https://migration.gov.gr/en/"
+    },
+    {
+      "name": "Hungary — National Directorate-General for Aliens Policing",
+      "url": "https://oif.gov.hu/en/"
+    },
+    {
+      "name": "Latvia — Office of Citizenship and Migration Affairs",
+      "url": "https://www.pmlp.gov.lv/en"
+    },
+    {
+      "name": "Czechia — Digital Nomad Program (ip.gov.cz)",
+      "url": "https://ip.gov.cz/en/"
+    },
+    {
+      "name": "UAE Government — Residence visa for working outside the UAE",
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae"
+    },
+    {
+      "name": "Royal Thai Embassy Seoul — Destination Thailand Visa (DTV)",
+      "url": "https://seoul.thaiembassy.org/kr/publicservice/destination-thailand-visa-dtv?cate="
+    },
+    {
+      "name": "Japan Immigration Services Agency",
+      "url": "https://www.moj.go.jp/isa/index.html"
+    },
+    {
+      "name": "Korea Ministry of Justice",
+      "url": "https://www.moj.go.kr/"
+    },
+    {
+      "name": "Malaysia MDEC — DE Rantau",
+      "url": "https://mdec.my/derantau"
+    },
+    {
+      "name": "Indonesia — Immigration e-Visa",
+      "url": "https://evisa.imigrasi.go.id/"
+    },
+    {
+      "name": "Brazil — VITEM XIV Digital Nomads",
+      "url": "https://www.gov.br/mre/pt-br/embaixada-viena/english/consular-services/visas/types-of-visas/temporary-visa-vitem/vitem-xiv-2013-digital-nomads-rn-45-2021"
+    },
+    {
+      "name": "Colombia — Cancillería Resolution 5477 of 2022",
+      "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    },
+    {
+      "name": "Costa Rica — Digital nomad requirements",
+      "url": "https://es.visitcostarica.com/digital-nomads/requirements"
+    },
+    {
+      "name": "Georgia — Ministry of Foreign Affairs",
+      "url": "https://mfa.gov.ge/"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which countries have the lowest income requirement for a digital nomad visa?",
+      "a": "Among the countries in this tracker, Brazil (USD 1,500/month or USD 18,000 savings) and Colombia (~USD 1,500/month) are the lowest, followed by Italy (€24,789/year ≈ €2,066/month) and Spain (€2,849/month). Thailand and Georgia have no monthly income floor, but Thailand requires a THB 500,000 bank balance."
+    },
+    {
+      "q": "What is the longest digital nomad visa?",
+      "a": "Croatia allows up to 18 months in one permit (then you must leave for 6 months). Colombia allows up to 2 years. Portugal's D8 leads to a 2-year residence permit renewable for 3 years. South Korea's F-1-D can now be extended up to 3 years total; Malaysia's DE Rantau allows multiple renewals up to about 4 years."
+    },
+    {
+      "q": "What changed for digital nomad visas in 2026?",
+      "a": "Key 2026 changes: Korea relaunched F-1-D as a permanent scheme on 30 June 2026 with 1x-2x GNI income tiers and a 3-year maximum stay; Estonia's income threshold moved to €132/day (€3,960/month) on 1 January 2026; Malaysia raised the tech income bar to USD 36,000/year from 1 December 2026; Greece ended in-country applications after visa-free entry on 6 February 2026; Croatia's bar rose to €3,622.50/month."
+    },
+    {
+      "q": "Do I pay local tax on a digital nomad visa?",
+      "a": "Usually you become a tax resident after spending 183 days or more in the country (Portugal, Estonia, Thailand and others use this test). Some countries offer special regimes: Spain's optional 'Beckham' regime (24% flat up to €600,000) and Portugal's IFICI for certain professions. This is general information, not tax advice — check with a tax adviser."
+    }
+  ],
+  "homepage": "https://big-storage.github.io/global-data-hub/datasets/digital-nomad-visas/",
+  "json_url": "https://big-storage.github.io/global-data-hub/api/v1/digital-nomad-visas.json",
+  "csv_url": "https://big-storage.github.io/global-data-hub/data/digital-nomad-visas.csv",
+  "items": [
+    {
+      "id": "portugal-d8",
+      "title": "Portugal — D8 Digital Nomad / Remote Work Visa",
+      "category": "Europe",
+      "region": "Portugal",
+      "summary": "Portugal's D8 is a residence route: after the visa you convert to a 2-year residence permit renewable in 3-year periods.",
+      "key_value": "€3,680/month income + 2-year residence permit",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Income is 4x the national minimum wage (€920 in 2026). Tax: ordinary residence after 183 days; IFICI ('NHR 2.0') may apply to qualifying professions. There is no in-country application without the D8 visa.",
+      "source_url": "https://aima.gov.pt/en",
+      "verified_at": "2026-12-22",
+      "country": "Portugal",
+      "visa_name": "D8 residence visa (remote work / digital nomad)",
+      "income_requirement": "€3,680 per month (4 x €920 minimum wage), 3-month average",
+      "stay_duration": "Residence visa 4 months (two entries) → 2-year AIMA residence permit",
+      "renewal": "Permit renewable for 3-year periods; path to permanent residence after 5 years",
+      "apply_via": "Portuguese consulate (residence visa), then AIMA in Portugal"
+    },
+    {
+      "id": "spain-teleworker",
+      "title": "Spain — International Teleworker Visa (Digital Nomad Visa)",
+      "category": "Europe",
+      "region": "Spain",
+      "summary": "Spain requires 200% of the minimum wage for the main applicant and allows an in-country application for people already legally present.",
+      "key_value": "€2,849/month income; 1-year visa → 3-year permit",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Optional 'Beckham' tax regime: 24% flat on income up to €600,000 for up to 6 years if conditions are met. Income threshold is set by Royal Decree 126/2026 updating the 2026 SMI.",
+      "source_url": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/index.aspx",
+      "verified_at": "2026-12-22",
+      "country": "Spain",
+      "visa_name": "International Teleworker Visa (Visado de teletrabajador internacional)",
+      "income_requirement": "€2,849 per month (200% of the 2026 minimum wage); some consulates quote €2,442 (200% of the 2025 SMI)",
+      "stay_duration": "Visa up to 1 year, then 3-year residence permit",
+      "renewal": "Residence permit renewable for 2-year periods; permanent residence after 5 years",
+      "apply_via": "Spanish consulate, or in Spain if lawfully present"
+    },
+    {
+      "id": "italy-nomad",
+      "title": "Italy — Digital Nomad and Remote Worker Visa",
+      "category": "Europe",
+      "region": "Italy",
+      "summary": "Italy has one of the lowest income bars in Europe, but it is aimed at highly qualified workers; employees also need a salary near the Italian average.",
+      "key_value": "€24,789/year income; 1-year permit",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Consular fee €116 (indicative). Standard Italian tax rates apply; the impatriati regime may apply. Family members can join under ordinary family rules.",
+      "source_url": "https://vistoperitalia.esteri.it/home/en",
+      "verified_at": "2026-12-22",
+      "country": "Italy",
+      "visa_name": "Digital Nomad and Remote Worker Visa",
+      "income_requirement": "€24,789 per year (3x the health co-payment exemption level; consulate figures)",
+      "stay_duration": "Up to 1 year (365 days) residence permit",
+      "renewal": "Renewable annually while you still qualify",
+      "apply_via": "Italian consulate, then Questura within 8 working days"
+    },
+    {
+      "id": "estonia-dnv",
+      "title": "Estonia — Digital Nomad Visa (D-visa)",
+      "category": "Europe",
+      "region": "Estonia",
+      "summary": "Estonia's short-stay remote work visa runs up to one year and is not a residence permit; the income threshold changed to €132/day (€3,960/month) from 1 January 2026.",
+      "key_value": "€3,960/month (€132/day) income threshold",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Foreign employers or clients only; you may not work for Estonian employers. The regulation sets 0.60x the subsistence level per day; vm.ee does not state gross or net. Older e-Residency pages quote €4,500/month — confirm with the issuing authority.",
+      "source_url": "https://washington.mfa.ee/digital-nomad-visa/",
+      "verified_at": "2026-12-22",
+      "country": "Estonia",
+      "visa_name": "Digital Nomad Visa (visa for teleworking, D-visa)",
+      "income_requirement": "€3,960 per month (€132/day) per Ministry of Foreign Affairs vm.ee; some embassy/e-Residency pages still quote €4,500",
+      "stay_duration": "Up to 1 year (D-visa, 365 days); C-visa variant up to 90 days",
+      "renewal": "Not renewable; 548 days in any 730-day period",
+      "apply_via": "Estonian representation abroad or Police and Border Guard Board (application at least 30 days before stay ends)"
+    },
+    {
+      "id": "croatia-nomad",
+      "title": "Croatia — Digital Nomad Temporary Stay",
+      "category": "Europe",
+      "region": "Croatia",
+      "summary": "Croatia's permit lasts up to 18 months — the longest single nomad stay in the EU — but you must stay outside Croatia 6 months before applying again.",
+      "key_value": "€3,622.50/month or €43,470 savings; up to 18 months",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Each extra family member adds 10% of the average net salary (couple €3,767.40/month; couple + 1 child €3,912.30). Bar recalibrated yearly with the published average salary. Must show criminal record certificate and health insurance.",
+      "source_url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286941",
+      "verified_at": "2026-12-22",
+      "country": "Croatia",
+      "visa_name": "Temporary stay for digital nomads",
+      "income_requirement": "€3,622.50 per month (2.5x average net salary 2025) or savings €43,470 (12 months) / €65,205 (18 months)",
+      "stay_duration": "Up to 18 months",
+      "renewal": "Extension inside the 18-month cap (apply up to 60 days before it ends); new application only after 6 months outside Croatia",
+      "apply_via": "Croatian embassy/consulate or Ministry of Interior (MUP)"
+    },
+    {
+      "id": "greece-nomad",
+      "title": "Greece — Digital Nomad Visa (Z.1) & Permit (I.8)",
+      "category": "Europe",
+      "region": "Greece",
+      "summary": "Greece grants a 12-month national visa first, then a 2-year residence permit; since 6 February 2026 in-country applications after visa-free entry were repealed.",
+      "key_value": "€3,500/month net income",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Fees: €75 visa, €1,000 permit (minors exempt). Family: spouse and unmarried children under 18 may join but may not work in Greece. Solemn declaration not to work for a Greek employer.",
+      "source_url": "https://migration.gov.gr/en/",
+      "verified_at": "2026-12-22",
+      "country": "Greece",
+      "visa_name": "Digital nomad national visa (Z.1) → residence permit (I.8)",
+      "income_requirement": "€3,500 per month net (+20% for spouse, +15% per child)",
+      "stay_duration": "National visa up to 12 months, then 2-year residence permit",
+      "renewal": "Permit renewable (2-year periods) while conditions hold",
+      "apply_via": "Greek consulate abroad (Z.1), then electronic application in Greece before visa expires"
+    },
+    {
+      "id": "hungary-white-card",
+      "title": "Hungary — White Card",
+      "category": "Europe",
+      "region": "Hungary",
+      "summary": "Hungary's White Card requires €3,000 net monthly income and a foreign employer or foreign company you run.",
+      "key_value": "€3,000 net/month; 1 year, renewable once",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Income must be maintained during the stay. No work for Hungarian employers.",
+      "source_url": "https://oif.gov.hu/en/",
+      "verified_at": "2026-12-22",
+      "country": "Hungary",
+      "visa_name": "White Card (digital nomad residence permit)",
+      "income_requirement": "€3,000 net per month in each of the 6 months before entry",
+      "stay_duration": "1 year",
+      "renewal": "Renewable once (up to 2 years total)",
+      "apply_via": "Hungarian consulate (visa) / National Directorate-General for Aliens Policing (residence permit)"
+    },
+    {
+      "id": "latvia-remote",
+      "title": "Latvia — Long-Term Visa for Remote Work",
+      "category": "Europe",
+      "region": "Latvia",
+      "summary": "Latvia requires a remote employer or self-employment in an OECD country and a threshold tied to the national average wage.",
+      "key_value": "~€4,537.50/month income; 1 year",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Rule: Regulation 676 p. 19.10 — 2.5x the previous year's average monthly gross wage.",
+      "source_url": "https://www.pmlp.gov.lv/en",
+      "verified_at": "2026-12-22",
+      "country": "Latvia",
+      "visa_name": "Long-term visa for remote work",
+      "income_requirement": "2.5x previous year's average monthly gross wage — about €4,537.50/month (2025 average €1,815)",
+      "stay_duration": "1 year",
+      "renewal": "Renewable once (up to 2 years)",
+      "apply_via": "Office of Citizenship and Migration Affairs (PMLP) or Latvian representation"
+    },
+    {
+      "id": "czechia-digital-nomad",
+      "title": "Czechia — Digital Nomad Program",
+      "category": "Europe",
+      "region": "Czechia",
+      "summary": "Czechia's program is limited to specific countries and requires 1.5 times the national average gross annual wage.",
+      "key_value": "CZK 885,870/year income (1.5x average wage)",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Average wage CZK 590,580 per Sdělení MPSV č. 44/2026 Sb. Threshold changes each May.",
+      "source_url": "https://ip.gov.cz/en/",
+      "verified_at": "2026-12-22",
+      "country": "Czechia",
+      "visa_name": "Digital Nomad Program long-term visa",
+      "income_requirement": "CZK 885,870 per year (1.5x average gross annual wage; ~CZK 73,823/month) for 1 May 2026 - 30 April 2027",
+      "stay_duration": "Long-term visa up to 1 year",
+      "renewal": "Apply again / other residence route",
+      "apply_via": "Czech embassy/consulate via the Digital Nomad Program portal"
+    },
+    {
+      "id": "uae-virtual-work",
+      "title": "United Arab Emirates — Virtual Work Residence Visa",
+      "category": "Middle East",
+      "region": "UAE",
+      "summary": "The UAE's virtual work residence visa lets remote employees of foreign companies live in the UAE for one year, renewable.",
+      "key_value": "USD 3,500/month income; 1-year renewable visa",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "GDRFA Dubai fee AED 200 + VAT plus additional fees (around AED 500 inside the country). Recent applications may require 6 months of bank statements. 48-hour expected processing at GDRFA Dubai.",
+      "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae",
+      "verified_at": "2026-12-22",
+      "country": "United Arab Emirates",
+      "visa_name": "Virtual Work Residence Visa (remote work visa)",
+      "income_requirement": "USD 3,500 per month",
+      "stay_duration": "1 year, extendable",
+      "renewal": "Renewable for the same period; holder can sponsor family",
+      "apply_via": "ICP (federal) or GDRFA Dubai; apply with health insurance and proof of foreign employment"
+    },
+    {
+      "id": "thailand-dtv",
+      "title": "Thailand — Destination Thailand Visa (DTV)",
+      "category": "Asia-Pacific",
+      "region": "Thailand",
+      "summary": "The DTV is a 5-year multiple-entry visa for remote workers: no income threshold, but a THB 500,000 bank balance is required.",
+      "key_value": "THB 500,000 savings; 5-year visa, 180 days/entry",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Requirements vary by post: bank statements for the last 3 months, proof of remote work/employment contract, portfolio/CV, criminal record certificate, and a letter describing the plan. Spouse and children under 20 can apply as dependants.",
+      "source_url": "https://seoul.thaiembassy.org/kr/publicservice/destination-thailand-visa-dtv?cate=",
+      "verified_at": "2026-12-22",
+      "country": "Thailand",
+      "visa_name": "Destination Thailand Visa (DTV) — Workcation",
+      "income_requirement": "No monthly income floor; THB 500,000 bank balance held for 3 months",
+      "stay_duration": "5-year multiple-entry visa; 180 days per entry",
+      "renewal": "Extend once per entry at Thai immigration (+180 days, THB 1,900)",
+      "apply_via": "Thai embassy/consulate abroad (e-Visa) covering your place of residence"
+    },
+    {
+      "id": "japan-digital-nomad",
+      "title": "Japan — Designated Activities (Digital Nomad)",
+      "category": "Asia-Pacific",
+      "region": "Japan",
+      "summary": "Japan's digital nomad status is a 6-month stay for nationals of 51 visa-exempt countries with a tax treaty; private medical insurance of at least JPY 10 million is required.",
+      "key_value": "JPY 10,000,000/year income; 6 months only",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Created in March 2024; no residence card is issued. Spouse and child can join under the same status if they have private insurance.",
+      "source_url": "https://www.moj.go.jp/isa/index.html",
+      "verified_at": "2026-12-22",
+      "country": "Japan",
+      "visa_name": "Designated Activities (Digital Nomad)",
+      "income_requirement": "JPY 10,000,000 per year of own income",
+      "stay_duration": "6 months, not renewable",
+      "renewal": "No extension; can reapply only after 6 months outside Japan",
+      "apply_via": "Japanese embassy or consulate"
+    },
+    {
+      "id": "south-korea-f1d",
+      "title": "South Korea — F-1-D Workation (Digital Nomad) Visa",
+      "category": "Asia-Pacific",
+      "region": "South Korea",
+      "summary": "Korea made the digital nomad (workation) visa permanent on 30 June 2026, lowered the income bar to 1x GNI for ages 18-34 outside the capital area, and extended the maximum stay to 3 years.",
+      "key_value": "KRW 52.41M-104.82M/year income by age/location; up to 3 years",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Private medical insurance covering at least KRW 100 million required. Working for a Korean employer is prohibited. Consular fee for US citizens about $45 (varies by nationality).",
+      "source_url": "https://www.moj.go.kr/",
+      "verified_at": "2026-12-22",
+      "country": "South Korea",
+      "visa_name": "F-1-D Workation (Digital Nomad) visa",
+      "income_requirement": "1x to 2x GNI per capita (2025 GNI KRW 52.41M → ~KRW 52.41M-104.82M/year); Seoul 1.5x (18-34) / 2x (35+); outside Seoul 1x (18-34) / 1.5x (35+); with family 2x Seoul / 1.5x outside",
+      "stay_duration": "1 year initial stay",
+      "renewal": "Extendable yearly, up to 3 years total since 30 June 2026",
+      "apply_via": "Korean embassy/consulate; change of status in Korea from B-1/B-2/C-3 via HiKorea"
+    },
+    {
+      "id": "malaysia-de-rantau",
+      "title": "Malaysia — DE Rantau Nomad Pass",
+      "category": "Asia-Pacific",
+      "region": "Malaysia",
+      "summary": "Malaysia's DE Rantau pass is for digital nomads; the tech income bar rose to USD 36,000/year on 1 December 2026.",
+      "key_value": "USD 24,000/yr (increasing to USD 36,000 from Dec 2026) for tech roles",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Fee RM 1,000 plus RM 500 per dependant. New applications were paused 1-30 November 2026 for the update.",
+      "source_url": "https://mdec.my/derantau",
+      "verified_at": "2026-12-22",
+      "country": "Malaysia",
+      "visa_name": "DE Rantau Nomad Pass",
+      "income_requirement": "Tech jobs: USD 24,000/year (USD 36,000/year for applications and renewals from 1 Dec 2026); non-tech jobs: USD 60,000/year",
+      "stay_duration": "3-12 months",
+      "renewal": "Renewable; multiple renewals up to about 4 years from Dec 2026",
+      "apply_via": "MDEC DE Rantau portal"
+    },
+    {
+      "id": "indonesia-e33g",
+      "title": "Indonesia — E33G Remote Worker KITAS",
+      "category": "Asia-Pacific",
+      "region": "Indonesia",
+      "summary": "Indonesia's remote worker KITAS allows a one-year stay for foreign remote workers paid by companies outside Indonesia.",
+      "key_value": "USD 60,000/year income; 1-year KITAS",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Government fee roughly IDR 7 million plus card; agents charge extra. Must work for a foreign employer/client, not Indonesian companies.",
+      "source_url": "https://evisa.imigrasi.go.id/",
+      "verified_at": "2026-12-22",
+      "country": "Indonesia",
+      "visa_name": "E33G Remote Worker KITAS",
+      "income_requirement": "USD 60,000 per year income from outside Indonesia + USD 2,000 bank balance",
+      "stay_duration": "1 year",
+      "renewal": "New application for another year",
+      "apply_via": "Indonesian immigration e-visa portal"
+    },
+    {
+      "id": "brazil-vitem-xiv",
+      "title": "Brazil — VITEM XIV Digital Nomad Visa",
+      "category": "Americas",
+      "region": "Brazil",
+      "summary": "Brazil's digital nomad visa requires proof of a foreign employer/contracting party and at least USD 1,500/month income; the self-employed who are their own employer are not eligible.",
+      "key_value": "USD 1,500/month income or USD 18,000 savings",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Visa validity up to 1 year; initial residence up to 1 year. Requires health insurance covering Brazil and a criminal record certificate.",
+      "source_url": "https://www.gov.br/mre/pt-br/embaixada-viena/english/consular-services/visas/types-of-visas/temporary-visa-vitem/vitem-xiv-2013-digital-nomads-rn-45-2021",
+      "verified_at": "2026-12-22",
+      "country": "Brazil",
+      "visa_name": "VITEM XIV — Temporary Visa for Digital Nomads (CNIg Resolution 45/2021)",
+      "income_requirement": "USD 1,500 per month from a foreign payer, or USD 18,000 available bank funds",
+      "stay_duration": "Up to 1 year, renewable for the same period",
+      "renewal": "Renew with Brazilian immigration authorities before expiry",
+      "apply_via": "Brazilian consulate abroad (VITEM XIV) or in-country with immigration authorities"
+    },
+    {
+      "id": "colombia-visa-v",
+      "title": "Colombia — Visa V for Digital Nomads",
+      "category": "Americas",
+      "region": "Colombia",
+      "summary": "Colombia's Visa V is one of the longest digital nomad stays in the Americas, but the bar moves with the minimum wage and exchange rate.",
+      "key_value": "~USD 1,500/month (3 minimum wages); up to 2 years",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "2026 minimum wage COP 1,750,905/month. Require passport exempt from short-stay visas, letter from the foreign company, and health insurance covering Colombia. No paid work for Colombian entities.",
+      "source_url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+      "verified_at": "2026-12-22",
+      "country": "Colombia",
+      "visa_name": "Visa V (Visitor) for digital nomads — Resolution 5477/2022, art. 46",
+      "income_requirement": "3 monthly minimum wages per month over the last 3 months — COP 5,252,715 (about USD 1,500)",
+      "stay_duration": "Up to 2 years",
+      "renewal": "Apply for a new visa",
+      "apply_via": "Colombian Ministry of Foreign Affairs (online)"
+    },
+    {
+      "id": "costa-rica-remote",
+      "title": "Costa Rica — Stay for Remote Workers",
+      "category": "Americas",
+      "region": "Costa Rica",
+      "summary": "Costa Rica's remote worker stay requires USD 3,000/month income and health insurance; with dependants the requirement rises to USD 4,000.",
+      "key_value": "USD 3,000/month income; 1 year, renewable once",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "The parallel Rentista route requires about USD 2,500/month from a stable source. Amounts use the Central Bank of Costa Rica official selling rate.",
+      "source_url": "https://es.visitcostarica.com/digital-nomads/requirements",
+      "verified_at": "2026-12-22",
+      "country": "Costa Rica",
+      "visa_name": "Stay for remote workers and service providers (Law 10008)",
+      "income_requirement": "USD 3,000 per month from outside Costa Rica (USD 4,000 with dependants) during the previous year",
+      "stay_duration": "1 year",
+      "renewal": "Renewable once for another year if you spent at least 180 days in Costa Rica",
+      "apply_via": "Costa Rica immigration (DGME) online application (government fee USD 100 per applicant)"
+    },
+    {
+      "id": "georgia-visa-free",
+      "title": "Georgia — 365-Day Visa-Free Stay (no formal nomad visa)",
+      "category": "Europe",
+      "region": "Georgia",
+      "summary": "Georgia has no standalone digital nomad visa: citizens of many countries can stay visa-free for 365 days and work remotely for foreign clients.",
+      "key_value": "365 days visa-free; no fixed income threshold",
+      "period": "2026 rules (checked 2026-12-22)",
+      "details": "Commonly cited guideline of about USD 2,000/month is a practice benchmark, not a published official requirement. Work for Georgian companies requires separate authorisation.",
+      "source_url": "https://mfa.gov.ge/",
+      "verified_at": "2026-12-22",
+      "country": "Georgia",
+      "visa_name": "Visa-free stay up to 365 days (Remotely from Georgia)",
+      "income_requirement": "No fixed threshold published by the Georgian government; proof of remote work and self-sufficiency is required",
+      "stay_duration": "Up to 365 days visa-free for eligible nationalities",
+      "renewal": "Extend via residence permit or other legal basis",
+      "apply_via": "Visa-free entry; the Remotely from Georgia online registration"
+    }
+  ]
+}
